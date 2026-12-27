@@ -1,0 +1,497 @@
+{
+ "_ghi_chu": "Bang am cua pack kiep, len_canh.py doc. nen: boi canh (hoac 'canh:gio') -> audio/sfx/amb_kp_*.wav; mua, bao, nho dung khi canh co tiet mua, bao, hoac nho. the, di, can, vatgan, dohoa, doi, con, chu: hanh dong -> tieng kp_* [ten, do to dB]. Sua o day hoac dat rieng tung canh bang \"am\" va \"sfx\" trong 03-HINH.",
+ "nen": {
+  "tieccu": "trongnha",
+  "langlac": "langngay",
+  "trennhasan": "lua",
+  "baisong": "bensong",
+  "thanhdat": "lahien",
+  "dienhan": "cung",
+  "trurung": "runggia",
+  "godam": "lahien",
+  "bepvua": "lua",
+  "sandien": "cung",
+  "trongdien": "cung",
+  "congthanh": "pho",
+  "hanhlang": "cung",
+  "phongcungnu": "trongnha",
+  "phongphi": "trongnha",
+  "vuonngu": "lahien",
+  "khoao": "trongnha",
+  "thaiy": "trongnha",
+  "nhahat": "cung",
+  "langvua": "lahien",
+  "nhanguc": "hangda",
+  "cungdem": "langdem",
+  "conglang": "langngay",
+  "dinhlang": "langngay",
+  "sannha": "langngay",
+  "nhagian": "trongnha",
+  "beprom": "lua",
+  "ruonglua": "langngay",
+  "gienglang": "langngay",
+  "choque": "choque",
+  "bendo": "bensong",
+  "lopdo": "trongnha",
+  "chualang": "chua",
+  "nghiadia": "lahien",
+  "kecho": "pho",
+  "hoian": "pho",
+  "thuongcang": "pho",
+  "xuonggom": "lahien",
+  "loren": "lua",
+  "xuongdet": "trongnha",
+  "hieuthuoc": "trongnha",
+  "catru": "trongnhadem",
+  "quantro": "pho",
+  "truongthi": "lahien",
+  "nhasan": "langngay",
+  "bacthang": "lahien",
+  "runggia": "lahien",
+  "hangda": "hangda",
+  "chophien": "choque",
+  "deobien": "lahien",
+  "langchai": "biendem",
+  "thuyenbao": "deomua",
+  "daoxa": "biendem",
+  "venrach": "bensong",
+  "chonoi": "bensong",
+  "trailinh": "lahien",
+  "thanhvay": "chayloan",
+  "chientruong": "mieuhoang",
+  "chayloan": "chayloan",
+  "tramngua": "langngay",
+  "baixu": "lahien",
+  "phohanoi": "pho",
+  "nhaga": "pho",
+  "caosu": "lahien",
+  "mothan": "pho",
+  "congduong": "trongnha",
+  "nhathuong": "trongnha",
+  "sancungminh": "cung",
+  "phongminh": "trongnha",
+  "ngominh": "pho",
+  "phogeisha": "pho",
+  "phongchieu": "trongnha",
+  "phongtiec": "trongnhadem",
+  "denthan": "chua",
+  "cungtrieu": "cung",
+  "hanok": "langngay",
+  "langtrieu": "langngay",
+  "nhataytang": "mieuhoang",
+  "trongnhada": "lua",
+  "dongco": "lahien",
+  "trongleu": "lua",
+  "sanbengal": "langngay",
+  "ghat": "bensong",
+  "bennile": "bensong",
+  "photrungco": "pho",
+  "sanhlaudai": "trongnhadem",
+  "kyvien": "trongnhadem",
+  "thuphong": "trongnha",
+  "huongduong": "hangda",
+  "daothan": "bensong",
+  "cungnga": "cung",
+  "nguthien": "lua",
+  "khachdiem": "trongnhadem",
+  "tuulau": "trongnha",
+  "rungtruc": "rungtre",
+  "sonmon": "chua",
+  "daiden": "chua",
+  "sanluyenvo": "cung",
+  "luankiem": "deodem",
+  "dinhgiaophai": "cung",
+  "hoatu": "hangda",
+  "danphong": "trongnhadem",
+  "daohoa": "bensong",
+  "tuyettinhcoc": "suoi",
+  "quanai": "deomua",
+  "caday": "deomua",
+  "ngudaison": "chua",
+  "laothanh": "hangda",
+  "tieucuc": "pho",
+  "sanhle": "trongnha",
+  "vachda": "deomua",
+  "hamsat": "hangda",
+  "ngotruc": "rungtre"
+ },
+ "nenDem": {
+  "trongnha": "trongnhadem",
+  "langngay": "langdem",
+  "lahien": "langdem",
+  "cung": "langdem",
+  "pho": "langdem",
+  "choque": "langdem",
+  "bensong": "bensong",
+  "lua": "lua"
+ },
+ "nenDemRieng": {
+  "runggia": "runggia",
+  "deobien": "deodem",
+  "nghiadia": "nghiadia",
+  "ruonglua": "ruongdem",
+  "chualang": "chua"
+ },
+ "mua": "muadem",
+ "muaNui": "deomua",
+ "nho": null,
+ "nenDohoa": "demtinh",
+ "di": {
+  "chay": [
+   "buocchay",
+   -11
+  ],
+  "di": [
+   "buocdi",
+   -15
+  ],
+  "diben": [
+   "buocdi",
+   -15
+  ],
+  "dicong": [
+   "buocdi",
+   -16
+  ],
+  "ganh": [
+   "buocdi",
+   -14
+  ],
+  "bungmam": [
+   "buocdi",
+   -16
+  ],
+  "xachnuoc": [
+   "buocdi",
+   -14
+  ],
+  "dattay": [
+   "buocdi",
+   -15
+  ],
+  "loidi": [
+   "buocdi",
+   -14
+  ],
+  "cong": [
+   "buocdi",
+   -14
+  ]
+ },
+ "the": {
+  "quet": [
+   "choi",
+   -13
+  ],
+  "giat": [
+   "nuocdo",
+   -13
+  ],
+  "rottra": [
+   "nuocdo",
+   -14
+  ],
+  "xachnuoc": [
+   "nuocdo",
+   -14
+  ],
+  "gocua": [
+   "gocua",
+   -8
+  ],
+  "doc": [
+   "giay",
+   -14
+  ],
+  "viet": [
+   "latsach",
+   -16
+  ],
+  "vietgiay": [
+   "latsach",
+   -16
+  ],
+  "nga": [
+   "chanvap",
+   -8
+  ],
+  "giagao": [
+   "trong",
+   -18
+  ],
+  "gophach": [
+   "mo",
+   -14
+  ],
+  "lay": [
+   "aovai",
+   -14
+  ],
+  "quy": [
+   "aovai",
+   -15
+  ],
+  "quythang": [
+   "aovai",
+   -15
+  ],
+  "nam": [
+   "giuong",
+   -15
+  ],
+  "det": [
+   "then",
+   -16
+  ],
+  "nhombep": [
+   "cuino",
+   -14
+  ],
+  "quat": [
+   "aovai",
+   -18
+  ],
+  "cheothuyen": [
+   "nuocdo",
+   -13
+  ],
+  "uong": [
+   "nuocdo",
+   -18
+  ]
+ },
+ "bc": {
+  "khocoa": [
+   "nuc",
+   -14
+  ],
+  "soc": [
+   "nin",
+   -12
+  ]
+ },
+ "can": {
+  "luoc": [
+   "aovai",
+   -16
+  ],
+  "khau": [
+   "aovai",
+   -17
+  ],
+  "dua": [
+   "aovai",
+   -17
+  ],
+  "nangbat": [
+   "tre",
+   -16
+  ],
+  "but": [
+   "latsach",
+   -16
+  ],
+  "huong": [
+   "aovai",
+   -16
+  ],
+  "namtay": [
+   "om",
+   -14
+  ],
+  "siet": [
+   "om",
+   -14
+  ],
+  "xoetay": [
+   "aovai",
+   -16
+  ],
+  "traothu": [
+   "traigiay",
+   -13
+  ],
+  "rottra": [
+   "nuocdo",
+   -13
+  ],
+  "tranghat": [
+   "aovai",
+   -16
+  ],
+  "bethonam": [
+   "da",
+   -14
+  ],
+  "chamma": [
+   "aovai",
+   -16
+  ]
+ },
+ "vatgan": {
+  "luclac": [
+   "lucrung",
+   -12
+  ],
+  "chuongnho": [
+   "khanh",
+   -14
+  ],
+  "ongtre": [
+   "tre",
+   -11
+  ],
+  "sotram": [
+   "latsach",
+   -12
+  ],
+  "dongda": [
+   "da",
+   -12
+  ],
+  "thutrien": [
+   "traigiay",
+   -13
+  ],
+  "tienxau": [
+   "xu",
+   -13
+  ],
+  "vongbac": [
+   "xu",
+   -16
+  ],
+  "tramcai": [
+   "xu",
+   -16
+  ],
+  "hugao": [
+   "gao",
+   -13
+  ],
+  "trongcon": [
+   "trong",
+   -12
+  ],
+  "batsu": [
+   "da",
+   -14
+  ],
+  "butnghien": [
+   "latsach",
+   -15
+  ],
+  "aova": [
+   "aovai",
+   -14
+  ]
+ },
+ "dohoa": {
+  "sach": [
+   "latsach",
+   -12
+  ],
+  "truc": [
+   "traigiay",
+   -13
+  ],
+  "giapha": [
+   "traigiay",
+   -13
+  ],
+  "bando": [
+   "traigiay",
+   -13
+  ],
+  "vach": [
+   "vachthan",
+   -13
+  ],
+  "thatdung": [
+   "traigiay",
+   -13
+  ],
+  "kiep": [
+   "themuc",
+   -8
+  ],
+  "hoi": [
+   "tre",
+   -11
+  ],
+  "thu": [
+   "traigiay",
+   -12
+  ]
+ },
+ "doi": {
+  "om": [
+   "om",
+   -11
+  ],
+  "doday": [
+   "om",
+   -13
+  ],
+  "tuavai": [
+   "aovai",
+   -15
+  ],
+  "namtayom": [
+   "om",
+   -13
+  ],
+  "be": [
+   "aovai",
+   -15
+  ],
+  "choangvai": [
+   "aovai",
+   -14
+  ],
+  "xoadau": [
+   "aovai",
+   -16
+  ],
+  "duavat": [
+   "tre",
+   -16
+  ]
+ },
+ "con": {
+  "ngua": [
+   "nguahi",
+   -17
+  ],
+  "trau": [
+   "trau",
+   -18
+  ],
+  "ho": [
+   "gamgu",
+   -10
+  ],
+  "cho": [
+   "chosua",
+   -18
+  ]
+ },
+ "chu": {
+  "dau": [
+   "dongtrien",
+   -7
+  ],
+  "dem": [
+   "chuhien",
+   -14
+  ],
+  "nam": [
+   "chuhien",
+   -15
+  ],
+  "lon": [
+   "lat",
+   -12
+  ]
+ }
+}

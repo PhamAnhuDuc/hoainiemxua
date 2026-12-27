@@ -1,0 +1,33 @@
+// thumb.js — thumbnail: nen giay sang gan trong + 1 nhan vat lon ben phai (anh AI da tach nen hoac nen trang) + chu code dam 2-3 dong den + cam do.
+//   scenes/shots/thumb.js: import { thumb } from '/packs/kiep/thumb.js'; thumb({ anh: 'T01', dong: ['BỨC THƯ', 'KHÔNG AI', 'DÁM MỞ'], do: [1, 2], phu: 'nui' | 'mai' | 'vach' })
+//   Chua co anh AI: bo `anh`, ghi vai: 'linhthu', bc: 'so' → tam ve bang code de can bo cuc.
+import { registerShot, img } from '/engine/core.js';
+import { INK, curve, ell, poly, kh, net, rng, rg, mix, NET, TAU } from './but.js';
+import { chieu, vaiVe } from './anhsang.js'; import { nguoi } from './nguoi.js'; import { layThe } from './the.js'; import { layVai } from './soi.js'; import { canVat, VATGAN } from './vatgan.js';
+const W = 1920, H = 1080, F = '"Anton Kiep"';
+// nen giay trang xam, chi tiet mo phia sau
+function nen(g, phu) { g.fillStyle = '#ece8df'; g.fillRect(0, 0, W, H); const r = rng(5); g.fillStyle = rg(g, 820, 420, 1300, [0, '#ffffff'], [0.6, '#f1ede4'], [1, '#d9d2c3']); g.fillRect(0, 0, W, H); for (let i = 0; i < 1100; i++) { const x = r() * W, y = r() * H, a = r() * 3; net(g, [[x, y], [x + Math.cos(a) * 26, y + Math.sin(a) * 10]], 1 + r(), r() < 0.5 ? '#cfc6b2' : '#ffffff', 0.45); }
+  g.save(); g.globalAlpha = 0.34; if (phu === 'nui') for (let i = 0; i < 4; i++) { const P = [[-50, 1100, 1]]; for (let j = 0; j <= 12; j++) P.push([j * 165, 560 + i * 110 - Math.abs(Math.sin(j * 0.9 + i * 1.7)) * 190 + r() * 24]); P.push([1980, 1100, 1]); g.fillStyle = mix('#b9bdb6', '#7f8a82', i / 4); g.fill(curve(P)); } if (phu === 'mai') { g.fillStyle = '#8d8778'; g.fill(curve([[900, 520, 1], [1010, 430], [1180, 330, 1], [1700, 330, 1], [1860, 430], [1990, 530, 1], [1820, 500], [1060, 500]])); for (let i = 0; i < 7; i++) g.fillRect(1080 + i * 125, 500, 34, 600); } if (phu === 'coc') {
+    g.globalAlpha = 0.62;        // bai coc phai doc duoc ro, khong chi la vet mo
+    // bai coc Bach Dang: mat song + hang coc nhon + bong thuyen chay phia xa
+    g.fillStyle = rg(g, 1400, 980, 1400, [0, '#6f8088'], [1, '#93a0a0']); g.fillRect(0, 700, W, H - 700);
+    for (let i = 0; i < 9; i++) net(g, [[760 + r() * 180, 760 + i * 36], [1980, 762 + i * 36 + r() * 8]], 3, '#c6ccc8', 0.5);
+    for (const [bx, by, bw, bh] of [[1180, 560, 150, 92], [1540, 540, 190, 110]]) {   // thuyen xa
+      g.fillStyle = '#5f666c'; g.fill(curve([[bx, by + bh, 1], [bx + bw * 0.14, by + bh * 0.4], [bx + bw * 0.86, by + bh * 0.4, 1], [bx + bw, by + bh, 1]]));
+      net(g, [[bx + bw / 2, by + bh * 0.4], [bx + bw / 2, by - bh * 0.5]], 7, '#5f666c'); }
+    for (let i = 0; i < 16; i++) { const x = 790 + i * 76 + (i % 3) * 14, h = 210 + (i % 4) * 62, y = 1010 - (i % 3) * 30;
+      g.fillStyle = i % 2 ? '#4a4034' : '#584d3e';
+      g.fill(curve([[x - 17, y, 1], [x - 13, y - h + 26], [x, y - h, 1], [x + 13, y - h + 26], [x + 17, y, 1]])); }
+  } if (phu === 'vach') for (let i = 0; i < 40; i++) { const x = 1000 + (i % 10) * 92, y = 90 + (i / 10 | 0) * 250; net(g, i % 5 === 4 ? [[x - 340, y + 150], [x + 20, y + 20]] : [[x, y], [x + 8, y + 170]], 13, '#6f675a'); } g.restore(); }
+// anh AI nen trang: xoa nen gan trang noi lien mep, roi vien trang quanh nguoi
+function tachNen(im) { const c = vaiVe(im.width, im.height), g = c.getContext('2d', { willReadFrequently: true }); g.drawImage(im, 0, 0); const D = g.getImageData(0, 0, c.width, c.height), d = D.data, w = c.width, h = c.height; let mo = 0; for (let i = 3; i < d.length; i += 4000) if (d[i] < 200) mo++; if (mo > 20) return c; const S = [], P = new Uint8Array(w * h), p0 = [d[0], d[1], d[2]], ok = (i) => Math.abs(d[i * 4] - p0[0]) + Math.abs(d[i * 4 + 1] - p0[1]) + Math.abs(d[i * 4 + 2] - p0[2]) < 54; for (let x = 0; x < w; x++) S.push(x, (h - 1) * w + x); for (let y = 0; y < h; y++) S.push(y * w, y * w + w - 1); while (S.length) { const i = S.pop(); if (P[i] || !ok(i)) continue; P[i] = 1; const x = i % w; if (x) S.push(i - 1); if (x < w - 1) S.push(i + 1); if (i >= w) S.push(i - w); if (i < w * (h - 1)) S.push(i + w); } for (let i = 0; i < P.length; i++) if (P[i]) d[i * 4 + 3] = 0; g.putImageData(D, 0, 0); return c; }
+const vienTrang = (g, c, x, y, w, h) => { const q = vaiVe(W, H), z = q.getContext('2d'); z.drawImage(c, x, y, w, h); z.globalCompositeOperation = 'source-in'; z.fillStyle = '#ffffff'; z.fillRect(0, 0, W, H); g.save(); g.shadowColor = '#3a2a2055'; g.shadowBlur = 30; for (let i = 0; i < 20; i++) g.drawImage(q, Math.cos(i * TAU / 20) * 14, Math.sin(i * TAU / 20) * 14); g.restore(); g.drawImage(c, x, y, w, h); };
+export function thumb(o) {
+  let xong; registerShot('thumb', { images: [o.anh, o.anhPhu].filter(Boolean), draw(g) {
+    nen(g, o.phu); if (o.vat && VATGAN[o.vat]) { g.save(); g.globalAlpha = o.anh ? 0.9 : 1; canVat(g, o.vat, { x: o.xVat ?? 1120, y: o.yVat ?? 760, s: o.sVat ?? 0.62, tt: o.ttVat || 'cu' }); g.restore(); }
+    const im = o.anh && img(o.anh); if (im) { const c = tachNen(im), h = o.cao || 1060, w = c.width / c.height * h; vienTrang(g, c, (o.x ?? 1400) - w / 2, H - h + (o.y || 0), w, h); }
+    else if (o.vai) { const c = vaiVe(W, H), q = c.getContext('2d'), v = layVai(o.vai), s = o.s || 3.9, K = NET.k; NET.k = 0.6; chieu(q, (q) => { q.save(); q.translate(o.x ?? 1390, (o.y ?? 560) + 232 * (v.kb || 1) * s); q.scale(s, s); nguoi(q, v, layThe(o.the || 'dung', 1), { bc: o.bc || 'so', xoay: o.xoay ?? -0.35, nhin: o.nhin }, 1); q.restore(); }, { den: [700, 200], r: 2600, toi: '#3a2450', dam: '30', am: '#fff0c8', vien: '#ffffff', net: 14, huong: [-10, -1], a: 0.8, kAm: 0.1 }); NET.k = K; vienTrang(g, c, 0, 0, W, H); }
+    const D = o.dong, dd = o.do || [D.length - 1]; let co = o.co || (D.length > 2 ? 268 : 330); g.font = `400 ${co}px ${F}`; const rong = o.rong || 1010, mx = Math.max(...D.map((d) => g.measureText(d).width)); if (mx > rong) co *= rong / mx; const cao = co * 1.3, y0 = 540 - (D.length * cao) / 2 + co * 1.06; g.save(); g.font = `400 ${co}px ${F}`; g.lineJoin = 'round'; D.forEach((d, i) => { const y = y0 + i * cao; g.lineWidth = co * 0.15; g.strokeStyle = dd.includes(i) ? '#1c1210' : '#ffffff'; g.strokeText(d, 78, y); g.fillStyle = dd.includes(i) ? '#f04e23' : '#1c1210'; g.fillText(d, 78, y); }); g.restore();
+  } });
+}
+export const napFontThumb = () => Promise.all([['vietnamese', 'U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB'], ['latin', 'U+0000-00FF,U+2013-2026']].map(async ([k, r]) => { try { document.fonts.add(await new FontFace('Anton Kiep', `url(/packs/kiep/font/anton-${k}-400-normal.woff2)`, { unicodeRange: r }).load()); } catch (e) { console.error('KIEP font thumb', e.message); } }));

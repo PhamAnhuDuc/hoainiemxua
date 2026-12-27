@@ -1,0 +1,262 @@
+[
+ {
+  "id": "L001",
+  "block": "V001",
+  "slot": "NARRATOR",
+  "char": "",
+  "text": "Bến đò lúc chạng vạng.",
+  "start": 0.5,
+  "end": 1.99,
+  "drop": false
+ },
+ {
+  "id": "L002",
+  "block": "V001",
+  "slot": "NARRATOR",
+  "char": "",
+  "text": "Một ông lão bước xuống, không trả tiền, chỉ nói hai chữ.",
+  "start": 1.99,
+  "end": 4.97,
+  "drop": false
+ },
+ {
+  "id": "L003",
+  "block": "V001",
+  "slot": "NARRATOR",
+  "char": "",
+  "text": "Để đó.",
+  "start": 4.97,
+  "end": 5.574,
+  "drop": false
+ },
+ {
+  "id": "L004",
+  "block": "V002",
+  "slot": "NARRATOR",
+  "char": "",
+  "text": "Đây là kiếp mẫu của bạn.",
+  "start": 5.874,
+  "end": 7.424,
+  "drop": false
+ },
+ {
+  "id": "L005",
+  "block": "V002",
+  "slot": "NARRATOR",
+  "char": "",
+  "text": "Kiếp này, bạn là cô lái đò.",
+  "start": 7.424,
+  "end": 9.062,
+  "drop": false
+ },
+ {
+  "id": "L006",
+  "block": "V003",
+  "slot": "NARRATOR",
+  "char": "",
+  "text": "Mẹ bạn chèo đò từ trước khi bạn ra đời.",
+  "start": 9.362,
+  "end": 11.752,
+  "drop": false
+ },
+ {
+  "id": "L007",
+  "block": "V003",
+  "slot": "NARRATOR",
+  "char": "",
+  "text": "Bảy tuổi, bạn ngồi đầu bến, đếm khách giùm mẹ.",
+  "start": 11.752,
+  "end": 14.482,
+  "drop": false
+ },
+ {
+  "id": "L008",
+  "block": "V004",
+  "slot": "NARRATOR",
+  "char": "",
+  "text": "Ông lão ấy qua sông mỗi phiên chợ.",
+  "start": 14.782,
+  "end": 16.762,
+  "drop": false
+ },
+ {
+  "id": "L009",
+  "block": "V004",
+  "slot": "NARRATOR",
+  "char": "",
+  "text": "Lần nào cũng thiếu một đồng.",
+  "start": 16.762,
+  "end": 18.261,
+  "drop": false
+ },
+ {
+  "id": "L010",
+  "block": "V005",
+  "slot": "NARRATOR",
+  "char": "",
+  "text": "Bạn lấy than vạch lên vách.",
+  "start": 18.561,
+  "end": 20.161,
+  "drop": false
+ },
+ {
+  "id": "L011",
+  "block": "V005",
+  "slot": "NARRATOR",
+  "char": "",
+  "text": "Mười lần.",
+  "start": 20.161,
+  "end": 20.841,
+  "drop": false
+ },
+ {
+  "id": "L012",
+  "block": "V005",
+  "slot": "NARRATOR",
+  "char": "",
+  "text": "Rồi một trăm lần.",
+  "start": 20.841,
+  "end": 21.753,
+  "drop": false
+ },
+ {
+  "id": "L013",
+  "block": "V006",
+  "slot": "NARRATOR",
+  "char": "",
+  "text": "Mùa nước lớn, mẹ ốm.",
+  "start": 22.053,
+  "end": 23.753,
+  "drop": false
+ },
+ {
+  "id": "L014",
+  "block": "V006",
+  "slot": "NARRATOR",
+  "char": "",
+  "text": "Hũ gạo trong nhà cạn tới đáy.",
+  "start": 23.753,
+  "end": 25.382,
+  "drop": false
+ },
+ {
+  "id": "L015",
+  "block": "V007",
+  "slot": "NARRATOR",
+  "char": "",
+  "text": "Sáng hôm sau, trước cửa có một xâu tiền.",
+  "start": 25.682,
+  "end": 28.002,
+  "drop": false
+ },
+ {
+  "id": "L016",
+  "block": "V008",
+  "slot": "NARRATOR",
+  "char": "",
+  "text": "Đúng một trăm đồng.",
+  "start": 28.302,
+  "end": 29.421,
+  "drop": false
+ },
+ {
+  "id": "L017",
+  "block": "V009",
+  "slot": "NARRATOR",
+  "char": "",
+  "text": "Bạn chạy ra bến.",
+  "start": 29.721,
+  "end": 31.001,
+  "drop": false
+ },
+ {
+  "id": "L018",
+  "block": "V009",
+  "slot": "NARRATOR",
+  "char": "",
+  "text": "Ông lão đang ngồi đợi đò, như mọi phiên chợ.",
+  "start": 31.001,
+  "end": 33.213,
+  "drop": false
+ },
+ {
+  "id": "L019",
+  "block": "V010",
+  "slot": "NARRATOR",
+  "char": "",
+  "text": "Bạn đỡ ông xuống bậc.",
+  "start": 33.513,
+  "end": 34.483,
+  "drop": false
+ },
+ {
+  "id": "L020",
+  "block": "V010",
+  "slot": "NARRATOR",
+  "char": "",
+  "text": "Ông móc túi.",
+  "start": 34.483,
+  "end": 35.463,
+  "drop": false
+ },
+ {
+  "id": "L021",
+  "block": "V010",
+  "slot": "NARRATOR",
+  "char": "",
+  "text": "Lần này, người nói là bạn.",
+  "start": 35.463,
+  "end": 36.773,
+  "drop": false
+ },
+ {
+  "id": "L022",
+  "block": "V010",
+  "slot": "NARRATOR",
+  "char": "",
+  "text": "Để đó.",
+  "start": 36.773,
+  "end": 37.406,
+  "drop": false
+ },
+ {
+  "id": "L023",
+  "block": "V011",
+  "slot": "NARRATOR",
+  "char": "",
+  "text": "Chuyện này có thật không?",
+  "start": 37.706,
+  "end": 39.036,
+  "drop": false
+ },
+ {
+  "id": "L024",
+  "block": "V011",
+  "slot": "NARRATOR",
+  "char": "",
+  "text": "Bến đò và chợ phiên là thật.",
+  "start": 39.036,
+  "end": 40.716,
+  "drop": false
+ },
+ {
+  "id": "L025",
+  "block": "V011",
+  "slot": "NARRATOR",
+  "char": "",
+  "text": "Bạn và ông lão là dựng thêm.",
+  "start": 40.716,
+  "end": 42.426,
+  "drop": false
+ },
+ {
+  "id": "L026",
+  "block": "V012",
+  "slot": "NARRATOR",
+  "char": "",
+  "text": "Là bạn, bạn đếm, hay để đó?",
+  "start": 42.726,
+  "end": 44.726,
+  "drop": false
+ }
+]

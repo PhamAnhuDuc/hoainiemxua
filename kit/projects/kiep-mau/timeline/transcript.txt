@@ -1,0 +1,26 @@
+[   0.50 -    1.99] V001 NARRATOR  Bến đò lúc chạng vạng.
+[   1.99 -    4.97] V001 NARRATOR  Một ông lão bước xuống, không trả tiền, chỉ nói hai chữ.
+[   4.97 -    5.57] V001 NARRATOR  Để đó.
+[   5.87 -    7.42] V002 NARRATOR  Đây là kiếp mẫu của bạn.
+[   7.42 -    9.06] V002 NARRATOR  Kiếp này, bạn là cô lái đò.
+[   9.36 -   11.75] V003 NARRATOR  Mẹ bạn chèo đò từ trước khi bạn ra đời.
+[  11.75 -   14.48] V003 NARRATOR  Bảy tuổi, bạn ngồi đầu bến, đếm khách giùm mẹ.
+[  14.78 -   16.76] V004 NARRATOR  Ông lão ấy qua sông mỗi phiên chợ.
+[  16.76 -   18.26] V004 NARRATOR  Lần nào cũng thiếu một đồng.
+[  18.56 -   20.16] V005 NARRATOR  Bạn lấy than vạch lên vách.
+[  20.16 -   20.84] V005 NARRATOR  Mười lần.
+[  20.84 -   21.75] V005 NARRATOR  Rồi một trăm lần.
+[  22.05 -   23.75] V006 NARRATOR  Mùa nước lớn, mẹ ốm.
+[  23.75 -   25.38] V006 NARRATOR  Hũ gạo trong nhà cạn tới đáy.
+[  25.68 -   28.00] V007 NARRATOR  Sáng hôm sau, trước cửa có một xâu tiền.
+[  28.30 -   29.42] V008 NARRATOR  Đúng một trăm đồng.
+[  29.72 -   31.00] V009 NARRATOR  Bạn chạy ra bến.
+[  31.00 -   33.21] V009 NARRATOR  Ông lão đang ngồi đợi đò, như mọi phiên chợ.
+[  33.51 -   34.48] V010 NARRATOR  Bạn đỡ ông xuống bậc.
+[  34.48 -   35.46] V010 NARRATOR  Ông móc túi.
+[  35.46 -   36.77] V010 NARRATOR  Lần này, người nói là bạn.
+[  36.77 -   37.41] V010 NARRATOR  Để đó.
+[  37.71 -   39.04] V011 NARRATOR  Chuyện này có thật không?
+[  39.04 -   40.72] V011 NARRATOR  Bến đò và chợ phiên là thật.
+[  40.72 -   42.43] V011 NARRATOR  Bạn và ông lão là dựng thêm.
+[  42.73 -   44.73] V012 NARRATOR  Là bạn, bạn đếm, hay để đó?

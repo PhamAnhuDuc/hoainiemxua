@@ -1,0 +1,122 @@
+[
+ {
+  "id": "V001",
+  "slot": "NARRATOR",
+  "char": "",
+  "drop": false,
+  "text": "Bến đò lúc chạng vạng. Một ông lão bước xuống, không trả tiền, chỉ nói hai chữ. Để đó.",
+  "start": 0.5,
+  "end": 5.574,
+  "file": "1.wav"
+ },
+ {
+  "id": "V002",
+  "slot": "NARRATOR",
+  "char": "",
+  "drop": false,
+  "text": "Đây là kiếp mẫu của bạn. Kiếp này, bạn là cô lái đò.",
+  "start": 5.874,
+  "end": 9.062,
+  "file": "2.wav"
+ },
+ {
+  "id": "V003",
+  "slot": "NARRATOR",
+  "char": "",
+  "drop": false,
+  "text": "Mẹ bạn chèo đò từ trước khi bạn ra đời. Bảy tuổi, bạn ngồi đầu bến, đếm khách giùm mẹ.",
+  "start": 9.362,
+  "end": 14.482,
+  "file": "3.wav"
+ },
+ {
+  "id": "V004",
+  "slot": "NARRATOR",
+  "char": "",
+  "drop": false,
+  "text": "Ông lão ấy qua sông mỗi phiên chợ. Lần nào cũng thiếu một đồng.",
+  "start": 14.782,
+  "end": 18.261,
+  "file": "4.wav"
+ },
+ {
+  "id": "V005",
+  "slot": "NARRATOR",
+  "char": "",
+  "drop": false,
+  "text": "Bạn lấy than vạch lên vách. Mười lần. Rồi một trăm lần.",
+  "start": 18.561,
+  "end": 21.753,
+  "file": "5.wav"
+ },
+ {
+  "id": "V006",
+  "slot": "NARRATOR",
+  "char": "",
+  "drop": false,
+  "text": "Mùa nước lớn, mẹ ốm. Hũ gạo trong nhà cạn tới đáy.",
+  "start": 22.053,
+  "end": 25.382,
+  "file": "6.wav"
+ },
+ {
+  "id": "V007",
+  "slot": "NARRATOR",
+  "char": "",
+  "drop": false,
+  "text": "Sáng hôm sau, trước cửa có một xâu tiền.",
+  "start": 25.682,
+  "end": 28.002,
+  "file": "7.wav"
+ },
+ {
+  "id": "V008",
+  "slot": "NARRATOR",
+  "char": "",
+  "drop": false,
+  "text": "Đúng một trăm đồng.",
+  "start": 28.302,
+  "end": 29.421,
+  "file": "8.wav"
+ },
+ {
+  "id": "V009",
+  "slot": "NARRATOR",
+  "char": "",
+  "drop": false,
+  "text": "Bạn chạy ra bến. Ông lão đang ngồi đợi đò, như mọi phiên chợ.",
+  "start": 29.721,
+  "end": 33.213,
+  "file": "9.wav"
+ },
+ {
+  "id": "V010",
+  "slot": "NARRATOR",
+  "char": "",
+  "drop": false,
+  "text": "Bạn đỡ ông xuống bậc. Ông móc túi. Lần này, người nói là bạn. Để đó.",
+  "start": 33.513,
+  "end": 37.406,
+  "file": "10.wav"
+ },
+ {
+  "id": "V011",
+  "slot": "NARRATOR",
+  "char": "",
+  "drop": false,
+  "text": "Chuyện này có thật không? Bến đò và chợ phiên là thật. Bạn và ông lão là dựng thêm.",
+  "start": 37.706,
+  "end": 42.426,
+  "file": "11.wav"
+ },
+ {
+  "id": "V012",
+  "slot": "NARRATOR",
+  "char": "",
+  "drop": false,
+  "text": "Là bạn, bạn đếm, hay để đó?",
+  "start": 42.726,
+  "end": 44.726,
+  "file": "12.wav"
+ }
+]

@@ -1,0 +1,417 @@
+{
+ "title": "Nếu Bạn Sinh Ra Là Cô Lái Đò (mẫu)",
+ "kiep": 1,
+ "nam": 1880,
+ "nuoc": "viet",
+ "vai": {
+  "ban": {
+   "tu": "hangrong",
+   "tuoi": 18,
+   "boMac": "laodong"
+  },
+  "me": {
+   "tu": "nongphu",
+   "tuoi": 42
+  },
+  "ong": {
+   "tu": "onglao",
+   "tuoi": 70
+  }
+ },
+ "hien": {
+  "một trăm": "100"
+ },
+ "nghi": {
+  "7": 0.8,
+  "8": 1.2
+ },
+ "nhac": [
+  {
+   "d": 1,
+   "bed": "kpke"
+  },
+  {
+   "d": 6,
+   "bed": "kpbuon"
+  },
+  {
+   "d": 8,
+   "bed": "none"
+  },
+  {
+   "d": 9,
+   "bed": "kpam"
+  },
+  {
+   "d": 11,
+   "bed": "kpket"
+  }
+ ],
+ "canh": [
+  {
+   "d": 1,
+   "tpl": "canh",
+   "canh": "bendo",
+   "goc": "toan",
+   "gio": "chieu",
+   "may": "day",
+   "nguoi": [
+    {
+     "vai": "ong",
+     "tu": [
+      -520,
+      430
+     ],
+     "den": [
+      -150,
+      430
+     ],
+     "kieu": "dicong"
+    },
+    {
+     "vai": {
+      "goi": "ban",
+      "tuoi": 18
+     },
+     "x": 190,
+     "z": 430,
+     "the": "dung",
+     "xoay": -0.5
+    }
+   ],
+   "y": "Ông lão ra bến"
+  },
+  {
+   "d": 1,
+   "cau": "chỉ nói",
+   "tpl": "canmat",
+   "canh": "bendo",
+   "gio": "chieu",
+   "nguoi": [
+    {
+     "vai": "ong",
+     "bc": "lanhlung"
+    },
+    {
+     "vai": {
+      "goi": "ban",
+      "tuoi": 18
+     },
+     "bc": "nghingo"
+    }
+   ],
+   "chu": [
+    {
+     "k": "thoai",
+     "s": "Để đó.",
+     "nguoi": 0,
+     "at": "Để đó"
+    }
+   ],
+   "y": "Câu cụt lần 1"
+  },
+  {
+   "d": 2,
+   "tpl": "dohoa",
+   "in": "dip",
+   "kieu": "kiep",
+   "so": 1,
+   "ten": "Cô lái đò",
+   "nam": "Một bến sông, cuối thế kỷ 19",
+   "vai": {
+    "goi": "ban",
+    "tuoi": 18
+   }
+  },
+  {
+   "d": 3,
+   "tpl": "canh",
+   "in": "fade",
+   "canh": "bendo",
+   "goc": "trung",
+   "gio": "sang",
+   "nho": 1,
+   "nguoi": [
+    {
+     "vai": {
+      "goi": "me",
+      "tuoi": 28
+     },
+     "x": 230,
+     "z": 430,
+     "the": "xachnuoc"
+    },
+    {
+     "vai": {
+      "tu": "begai",
+      "tuoi": 7
+     },
+     "x": -20,
+     "z": 420,
+     "the": "ngoixom",
+     "bc": "vui",
+     "xoay": 0.4
+    }
+   ],
+   "y": "Bảy tuổi, đếm khách"
+  },
+  {
+   "d": 4,
+   "tpl": "canh",
+   "canh": "choque",
+   "goc": "toan",
+   "gio": "sang",
+   "nguoi": [
+    {
+     "vai": "ong",
+     "tu": [
+      -420,
+      430
+     ],
+     "den": [
+      120,
+      430
+     ],
+     "kieu": "dicong"
+    },
+    {
+     "dam": {
+      "vai": [
+       "nongdan",
+       "nongphu",
+       "hangrong",
+       "balao"
+      ],
+      "n": 7,
+      "x": [
+       -760,
+       760
+      ],
+      "z": [
+       640,
+       900
+      ],
+      "the": [
+       "dung",
+       "chi"
+      ],
+      "nhin": 0
+     }
+    }
+   ],
+   "y": "Phiên chợ đông"
+  },
+  {
+   "d": 4,
+   "cau": "Lần nào",
+   "tpl": "canvat",
+   "vat": "tienxau",
+   "tt": "cu",
+   "canh": "bendo",
+   "gio": "chieu"
+  },
+  {
+   "d": 5,
+   "tpl": "dohoa",
+   "kieu": "vach",
+   "tu": 10,
+   "den": 100,
+   "chu": "lần thiếu"
+  },
+  {
+   "d": 6,
+   "tpl": "canh",
+   "canh": "nhagian",
+   "goc": "trung",
+   "gio": "dem",
+   "am": "muadem",
+   "nguoi": [
+    {
+     "vai": "me",
+     "x": 70,
+     "z": 430,
+     "the": "ngoi",
+     "bc": "met",
+     "xoay": 0.4
+    },
+    {
+     "vai": "ban",
+     "x": 330,
+     "z": 420,
+     "the": "ngoixom",
+     "bc": "buon",
+     "xoay": -0.6
+    }
+   ],
+   "y": "Mẹ ốm, con ngồi bên"
+  },
+  {
+   "d": 6,
+   "cau": "Hũ gạo",
+   "tpl": "canvat",
+   "vat": "hugao",
+   "tt": "cu",
+   "canh": "beprom",
+   "gio": "dem",
+   "may": {
+    "zoom": [
+     1,
+     1.2
+    ]
+   }
+  },
+  {
+   "d": 7,
+   "tpl": "canh",
+   "canh": "sannha",
+   "goc": "trung",
+   "gio": "sang",
+   "nguoi": [
+    {
+     "vai": {
+      "goi": "ban",
+      "tuoi": 18
+     },
+     "tu": [
+      -40,
+      430
+     ],
+     "den": [
+      -260,
+      430
+     ],
+     "kieu": "diben",
+     "khi": [
+      {
+       "at": "xâu tiền",
+       "the": "mai",
+       "bc": "soc"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "d": 8,
+   "tpl": "canvat",
+   "vat": "tienxau",
+   "tt": "moi",
+   "canh": "sannha",
+   "gio": "sang",
+   "may": {
+    "zoom": [
+     1,
+     1.25
+    ]
+   },
+   "y": "Câu lật: không người, không nhạc"
+  },
+  {
+   "d": 9,
+   "tpl": "canh",
+   "canh": "bendo",
+   "goc": "toan",
+   "gio": "sang",
+   "nguoi": [
+    {
+     "vai": {
+      "goi": "ban",
+      "tuoi": 18
+     },
+     "tu": [
+      -620,
+      430
+     ],
+     "den": [
+      -60,
+      430
+     ],
+     "kieu": "chay",
+     "bc": "so"
+    },
+    {
+     "vai": "ong",
+     "x": 240,
+     "z": 440,
+     "the": "ngoixom",
+     "xoay": -0.5
+    }
+   ],
+   "y": "Về lại đúng góc mở đầu"
+  },
+  {
+   "d": 10,
+   "tpl": "canh",
+   "canh": "bendo",
+   "goc": "trung",
+   "gio": "sang",
+   "nguoi": [
+    {
+     "doi": "loidi",
+     "vai": {
+      "goi": "ban",
+      "tuoi": 18
+     },
+     "voi": "ong",
+     "tu": [
+      -40,
+      430
+     ],
+     "den": [
+      260,
+      430
+     ]
+    }
+   ]
+  },
+  {
+   "d": 10,
+   "cau": "Lần này",
+   "tpl": "canmat",
+   "canh": "bendo",
+   "gio": "sang",
+   "vai": {
+    "goi": "ban",
+    "tuoi": 18
+   },
+   "bc": "thuong_yeu",
+   "chu": [
+    {
+     "k": "thoai",
+     "s": "Để đó.",
+     "nguoi": 0,
+     "at": "Để đó"
+    }
+   ],
+   "y": "Câu cụt đổi người nói"
+  },
+  {
+   "d": 11,
+   "tpl": "dohoa",
+   "in": "dip",
+   "kieu": "thatdung",
+   "that": [
+    "Bến đò, chợ phiên"
+   ],
+   "dung": [
+    "Bạn và ông lão",
+    "Xâu tiền trước cửa"
+   ],
+   "at": [
+    "Bến đò",
+    "Bạn và"
+   ],
+   "nguon": "dự án mẫu, không phải tập thật"
+  },
+  {
+   "d": 12,
+   "tpl": "dohoa",
+   "kieu": "hoi",
+   "hoi": "Là bạn, bạn đếm hay để đó?",
+   "a": "ĐẾM",
+   "b": "ĐỂ ĐÓ",
+   "atA": "bạn đếm",
+   "atB": "để đó"
+  }
+ ]
+}

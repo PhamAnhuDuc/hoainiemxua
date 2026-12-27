@@ -1,0 +1,7593 @@
+{
+ "canh": {
+  "conglang": {
+   "nhan": "Cổng làng cây đa",
+   "nhom": "lang",
+   "ngoai": 1,
+   "gio": "chieu",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "thap"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     300
+    ],
+    "trai": [
+     -300,
+     360
+    ],
+    "phai": [
+     300,
+     330
+    ],
+    "cong": [
+     0,
+     1250
+    ],
+    "quan": [
+     420,
+     700
+    ]
+   }
+  },
+  "dinhlang": {
+   "nhan": "Đình làng",
+   "nhom": "lang",
+   "ngoai": 1,
+   "gio": "sang",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "cheo"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     320
+    ],
+    "trai": [
+     -300,
+     400
+    ],
+    "phai": [
+     300,
+     400
+    ],
+    "them": [
+     0,
+     1400
+    ]
+   }
+  },
+  "sannha": {
+   "nhan": "Sân nhà ba gian",
+   "nhom": "lang",
+   "ngoai": 1,
+   "gio": "sang",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "hien"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     250
+    ],
+    "trai": [
+     -240,
+     330
+    ],
+    "phai": [
+     330,
+     300
+    ],
+    "hien": [
+     0,
+     960
+    ]
+   }
+  },
+  "nhagian": {
+   "nhan": "Trong nhà ba gian có bàn thờ",
+   "nhom": "lang",
+   "ngoai": 0,
+   "gio": "sang",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "ben"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     260
+    ],
+    "tho": [
+     0,
+     360
+    ],
+    "trai": [
+     -330,
+     330
+    ],
+    "phai": [
+     300,
+     280
+    ]
+   }
+  },
+  "beprom": {
+   "nhan": "Bếp rơm",
+   "nhom": "lang",
+   "ngoai": 0,
+   "gio": "chieu",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "cua"
+   ],
+   "cho": {
+    "giua": [
+     -30,
+     260
+    ],
+    "bep": [
+     60,
+     370
+    ],
+    "trai": [
+     -260,
+     260
+    ],
+    "phai": [
+     320,
+     260
+    ]
+   }
+  },
+  "ruonglua": {
+   "nhan": "Ruộng lúa",
+   "nhom": "lang",
+   "ngoai": 1,
+   "gio": "sang",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "thap"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     260
+    ],
+    "bo": [
+     0,
+     460
+    ],
+    "trai": [
+     -260,
+     330
+    ],
+    "phai": [
+     260,
+     330
+    ],
+    "ruong": [
+     500,
+     780
+    ]
+   }
+  },
+  "gienglang": {
+   "nhan": "Giếng làng",
+   "nhom": "lang",
+   "ngoai": 1,
+   "gio": "sang",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "thap"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     260
+    ],
+    "gieng": [
+     -230,
+     560
+    ],
+    "phai": [
+     300,
+     420
+    ],
+    "trai": [
+     -300,
+     300
+    ]
+   }
+  },
+  "choque": {
+   "nhan": "Chợ quê",
+   "nhom": "lang",
+   "ngoai": 1,
+   "gio": "sang",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "day"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     320
+    ],
+    "trai": [
+     -420,
+     560
+    ],
+    "phai": [
+     330,
+     540
+    ],
+    "hang": [
+     -420,
+     860
+    ]
+   }
+  },
+  "bendo": {
+   "nhan": "Bến đò",
+   "nhom": "lang",
+   "ngoai": 1,
+   "gio": "chieu",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "thap"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     300
+    ],
+    "ben": [
+     60,
+     640
+    ],
+    "trai": [
+     -260,
+     330
+    ],
+    "phai": [
+     330,
+     330
+    ]
+   }
+  },
+  "lopdo": {
+   "nhan": "Lớp thầy đồ",
+   "nhom": "lang",
+   "ngoai": 0,
+   "gio": "sang",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "ben"
+   ],
+   "cho": {
+    "thay": [
+     0,
+     700
+    ],
+    "giua": [
+     0,
+     230
+    ],
+    "trai": [
+     -300,
+     330
+    ],
+    "phai": [
+     300,
+     330
+    ]
+   }
+  },
+  "chualang": {
+   "nhan": "Chùa làng",
+   "nhom": "lang",
+   "ngoai": 1,
+   "gio": "sang",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "cheo"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     300
+    ],
+    "trai": [
+     -280,
+     420
+    ],
+    "phai": [
+     260,
+     420
+    ],
+    "them": [
+     0,
+     1240
+    ]
+   }
+  },
+  "nghiadia": {
+   "nhan": "Nghĩa địa giữa đồng",
+   "nhom": "lang",
+   "ngoai": 1,
+   "gio": "chieu",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "thap"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     250
+    ],
+    "mo": [
+     160,
+     440
+    ],
+    "trai": [
+     -260,
+     330
+    ],
+    "phai": [
+     420,
+     330
+    ]
+   }
+  },
+  "coloa": {
+   "nhan": "Thành Cổ Loa",
+   "nhom": "vietco",
+   "ngoai": 1,
+   "gio": "sang",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "cong",
+    "thap",
+    "gieng"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     420
+    ],
+    "cong": [
+     0,
+     1180
+    ],
+    "gieng": [
+     -420,
+     330
+    ],
+    "trong": [
+     520,
+     420
+    ],
+    "san": [
+     -120,
+     700
+    ]
+   }
+  },
+  "dienaulac": {
+   "nhan": "Điện vua Âu Lạc",
+   "nhom": "vietco",
+   "ngoai": 1,
+   "gio": "chieu",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "thap",
+    "buc"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     560
+    ],
+    "buc": [
+     0,
+     1120
+    ],
+    "trai": [
+     -300,
+     700
+    ],
+    "phai": [
+     300,
+     700
+    ],
+    "no": [
+     560,
+     700
+    ]
+   }
+  },
+  "xuongduc": {
+   "nhan": "Xưởng đúc nỏ và mũi tên đồng",
+   "nhom": "vietco",
+   "ngoai": 0,
+   "gio": "chieu",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "lo",
+    "ban"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     620
+    ],
+    "lo": [
+     -420,
+     860
+    ],
+    "ban": [
+     120,
+     840
+    ],
+    "ten": [
+     560,
+     760
+    ]
+   }
+  },
+  "biencungduong": {
+   "nhan": "Bờ biển cùng đường",
+   "nhom": "vietco",
+   "ngoai": 1,
+   "gio": "chieu",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "thap",
+    "bien"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     420
+    ],
+    "meo": [
+     -200,
+     760
+    ],
+    "da": [
+     -520,
+     1060
+    ],
+    "bien": [
+     0,
+     1500
+    ]
+   }
+  },
+  "langaulac": {
+   "nhan": "Làng Âu Lạc",
+   "nhom": "vietco",
+   "ngoai": 1,
+   "gio": "sang",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "thap",
+    "nha"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     460
+    ],
+    "duong": [
+     20,
+     860
+    ],
+    "nha": [
+     -520,
+     900
+    ],
+    "ao": [
+     880,
+     1050
+    ],
+    "trong": [
+     -320,
+     560
+    ]
+   }
+  },
+  "bachdang": {
+   "nhan": "Toàn cảnh trận Bạch Đằng",
+   "nhom": "vietco",
+   "ngoai": 1,
+   "gio": "sang",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "song",
+    "thap",
+    "coc"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     420
+    ],
+    "bo": [
+     -200,
+     620
+    ],
+    "co": [
+     -60,
+     420
+    ],
+    "giao": [
+     -460,
+     640
+    ],
+    "cung": [
+     520,
+     700
+    ]
+   }
+  },
+  "dienhong": {
+   "nhan": "Điện Diên Hồng",
+   "nhom": "vietco",
+   "ngoai": 0,
+   "gio": "sang",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "ngai",
+    "thap"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     560
+    ],
+    "ngai": [
+     0,
+     900
+    ],
+    "chieu": [
+     -250,
+     560
+    ],
+    "be": [
+     250,
+     560
+    ]
+   }
+  },
+  "doanhtran": {
+   "nhan": "Doanh trại quân Trần",
+   "nhom": "vietco",
+   "ngoai": 1,
+   "gio": "chieu",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "co",
+    "thap"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     480
+    ],
+    "trong": [
+     0,
+     700
+    ],
+    "giao": [
+     -520,
+     900
+    ],
+    "khien": [
+     560,
+     960
+    ]
+   }
+  },
+  "bocamcoc": {
+   "nhan": "Bờ sông cắm cọc",
+   "nhom": "vietco",
+   "ngoai": 1,
+   "gio": "dem",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "coc",
+    "thap"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     440
+    ],
+    "bo": [
+     -200,
+     620
+    ],
+    "coc": [
+     -300,
+     900
+    ]
+   }
+  },
+  "yentu": {
+   "nhan": "Am mây Yên Tử",
+   "nhom": "vietco",
+   "ngoai": 1,
+   "gio": "sang",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "am",
+    "thap"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     520
+    ],
+    "am": [
+     0,
+     1100
+    ],
+    "ban": [
+     300,
+     620
+    ]
+   }
+  },
+  "cungtran": {
+   "nhan": "Sân điện Thăng Long",
+   "nhom": "vietco",
+   "ngoai": 1,
+   "gio": "sang",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "dien",
+    "them",
+    "thap"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     540
+    ],
+    "them": [
+     0,
+     1340
+    ],
+    "huongan": [
+     0,
+     800
+    ],
+    "trai": [
+     -320,
+     640
+    ],
+    "phai": [
+     320,
+     640
+    ]
+   }
+  },
+  "congthanhtran": {
+   "nhan": "Cổng thành Thăng Long",
+   "nhom": "vietco",
+   "ngoai": 1,
+   "gio": "chieu",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "thap",
+    "cong"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     600
+    ],
+    "cong": [
+     0,
+     1850
+    ],
+    "trai": [
+     -360,
+     900
+    ],
+    "phai": [
+     360,
+     900
+    ]
+   }
+  },
+  "kechotran": {
+   "nhan": "Kẻ Chợ Thăng Long",
+   "nhom": "vietco",
+   "ngoai": 1,
+   "gio": "sang",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "thap",
+    "sap"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     700
+    ],
+    "pho": [
+     0,
+     1500
+    ],
+    "trai": [
+     -330,
+     1000
+    ],
+    "phai": [
+     330,
+     1000
+    ]
+   }
+  },
+  "bencangtran": {
+   "nhan": "Thương cảng Vân Đồn",
+   "nhom": "vietco",
+   "ngoai": 1,
+   "gio": "sang",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "thap",
+    "ben",
+    "bien"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     900
+    ],
+    "cautau": [
+     0,
+     2200
+    ],
+    "trai": [
+     -520,
+     1200
+    ],
+    "phai": [
+     520,
+     1200
+    ]
+   }
+  },
+  "langtran": {
+   "nhan": "Lăng Trần ở An Sinh",
+   "nhom": "vietco",
+   "ngoai": 1,
+   "gio": "chieu",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "thap",
+    "bia"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     700
+    ],
+    "thandao": [
+     0,
+     1400
+    ],
+    "trai": [
+     -330,
+     900
+    ],
+    "phai": [
+     330,
+     900
+    ]
+   }
+  },
+  "tranthuy": {
+   "nhan": "Thuỷ chiến sông Hồng",
+   "nhom": "vietco",
+   "ngoai": 1,
+   "gio": "sang",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "thap",
+    "bo"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     1000
+    ],
+    "bo": [
+     -200,
+     900
+    ],
+    "trai": [
+     -760,
+     980
+    ],
+    "phai": [
+     780,
+     1000
+    ]
+   }
+  },
+  "daiquan": {
+   "nhan": "Đại quân kéo sang",
+   "nhom": "vietco",
+   "ngoai": 1,
+   "gio": "chieu",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "thap"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     1000
+    ],
+    "trai": [
+     -900,
+     1100
+    ],
+    "phai": [
+     900,
+     1100
+    ]
+   }
+  },
+  "hamdoi": {
+   "nhan": "Hạm đội ngoài khơi",
+   "nhom": "vietco",
+   "ngoai": 1,
+   "gio": "chieu",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "thap"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     1000
+    ],
+    "trai": [
+     -900,
+     1100
+    ],
+    "phai": [
+     900,
+     1100
+    ]
+   }
+  },
+  "haucan": {
+   "nhan": "Bến thuyền lương",
+   "nhom": "vietco",
+   "ngoai": 1,
+   "gio": "sang",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "thap",
+    "ben"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     900
+    ],
+    "cau": [
+     -200,
+     2100
+    ],
+    "bo": [
+     300,
+     1200
+    ],
+    "trai": [
+     -800,
+     1000
+    ],
+    "phai": [
+     800,
+     1050
+    ]
+   }
+  },
+  "lamson": {
+   "nhan": "Căn cứ Lam Sơn",
+   "nhom": "vietco",
+   "ngoai": 1,
+   "gio": "sang",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "co",
+    "thap"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     480
+    ],
+    "bep": [
+     -280,
+     540
+    ],
+    "bia": [
+     300,
+     460
+    ],
+    "doi": [
+     -520,
+     840
+    ]
+   }
+  },
+  "chilang": {
+   "nhan": "Ải Chi Lăng",
+   "nhom": "vietco",
+   "ngoai": 1,
+   "gio": "chieu",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "ai",
+    "thap"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     460
+    ],
+    "ai": [
+     0,
+     900
+    ],
+    "vach": [
+     -700,
+     620
+    ],
+    "duong": [
+     0,
+     1100
+    ]
+   }
+  },
+  "dongquan": {
+   "nhan": "Thành Đông Quan bị vây",
+   "nhom": "vietco",
+   "ngoai": 1,
+   "gio": "chieu",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "thanh",
+    "thap"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     460
+    ],
+    "vay": [
+     -560,
+     1100
+    ],
+    "co": [
+     0,
+     900
+    ],
+    "phao": [
+     -820,
+     760
+    ]
+   }
+  },
+  "hoguom": {
+   "nhan": "Hồ Gươm — trả gươm",
+   "nhom": "vietco",
+   "ngoai": 1,
+   "gio": "sang",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "ho",
+    "rua",
+    "thap"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     420
+    ],
+    "bo": [
+     -320,
+     500
+    ],
+    "rua": [
+     -120,
+     760
+    ]
+   }
+  },
+  "lamkinh": {
+   "nhan": "Sân điện Lam Kinh",
+   "nhom": "vietco",
+   "ngoai": 1,
+   "gio": "sang",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "dien",
+    "thap"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     520
+    ],
+    "them": [
+     0,
+     1300
+    ],
+    "huongan": [
+     0,
+     760
+    ],
+    "trai": [
+     -300,
+     620
+    ],
+    "phai": [
+     300,
+     620
+    ]
+   }
+  },
+  "rungcotich": {
+   "nhan": "Khu rừng gốc đa",
+   "nhom": "vietco",
+   "ngoai": 1,
+   "gio": "sang",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "goc",
+    "thap"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     500
+    ],
+    "goc": [
+     -120,
+     600
+    ],
+    "riu": [
+     230,
+     660
+    ],
+    "cui": [
+     -420,
+     540
+    ]
+   }
+  },
+  "leugocda": {
+   "nhan": "Túp lều gốc đa",
+   "nhom": "vietco",
+   "ngoai": 1,
+   "gio": "chieu",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "leu",
+    "thap"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     480
+    ],
+    "cua": [
+     200,
+     700
+    ],
+    "cui": [
+     -180,
+     560
+    ],
+    "goccay": [
+     -520,
+     900
+    ]
+   }
+  },
+  "daohoang": {
+   "nhan": "Đảo hoang trồng dưa",
+   "nhom": "vietco",
+   "ngoai": 1,
+   "gio": "sang",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "ruong",
+    "bien",
+    "thap"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     500
+    ],
+    "ruong": [
+     -300,
+     660
+    ],
+    "leu": [
+     520,
+     840
+    ],
+    "bai": [
+     -760,
+     1000
+    ]
+   }
+  },
+  "aolang": {
+   "nhan": "Bờ ao làng",
+   "nhom": "vietco",
+   "ngoai": 1,
+   "gio": "chieu",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "ao",
+    "thap"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     500
+    ],
+    "bo": [
+     -280,
+     640
+    ],
+    "hu": [
+     380,
+     680
+    ]
+   }
+  },
+  "nuitanvien": {
+   "nhan": "Núi Tản Viên nước dâng",
+   "nhom": "vietco",
+   "ngoai": 1,
+   "gio": "chieu",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "nui",
+    "nuoc",
+    "thap"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     500
+    ],
+    "bo": [
+     -420,
+     660
+    ],
+    "chan": [
+     0,
+     900
+    ]
+   }
+  },
+  "bepvua": {
+   "nhan": "Bếp vua",
+   "nhom": "cung",
+   "ngoai": 0,
+   "gio": "dem",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "cua",
+    "san"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     60
+    ],
+    "bep": [
+     250,
+     520
+    ],
+    "cua": [
+     -560,
+     380
+    ],
+    "trai": [
+     -300,
+     100
+    ],
+    "phai": [
+     330,
+     100
+    ]
+   }
+  },
+  "sandien": {
+   "nhan": "Sân điện sớm mai",
+   "nhom": "cung",
+   "ngoai": 1,
+   "gio": "sang",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "thap"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     250
+    ],
+    "trai": [
+     -420,
+     420
+    ],
+    "phai": [
+     420,
+     420
+    ],
+    "them": [
+     0,
+     1560
+    ],
+    "quantrai": [
+     -420,
+     1000
+    ],
+    "quanphai": [
+     420,
+     1000
+    ]
+   }
+  },
+  "trongdien": {
+   "nhan": "Trong điện thiết triều",
+   "nhom": "cung",
+   "ngoai": 0,
+   "gio": "sang",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "ben",
+    "ra"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     200
+    ],
+    "quy": [
+     0,
+     420
+    ],
+    "trai": [
+     -200,
+     480
+    ],
+    "phai": [
+     200,
+     480
+    ],
+    "ngai": [
+     0,
+     1010
+    ],
+    "quantrai": [
+     -560,
+     420
+    ],
+    "quanphai": [
+     560,
+     420
+    ]
+   }
+  },
+  "congthanh": {
+   "nhan": "Cổng thành Ngọ Môn",
+   "nhom": "cung",
+   "ngoai": 1,
+   "gio": "sang",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "thap"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     420
+    ],
+    "cong": [
+     0,
+     1950
+    ],
+    "trai": [
+     -300,
+     700
+    ],
+    "phai": [
+     300,
+     700
+    ]
+   }
+  },
+  "hanhlang": {
+   "nhan": "Hành lang cung",
+   "nhom": "cung",
+   "ngoai": 0,
+   "gio": "sang",
+   "goc": [
+    "toan",
+    "trung",
+    "ngang",
+    "can"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     300
+    ],
+    "xa": [
+     0,
+     1100
+    ],
+    "trai": [
+     -120,
+     200
+    ],
+    "phai": [
+     110,
+     250
+    ]
+   }
+  },
+  "phongcungnu": {
+   "nhan": "Phòng cung nữ ở chung",
+   "nhom": "cung",
+   "ngoai": 0,
+   "gio": "dem",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "ben"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     300
+    ],
+    "trai": [
+     -420,
+     300
+    ],
+    "phai": [
+     420,
+     300
+    ],
+    "ban": [
+     0,
+     700
+    ]
+   }
+  },
+  "phongphi": {
+   "nhan": "Phòng phi tần",
+   "nhom": "cung",
+   "ngoai": 0,
+   "gio": "sang",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "ben"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     200
+    ],
+    "giuong": [
+     -430,
+     480
+    ],
+    "sap": [
+     400,
+     460
+    ],
+    "phai": [
+     260,
+     160
+    ]
+   }
+  },
+  "vuonngu": {
+   "nhan": "Vườn ngự có hồ sen",
+   "nhom": "cung",
+   "ngoai": 1,
+   "gio": "sang",
+   "goc": [
+    "toan",
+    "trung",
+    "cau",
+    "can"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     300
+    ],
+    "trai": [
+     -300,
+     280
+    ],
+    "phai": [
+     330,
+     280
+    ],
+    "bo": [
+     0,
+     540
+    ]
+   }
+  },
+  "khoao": {
+   "nhan": "Kho áo",
+   "nhom": "cung",
+   "ngoai": 0,
+   "gio": "sang",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "ben"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     260
+    ],
+    "trai": [
+     -330,
+     330
+    ],
+    "phai": [
+     330,
+     300
+    ]
+   }
+  },
+  "thaiy": {
+   "nhan": "Phòng thái y",
+   "nhom": "cung",
+   "ngoai": 0,
+   "gio": "trua",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "ben"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     200
+    ],
+    "bat": [
+     -300,
+     330
+    ],
+    "thuoc": [
+     560,
+     330
+    ],
+    "phai": [
+     260,
+     260
+    ]
+   }
+  },
+  "nhahat": {
+   "nhan": "Nhà hát cung đình",
+   "nhom": "cung",
+   "ngoai": 0,
+   "gio": "dem",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "xem"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     640
+    ],
+    "san": [
+     0,
+     720
+    ],
+    "trai": [
+     -260,
+     640
+    ],
+    "phai": [
+     260,
+     640
+    ],
+    "xem": [
+     0,
+     120
+    ]
+   }
+  },
+  "langvua": {
+   "nhan": "Lăng vua có hàng tượng đá",
+   "nhom": "cung",
+   "ngoai": 1,
+   "gio": "sang",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "thap"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     300
+    ],
+    "trai": [
+     -220,
+     380
+    ],
+    "phai": [
+     220,
+     380
+    ],
+    "xa": [
+     0,
+     1000
+    ]
+   }
+  },
+  "nhanguc": {
+   "nhan": "Nhà ngục",
+   "nhom": "cung",
+   "ngoai": 0,
+   "gio": "dem",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "ben"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     260
+    ],
+    "tu": [
+     260,
+     420
+    ],
+    "linh": [
+     -60,
+     560
+    ],
+    "phai": [
+     420,
+     300
+    ]
+   }
+  },
+  "cungdem": {
+   "nhan": "Cung đêm đèn lồng",
+   "nhom": "cung",
+   "ngoai": 1,
+   "gio": "dem",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "them"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     300
+    ],
+    "trai": [
+     -300,
+     420
+    ],
+    "phai": [
+     300,
+     420
+    ],
+    "them": [
+     0,
+     1480
+    ]
+   }
+  },
+  "kecho": {
+   "nhan": "Phố Kẻ Chợ",
+   "nhom": "pho",
+   "ngoai": 1,
+   "gio": "sang",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "tiem"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     200
+    ],
+    "trai": [
+     -230,
+     330
+    ],
+    "phai": [
+     220,
+     330
+    ],
+    "tiem": [
+     -240,
+     700
+    ]
+   }
+  },
+  "hoian": {
+   "nhan": "Phố Hội An",
+   "nhom": "pho",
+   "ngoai": 1,
+   "gio": "chieu",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "cau"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     220
+    ],
+    "trai": [
+     -200,
+     330
+    ],
+    "phai": [
+     190,
+     330
+    ],
+    "cau": [
+     0,
+     2100
+    ]
+   }
+  },
+  "thuongcang": {
+   "nhan": "Thương cảng",
+   "nhom": "pho",
+   "ngoai": 1,
+   "gio": "sang",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "nuoc"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     260
+    ],
+    "trai": [
+     -330,
+     300
+    ],
+    "phai": [
+     330,
+     330
+    ],
+    "ban": [
+     -560,
+     640
+    ]
+   }
+  },
+  "xuonggom": {
+   "nhan": "Xưởng gốm",
+   "nhom": "pho",
+   "ngoai": 1,
+   "gio": "chieu",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "lo"
+   ],
+   "cho": {
+    "giua": [
+     60,
+     300
+    ],
+    "xoay": [
+     -430,
+     900
+    ],
+    "trai": [
+     -300,
+     330
+    ],
+    "lo": [
+     240,
+     1000
+    ]
+   }
+  },
+  "loren": {
+   "nhan": "Lò rèn",
+   "nhom": "pho",
+   "ngoai": 1,
+   "gio": "chieu",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "trong"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     260
+    ],
+    "de": [
+     210,
+     640
+    ],
+    "be": [
+     -300,
+     900
+    ],
+    "phai": [
+     330,
+     420
+    ]
+   }
+  },
+  "xuongdet": {
+   "nhan": "Xưởng dệt",
+   "nhom": "pho",
+   "ngoai": 0,
+   "gio": "sang",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "ben"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     260
+    ],
+    "det": [
+     -460,
+     520
+    ],
+    "keo": [
+     300,
+     470
+    ],
+    "quay": [
+     -120,
+     560
+    ]
+   }
+  },
+  "hieuthuoc": {
+   "nhan": "Hiệu thuốc",
+   "nhom": "pho",
+   "ngoai": 0,
+   "gio": "sang",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "ben"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     220
+    ],
+    "thay": [
+     0,
+     640
+    ],
+    "khach": [
+     -140,
+     300
+    ],
+    "phai": [
+     260,
+     260
+    ]
+   }
+  },
+  "catru": {
+   "nhan": "Nhà hát ca trù",
+   "nhom": "pho",
+   "ngoai": 0,
+   "gio": "dem",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "ben"
+   ],
+   "cho": {
+    "dao": [
+     0,
+     400
+    ],
+    "kep": [
+     210,
+     380
+    ],
+    "khach": [
+     -300,
+     420
+    ],
+    "giua": [
+     0,
+     240
+    ]
+   }
+  },
+  "quantro": {
+   "nhan": "Quán trọ ven đường",
+   "nhom": "pho",
+   "ngoai": 1,
+   "gio": "dem",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "ngua"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     260
+    ],
+    "phan": [
+     -300,
+     760
+    ],
+    "ban": [
+     350,
+     560
+    ],
+    "trai": [
+     -330,
+     330
+    ]
+   }
+  },
+  "truongthi": {
+   "nhan": "Trường thi lều chõng",
+   "nhom": "pho",
+   "ngoai": 1,
+   "gio": "sang",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "thap"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     260
+    ],
+    "leu": [
+     -520,
+     720
+    ],
+    "trai": [
+     -260,
+     330
+    ],
+    "phai": [
+     230,
+     360
+    ]
+   }
+  },
+  "nhasan": {
+   "nhan": "Bản nhà sàn",
+   "nhom": "nui",
+   "ngoai": 1,
+   "gio": "chieu",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "thap"
+   ],
+   "cho": {
+    "giua": [
+     60,
+     280
+    ],
+    "thang": [
+     80,
+     940
+    ],
+    "trai": [
+     -300,
+     360
+    ],
+    "phai": [
+     320,
+     380
+    ]
+   }
+  },
+  "bacthang": {
+   "nhan": "Ruộng bậc thang",
+   "nhom": "nui",
+   "ngoai": 1,
+   "gio": "sang",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "cao"
+   ],
+   "cho": {
+    "giua": [
+     80,
+     260
+    ],
+    "trai": [
+     -240,
+     340
+    ],
+    "phai": [
+     280,
+     340
+    ]
+   }
+  },
+  "runggia": {
+   "nhan": "Rừng già",
+   "nhom": "nui",
+   "ngoai": 1,
+   "gio": "sang",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "suoi"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     240
+    ],
+    "trai": [
+     -300,
+     330
+    ],
+    "phai": [
+     260,
+     330
+    ],
+    "cay": [
+     -60,
+     640
+    ]
+   }
+  },
+  "hangda": {
+   "nhan": "Hang đá",
+   "nhom": "nui",
+   "ngoai": 0,
+   "gio": "sang",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "cua"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     240
+    ],
+    "tho": [
+     -330,
+     760
+    ],
+    "chieu": [
+     230,
+     560
+    ],
+    "trai": [
+     -300,
+     330
+    ]
+   }
+  },
+  "chophien": {
+   "nhan": "Chợ phiên vùng cao",
+   "nhom": "nui",
+   "ngoai": 1,
+   "gio": "sang",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "lan"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     260
+    ],
+    "trai": [
+     -260,
+     420
+    ],
+    "phai": [
+     230,
+     420
+    ],
+    "noi": [
+     120,
+     980
+    ]
+   }
+  },
+  "langchai": {
+   "nhan": "Làng chài",
+   "nhom": "bien",
+   "ngoai": 1,
+   "gio": "sang",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "nha"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     260
+    ],
+    "trai": [
+     -300,
+     330
+    ],
+    "phai": [
+     280,
+     330
+    ]
+   }
+  },
+  "thuyenbao": {
+   "nhan": "Thuyền giữa bão",
+   "nhom": "bien",
+   "ngoai": 1,
+   "gio": "dem",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "thap"
+   ],
+   "cho": {
+    "giua": [
+     40,
+     560
+    ],
+    "mui": [
+     -300,
+     580
+    ],
+    "lai": [
+     480,
+     580
+    ]
+   }
+  },
+  "daoxa": {
+   "nhan": "Đảo xa",
+   "nhom": "bien",
+   "ngoai": 1,
+   "gio": "trua",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "tau"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     260
+    ],
+    "coc": [
+     80,
+     860
+    ],
+    "trai": [
+     -300,
+     380
+    ],
+    "phai": [
+     300,
+     380
+    ]
+   }
+  },
+  "venrach": {
+   "nhan": "Nhà lá ven rạch",
+   "nhom": "namky",
+   "ngoai": 1,
+   "gio": "chieu",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "rach"
+   ],
+   "cho": {
+    "giua": [
+     -60,
+     280
+    ],
+    "trai": [
+     -330,
+     380
+    ],
+    "cau": [
+     330,
+     600
+    ],
+    "cua": [
+     -560,
+     920
+    ]
+   }
+  },
+  "chonoi": {
+   "nhan": "Chợ nổi",
+   "nhom": "namky",
+   "ngoai": 1,
+   "gio": "sang",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "song"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     470
+    ],
+    "trai": [
+     -200,
+     480
+    ],
+    "phai": [
+     160,
+     480
+    ]
+   }
+  },
+  "trailinh": {
+   "nhan": "Trại lính trong thành",
+   "nhom": "loan",
+   "ngoai": 1,
+   "gio": "chieu",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "day"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     300
+    ],
+    "bep": [
+     -200,
+     560
+    ],
+    "phai": [
+     330,
+     420
+    ],
+    "hang": [
+     120,
+     860
+    ]
+   }
+  },
+  "thanhvay": {
+   "nhan": "Trong thành bị vây",
+   "nhom": "loan",
+   "ngoai": 1,
+   "gio": "chieu",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "thap"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     300
+    ],
+    "bep": [
+     180,
+     680
+    ],
+    "trai": [
+     -300,
+     420
+    ],
+    "phai": [
+     380,
+     420
+    ],
+    "cong": [
+     0,
+     1900
+    ]
+   }
+  },
+  "chientruong": {
+   "nhan": "Bãi chiến trường sau trận",
+   "nhom": "loan",
+   "ngoai": 1,
+   "gio": "sang",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "thap"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     300
+    ],
+    "co": [
+     180,
+     860
+    ],
+    "trai": [
+     -300,
+     420
+    ],
+    "phai": [
+     420,
+     380
+    ]
+   }
+  },
+  "chayloan": {
+   "nhan": "Đường chạy loạn ban đêm",
+   "nhom": "loan",
+   "ngoai": 1,
+   "gio": "dem",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "thap"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     320
+    ],
+    "thang": [
+     20,
+     940
+    ],
+    "trai": [
+     -130,
+     380
+    ],
+    "phai": [
+     140,
+     340
+    ]
+   }
+  },
+  "tramngua": {
+   "nhan": "Nhà trạm đường cái quan",
+   "nhom": "loan",
+   "ngoai": 1,
+   "gio": "sang",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "duong",
+    "cua",
+    "cao"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     320
+    ],
+    "cua": [
+     40,
+     960
+    ],
+    "hien": [
+     60,
+     1050
+    ],
+    "ngua": [
+     540,
+     760
+    ],
+    "trai": [
+     -320,
+     480
+    ]
+   }
+  },
+  "baixu": {
+   "nhan": "Bãi cỏ ngoài thành",
+   "nhom": "loan",
+   "ngoai": 1,
+   "gio": "trua",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "saulung"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     320
+    ],
+    "coc": [
+     0,
+     900
+    ],
+    "trai": [
+     -300,
+     420
+    ],
+    "phai": [
+     420,
+     420
+    ]
+   }
+  },
+  "phohanoi": {
+   "nhan": "Phố Hà Nội thời Pháp",
+   "nhom": "phap",
+   "ngoai": 1,
+   "gio": "sang",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "goc"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     220
+    ],
+    "voi": [
+     -250,
+     440
+    ],
+    "phai": [
+     260,
+     330
+    ],
+    "xa": [
+     0,
+     1200
+    ]
+   }
+  },
+  "nhaga": {
+   "nhan": "Nhà ga xe lửa",
+   "nhom": "phap",
+   "ngoai": 1,
+   "gio": "sang",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "toa"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     150
+    ],
+    "mep": [
+     60,
+     540
+    ],
+    "trai": [
+     -300,
+     200
+    ],
+    "phai": [
+     360,
+     180
+    ]
+   }
+  },
+  "caosu": {
+   "nhan": "Đồn điền cao su",
+   "nhom": "phap",
+   "ngoai": 1,
+   "gio": "sang",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "xuong"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     280
+    ],
+    "cay": [
+     -250,
+     420
+    ],
+    "phai": [
+     270,
+     420
+    ],
+    "xa": [
+     0,
+     1000
+    ]
+   }
+  },
+  "mothan": {
+   "nhan": "Mỏ than lộ thiên",
+   "nhom": "phap",
+   "ngoai": 1,
+   "gio": "trua",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "thap"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     280
+    ],
+    "day": [
+     90,
+     700
+    ],
+    "trai": [
+     -230,
+     360
+    ],
+    "phai": [
+     230,
+     360
+    ]
+   }
+  },
+  "congduong": {
+   "nhan": "Công đường",
+   "nhom": "phap",
+   "ngoai": 0,
+   "gio": "sang",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "ben"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     260
+    ],
+    "quan": [
+     0,
+     730
+    ],
+    "dan": [
+     0,
+     330
+    ],
+    "linh": [
+     -330,
+     420
+    ],
+    "phai": [
+     300,
+     330
+    ]
+   }
+  },
+  "nhathuong": {
+   "nhan": "Nhà thương",
+   "nhom": "phap",
+   "ngoai": 0,
+   "gio": "sang",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "ben"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     240
+    ],
+    "giuong": [
+     -230,
+     420
+    ],
+    "phai": [
+     220,
+     640
+    ],
+    "cua": [
+     0,
+     1250
+    ]
+   }
+  },
+  "sancungminh": {
+   "nhan": "Sân cung nhà Minh",
+   "nhom": "nuockhac",
+   "ngoai": 1,
+   "gio": "sang",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "thap"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     260
+    ],
+    "trai": [
+     -330,
+     420
+    ],
+    "phai": [
+     330,
+     420
+    ],
+    "them": [
+     0,
+     1500
+    ]
+   }
+  },
+  "phongminh": {
+   "nhan": "Phòng cung nữ nhà Minh",
+   "nhom": "nuockhac",
+   "ngoai": 0,
+   "gio": "dem",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "ben"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     230
+    ],
+    "guong": [
+     -400,
+     400
+    ],
+    "theu": [
+     360,
+     330
+    ],
+    "phai": [
+     240,
+     260
+    ]
+   }
+  },
+  "ngominh": {
+   "nhan": "Ngõ phố nhà Minh",
+   "nhom": "nuockhac",
+   "ngoai": 1,
+   "gio": "chieu",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "cong"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     200
+    ],
+    "quay": [
+     180,
+     520
+    ],
+    "trai": [
+     -220,
+     330
+    ],
+    "xa": [
+     0,
+     1200
+    ]
+   }
+  },
+  "phogeisha": {
+   "nhan": "Phố geisha",
+   "nhom": "nuockhac",
+   "ngoai": 1,
+   "gio": "dem",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "xe"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     200
+    ],
+    "trai": [
+     -220,
+     340
+    ],
+    "phai": [
+     230,
+     340
+    ],
+    "xa": [
+     0,
+     1200
+    ]
+   }
+  },
+  "phongchieu": {
+   "nhan": "Phòng chiếu Nhật",
+   "nhom": "nuockhac",
+   "ngoai": 0,
+   "gio": "sang",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "ben"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     240
+    ],
+    "guong": [
+     -520,
+     560
+    ],
+    "lua": [
+     -60,
+     380
+    ],
+    "phai": [
+     300,
+     340
+    ]
+   }
+  },
+  "phongtiec": {
+   "nhan": "Phòng tiệc Nhật",
+   "nhom": "nuockhac",
+   "ngoai": 0,
+   "gio": "dem",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "ben"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     300
+    ],
+    "mua": [
+     0,
+     620
+    ],
+    "khach": [
+     -330,
+     330
+    ],
+    "phai": [
+     380,
+     320
+    ]
+   }
+  },
+  "denthan": {
+   "nhan": "Đền Nhật dưới tán cây",
+   "nhom": "nuockhac",
+   "ngoai": 1,
+   "gio": "sang",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "thap"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     280
+    ],
+    "cong": [
+     0,
+     1080
+    ],
+    "rua": [
+     560,
+     600
+    ],
+    "trai": [
+     -330,
+     420
+    ]
+   }
+  },
+  "cungtrieu": {
+   "nhan": "Cung Triều Tiên",
+   "nhom": "nuockhac",
+   "ngoai": 1,
+   "gio": "sang",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "thap"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     260
+    ],
+    "ao": [
+     380,
+     640
+    ],
+    "trai": [
+     -330,
+     420
+    ],
+    "them": [
+     0,
+     1500
+    ]
+   }
+  },
+  "hanok": {
+   "nhan": "Nhà hanok",
+   "nhom": "nuockhac",
+   "ngoai": 1,
+   "gio": "chieu",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "bep"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     300
+    ],
+    "hien": [
+     0,
+     1080
+    ],
+    "phan": [
+     -120,
+     560
+    ],
+    "phai": [
+     330,
+     420
+    ]
+   }
+  },
+  "langtrieu": {
+   "nhan": "Làng Triều Tiên",
+   "nhom": "nuockhac",
+   "ngoai": 1,
+   "gio": "sang",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "sau"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     300
+    ],
+    "gieng": [
+     330,
+     660
+    ],
+    "trai": [
+     -320,
+     420
+    ],
+    "phai": [
+     400,
+     380
+    ]
+   }
+  },
+  "nhataytang": {
+   "nhan": "Nhà đá Tây Tạng",
+   "nhom": "nuockhac",
+   "ngoai": 1,
+   "gio": "sang",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "thap"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     300
+    ],
+    "ban": [
+     -240,
+     640
+    ],
+    "trai": [
+     -330,
+     420
+    ],
+    "phai": [
+     360,
+     400
+    ]
+   }
+  },
+  "trongnhada": {
+   "nhan": "Trong nhà đá Tây Tạng",
+   "nhom": "nuockhac",
+   "ngoai": 0,
+   "gio": "sang",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "ben"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     260
+    ],
+    "bep": [
+     -330,
+     440
+    ],
+    "phai": [
+     310,
+     330
+    ],
+    "ngoi": [
+     -20,
+     600
+    ]
+   }
+  },
+  "dongco": {
+   "nhan": "Đồng cỏ Mông Cổ",
+   "nhom": "nuockhac",
+   "ngoai": 1,
+   "gio": "sang",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "thap"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     300
+    ],
+    "ngua": [
+     -170,
+     1500
+    ],
+    "trai": [
+     -300,
+     420
+    ],
+    "phai": [
+     330,
+     420
+    ]
+   }
+  },
+  "trongleu": {
+   "nhan": "Trong lều tròn Mông Cổ",
+   "nhom": "nuockhac",
+   "ngoai": 0,
+   "gio": "sang",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "ngua"
+   ],
+   "cho": {
+    "giua": [
+     -150,
+     0
+    ],
+    "bep": [
+     150,
+     60
+    ],
+    "trai": [
+     -260,
+     120
+    ],
+    "phai": [
+     280,
+     20
+    ]
+   }
+  },
+  "sanbengal": {
+   "nhan": "Sân nhà cổ Ấn Độ",
+   "nhom": "nuockhac",
+   "ngoai": 1,
+   "gio": "sang",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "ben"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     300
+    ],
+    "giuong": [
+     -430,
+     440
+    ],
+    "bep": [
+     330,
+     330
+    ],
+    "trai": [
+     -240,
+     330
+    ]
+   }
+  },
+  "ghat": {
+   "nhan": "Bậc đá bờ sông Hằng",
+   "nhom": "nuockhac",
+   "ngoai": 1,
+   "gio": "sang",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "thap"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     300
+    ],
+    "nuoc": [
+     -190,
+     520
+    ],
+    "bac": [
+     240,
+     700
+    ],
+    "xa": [
+     60,
+     1100
+    ]
+   }
+  },
+  "bennile": {
+   "nhan": "Bến sông Nile",
+   "nhom": "nuockhac",
+   "ngoai": 1,
+   "gio": "sang",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "thap"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     300
+    ],
+    "ben": [
+     180,
+     720
+    ],
+    "trai": [
+     -260,
+     330
+    ],
+    "phai": [
+     330,
+     260
+    ]
+   }
+  },
+  "photrungco": {
+   "nhan": "Phố lát đá trung cổ",
+   "nhom": "nuockhac",
+   "ngoai": 1,
+   "gio": "chieu",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "thap"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     200
+    ],
+    "sap": [
+     -150,
+     480
+    ],
+    "phai": [
+     190,
+     380
+    ],
+    "xa": [
+     0,
+     1100
+    ]
+   }
+  },
+  "sanhlaudai": {
+   "nhan": "Sảnh lâu đài trung cổ",
+   "nhom": "nuockhac",
+   "ngoai": 0,
+   "gio": "chieu",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "ben"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     300
+    ],
+    "lua": [
+     -210,
+     640
+    ],
+    "buc": [
+     0,
+     1300
+    ],
+    "phai": [
+     300,
+     380
+    ]
+   }
+  },
+  "deobien": {
+   "nhan": "Đèo ven biển",
+   "nhom": "nui",
+   "ngoai": 1,
+   "gio": "sang",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "thap",
+    "cao",
+    "bien",
+    "doc"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     330
+    ],
+    "da": [
+     150,
+     620
+    ],
+    "trai": [
+     -420,
+     420
+    ],
+    "phai": [
+     520,
+     420
+    ],
+    "xa": [
+     -1100,
+     700
+    ],
+    "bui": [
+     -560,
+     1180
+    ],
+    "bien": [
+     820,
+     420
+    ],
+    "doc": [
+     -760,
+     420
+    ]
+   }
+  },
+  "trongtram": {
+   "nhan": "Trong nhà trạm dịch",
+   "nhom": "loan",
+   "ngoai": 0,
+   "gio": "sang",
+   "goc": [
+    "toan",
+    "ban",
+    "phan",
+    "vach",
+    "can"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     280
+    ],
+    "ban": [
+     -240,
+     420
+    ],
+    "phan": [
+     330,
+     400
+    ],
+    "phai": [
+     250,
+     300
+    ],
+    "trai": [
+     -330,
+     330
+    ]
+   }
+  },
+  "khachdiem": {
+   "nhan": "Trong khách điếm giang hồ",
+   "nhom": "vohiep",
+   "ngoai": 0,
+   "gio": "dem",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "quay",
+    "ben"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     300
+    ],
+    "ban": [
+     -470,
+     560
+    ],
+    "quay": [
+     -300,
+     980
+    ],
+    "cua": [
+     0,
+     1000
+    ],
+    "trai": [
+     -420,
+     420
+    ],
+    "phai": [
+     420,
+     420
+    ]
+   }
+  },
+  "tuulau": {
+   "nhan": "Tửu lâu Giang Nam trên gác",
+   "nhom": "vohiep",
+   "ngoai": 0,
+   "gio": "chieu",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "song",
+    "ben"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     320
+    ],
+    "ban": [
+     -330,
+     420
+    ],
+    "lancan": [
+     0,
+     900
+    ],
+    "trai": [
+     -420,
+     460
+    ],
+    "phai": [
+     430,
+     1030
+    ]
+   }
+  },
+  "rungtruc": {
+   "nhan": "Rừng trúc",
+   "nhom": "vohiep",
+   "ngoai": 1,
+   "gio": "sang",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "thap",
+    "duong"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     260
+    ],
+    "duong": [
+     -60,
+     700
+    ],
+    "trai": [
+     -320,
+     360
+    ],
+    "phai": [
+     320,
+     360
+    ],
+    "da": [
+     -620,
+     1180
+    ]
+   }
+  },
+  "sonmon": {
+   "nhan": "Cổng sơn môn trên núi",
+   "nhom": "vohiep",
+   "ngoai": 1,
+   "gio": "sang",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "thap",
+    "cong"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     300
+    ],
+    "bac": [
+     0,
+     1900
+    ],
+    "cong": [
+     0,
+     2500
+    ],
+    "trai": [
+     -330,
+     420
+    ],
+    "phai": [
+     330,
+     420
+    ]
+   }
+  },
+  "caday": {
+   "nhan": "Cầu dây qua vực",
+   "nhom": "vohiep",
+   "ngoai": 1,
+   "gio": "sang",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "thap",
+    "vuc"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     1200
+    ],
+    "cau": [
+     -200,
+     1200
+    ],
+    "bo": [
+     -1050,
+     900
+    ],
+    "trai": [
+     -1200,
+     700
+    ],
+    "phai": [
+     1200,
+     700
+    ]
+   }
+  },
+  "daiden": {
+   "nhan": "Đại điện chùa núi",
+   "nhom": "vohiep",
+   "ngoai": 0,
+   "gio": "sang",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "tuong",
+    "ben"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     420
+    ],
+    "quy": [
+     0,
+     700
+    ],
+    "ban": [
+     0,
+     820
+    ],
+    "trai": [
+     -400,
+     560
+    ],
+    "phai": [
+     400,
+     560
+    ],
+    "cua": [
+     0,
+     1180
+    ]
+   }
+  },
+  "sanluyenvo": {
+   "nhan": "Sân luyện võ",
+   "nhom": "vohiep",
+   "ngoai": 1,
+   "gio": "sang",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "thap",
+    "dien"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     500
+    ],
+    "san": [
+     0,
+     900
+    ],
+    "mocnhan": [
+     -560,
+     1400
+    ],
+    "trai": [
+     -420,
+     700
+    ],
+    "phai": [
+     420,
+     700
+    ]
+   }
+  },
+  "luankiem": {
+   "nhan": "Đỉnh núi luận kiếm",
+   "nhom": "vohiep",
+   "ngoai": 1,
+   "gio": "chieu",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "thap",
+    "may"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     500
+    ],
+    "da": [
+     0,
+     900
+    ],
+    "trai": [
+     -420,
+     700
+    ],
+    "phai": [
+     420,
+     700
+    ],
+    "mep": [
+     0,
+     180
+    ]
+   }
+  },
+  "dinhgiaophai": {
+   "nhan": "Cung trên đỉnh núi",
+   "nhom": "vohiep",
+   "ngoai": 1,
+   "gio": "dem",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "thap",
+    "dien"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     500
+    ],
+    "bac": [
+     0,
+     1900
+    ],
+    "dien": [
+     0,
+     3100
+    ],
+    "trai": [
+     -420,
+     800
+    ],
+    "phai": [
+     420,
+     800
+    ]
+   }
+  },
+  "hoatu": {
+   "nhan": "Hang đá có người ở",
+   "nhom": "vohiep",
+   "ngoai": 0,
+   "gio": "dem",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "giuong",
+    "cua"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     350
+    ],
+    "giuong": [
+     -300,
+     560
+    ],
+    "bodoan": [
+     260,
+     520
+    ],
+    "cua": [
+     0,
+     900
+    ],
+    "trai": [
+     -420,
+     500
+    ],
+    "phai": [
+     420,
+     500
+    ]
+   }
+  },
+  "danphong": {
+   "nhan": "Đan phòng luyện thuốc",
+   "nhom": "vohiep",
+   "ngoai": 0,
+   "gio": "dem",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "lo",
+    "ke"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     330
+    ],
+    "lo": [
+     -240,
+     760
+    ],
+    "ban": [
+     -520,
+     380
+    ],
+    "trai": [
+     -420,
+     460
+    ],
+    "phai": [
+     420,
+     460
+    ]
+   }
+  },
+  "daohoa": {
+   "nhan": "Đảo hoa đào giữa biển",
+   "nhom": "vohiep",
+   "ngoai": 1,
+   "gio": "sang",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "thap",
+    "nha"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     300
+    ],
+    "duong": [
+     -60,
+     760
+    ],
+    "nha": [
+     0,
+     2200
+    ],
+    "trai": [
+     -330,
+     420
+    ],
+    "phai": [
+     330,
+     420
+    ]
+   }
+  },
+  "tuyettinhcoc": {
+   "nhan": "Thung lũng kín",
+   "nhom": "vohiep",
+   "ngoai": 1,
+   "gio": "sang",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "thap",
+    "dam"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     300
+    ],
+    "cau": [
+     0,
+     1180
+    ],
+    "bo": [
+     -200,
+     900
+    ],
+    "trai": [
+     -360,
+     460
+    ],
+    "phai": [
+     360,
+     460
+    ]
+   }
+  },
+  "quanai": {
+   "nhan": "Quan ải biên tái",
+   "nhom": "vohiep",
+   "ngoai": 1,
+   "gio": "chieu",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "thap",
+    "cong"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     400
+    ],
+    "duong": [
+     0,
+     1200
+    ],
+    "cong": [
+     0,
+     2700
+    ],
+    "trai": [
+     -420,
+     700
+    ],
+    "phai": [
+     420,
+     700
+    ]
+   }
+  },
+  "thuyliem": {
+   "nhan": "Thuỷ Liêm động sau thác",
+   "nhom": "taydu",
+   "ngoai": 0,
+   "gio": "sang",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "ngai",
+    "thac"
+   ],
+   "cho": {
+    "ngai": [
+     0,
+     760
+    ],
+    "giua": [
+     0,
+     300
+    ],
+    "trai": [
+     -330,
+     420
+    ],
+    "phai": [
+     330,
+     420
+    ]
+   }
+  },
+  "hoaquason": {
+   "nhan": "Núi Hoa Quả",
+   "nhom": "taydu",
+   "ngoai": 1,
+   "gio": "sang",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "dong",
+    "thap"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     300
+    ],
+    "duong": [
+     -40,
+     900
+    ],
+    "dong": [
+     80,
+     2200
+    ],
+    "trai": [
+     -400,
+     600
+    ],
+    "phai": [
+     400,
+     600
+    ]
+   }
+  },
+  "longcung": {
+   "nhan": "Long cung dưới biển",
+   "nhom": "taydu",
+   "ngoai": 0,
+   "gio": "sang",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "ngai",
+    "thap"
+   ],
+   "cho": {
+    "ngai": [
+     0,
+     1180
+    ],
+    "giua": [
+     0,
+     300
+    ],
+    "trai": [
+     -420,
+     500
+    ],
+    "phai": [
+     420,
+     500
+    ]
+   }
+  },
+  "thiendinh": {
+   "nhan": "Linh Tiêu điện trên trời",
+   "nhom": "taydu",
+   "ngoai": 1,
+   "gio": "sang",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "dien",
+    "thap"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     400
+    ],
+    "trieu": [
+     0,
+     1600
+    ],
+    "trai": [
+     -420,
+     700
+    ],
+    "phai": [
+     420,
+     700
+    ]
+   }
+  },
+  "nguhanhson": {
+   "nhan": "Ngũ Hành Sơn",
+   "nhom": "taydu",
+   "ngoai": 1,
+   "gio": "chieu",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "khe",
+    "thap"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     300
+    ],
+    "khe": [
+     0,
+     1900
+    ],
+    "trai": [
+     -400,
+     600
+    ],
+    "phai": [
+     400,
+     600
+    ]
+   }
+  },
+  "loiamtu": {
+   "nhan": "Lôi Âm tự trên mây",
+   "nhom": "taydu",
+   "ngoai": 1,
+   "gio": "sang",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "chua",
+    "sen"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     400
+    ],
+    "sen": [
+     0,
+     1800
+    ],
+    "trai": [
+     -400,
+     700
+    ],
+    "phai": [
+     400,
+     700
+    ]
+   }
+  },
+  "hoadiemson": {
+   "nhan": "Hoả Diệm Sơn",
+   "nhom": "taydu",
+   "ngoai": 1,
+   "gio": "chieu",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "nui",
+    "thap"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     300
+    ],
+    "duong": [
+     -40,
+     900
+    ],
+    "trai": [
+     -420,
+     620
+    ],
+    "phai": [
+     420,
+     620
+    ]
+   }
+  },
+  "dongyeu": {
+   "nhan": "Động yêu quái",
+   "nhom": "taydu",
+   "ngoai": 0,
+   "gio": "dem",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "ngai",
+    "thap"
+   ],
+   "cho": {
+    "ngai": [
+     0,
+     800
+    ],
+    "giua": [
+     0,
+     260
+    ],
+    "trai": [
+     -340,
+     420
+    ],
+    "phai": [
+     340,
+     420
+    ]
+   }
+  },
+  "tieccu": {
+   "nhan": "Tiệc mừng tân khoa",
+   "nhom": "pho",
+   "ngoai": 0,
+   "gio": "chieu",
+   "goc": [
+    "toan",
+    "trung",
+    "can"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     300
+    ],
+    "trai": [
+     -380,
+     330
+    ],
+    "phai": [
+     380,
+     330
+    ]
+   }
+  },
+  "langlac": {
+   "nhan": "Làng Lạc Việt nhà sàn mái cong",
+   "nhom": "nui",
+   "ngoai": 1,
+   "gio": "sang",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "thap"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     300
+    ],
+    "trai": [
+     -300,
+     380
+    ],
+    "phai": [
+     260,
+     420
+    ],
+    "trong": [
+     330,
+     620
+    ]
+   }
+  },
+  "trennhasan": {
+   "nhan": "Trên sàn nhà Lạc Việt",
+   "nhom": "nui",
+   "ngoai": 0,
+   "gio": "dem",
+   "goc": [
+    "toan",
+    "trung",
+    "can"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     300
+    ],
+    "trai": [
+     -280,
+     340
+    ],
+    "phai": [
+     280,
+     340
+    ],
+    "trong": [
+     0,
+     480
+    ]
+   }
+  },
+  "baisong": {
+   "nhan": "Bãi sông tụ nghĩa",
+   "nhom": "nui",
+   "ngoai": 1,
+   "gio": "sang",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "thap"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     320
+    ],
+    "dai": [
+     0,
+     1290
+    ],
+    "trong": [
+     -520,
+     980
+    ],
+    "trai": [
+     -340,
+     460
+    ],
+    "phai": [
+     340,
+     460
+    ]
+   }
+  },
+  "thanhdat": {
+   "nhan": "Thành đất cổng gỗ",
+   "nhom": "nui",
+   "ngoai": 1,
+   "gio": "sang",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "thap"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     320
+    ],
+    "cong": [
+     0,
+     1850
+    ],
+    "trai": [
+     -320,
+     420
+    ],
+    "phai": [
+     320,
+     420
+    ]
+   }
+  },
+  "dienhan": {
+   "nhan": "Sân điện nhà Hán có ngựa đồng",
+   "nhom": "nuockhac",
+   "ngoai": 1,
+   "gio": "chieu",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "thap"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     400
+    ],
+    "trai": [
+     -360,
+     620
+    ],
+    "phai": [
+     360,
+     620
+    ]
+   }
+  },
+  "trurung": {
+   "nhan": "Chỗ trú trong rừng",
+   "nhom": "nui",
+   "ngoai": 1,
+   "gio": "dem",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "thap"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     320
+    ],
+    "trai": [
+     -260,
+     380
+    ],
+    "phai": [
+     220,
+     380
+    ]
+   }
+  },
+  "godam": {
+   "nhan": "Gò đất ven đầm lầy",
+   "nhom": "nui",
+   "ngoai": 1,
+   "gio": "sang",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "thap"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     320
+    ],
+    "trong": [
+     -420,
+     830
+    ],
+    "trai": [
+     -340,
+     420
+    ],
+    "phai": [
+     340,
+     420
+    ]
+   }
+  },
+  "kyvien": {
+   "nhan": "Sảnh kỹ viện Dương Châu",
+   "nhom": "vohiep",
+   "ngoai": 0,
+   "gio": "dem",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "gac",
+    "ben"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     330
+    ],
+    "ban": [
+     -350,
+     430
+    ],
+    "cua": [
+     0,
+     980
+    ],
+    "trai": [
+     -430,
+     470
+    ],
+    "phai": [
+     420,
+     1010
+    ]
+   }
+  },
+  "thuphong": {
+   "nhan": "Thượng Thư Phòng",
+   "nhom": "cung",
+   "ngoai": 0,
+   "gio": "sang",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "ban",
+    "cua"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     700
+    ],
+    "ngai": [
+     0,
+     250
+    ],
+    "ban": [
+     0,
+     700
+    ],
+    "trai": [
+     -380,
+     620
+    ],
+    "phai": [
+     380,
+     620
+    ],
+    "cua": [
+     0,
+     1020
+    ]
+   }
+  },
+  "huongduong": {
+   "nhan": "Mật thất Thanh Mộc Đường",
+   "nhom": "vohiep",
+   "ngoai": 0,
+   "gio": "dem",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "an",
+    "ben"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     700
+    ],
+    "an": [
+     0,
+     620
+    ],
+    "trai": [
+     -400,
+     640
+    ],
+    "phai": [
+     400,
+     640
+    ],
+    "cua": [
+     0,
+     960
+    ]
+   }
+  },
+  "daothan": {
+   "nhan": "Đài tế trên đảo Thần Long",
+   "nhom": "vohiep",
+   "ngoai": 1,
+   "gio": "chieu",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "thap",
+    "dai"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     900
+    ],
+    "dai": [
+     0,
+     1320
+    ],
+    "trai": [
+     -520,
+     1000
+    ],
+    "phai": [
+     520,
+     1000
+    ],
+    "duoi": [
+     0,
+     2100
+    ]
+   }
+  },
+  "cungnga": {
+   "nhan": "Sảnh điện Nga La Tư",
+   "nhom": "nuockhac",
+   "ngoai": 0,
+   "gio": "chieu",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "ngai",
+    "ben"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     780
+    ],
+    "ngai": [
+     0,
+     400
+    ],
+    "trai": [
+     -420,
+     740
+    ],
+    "phai": [
+     420,
+     740
+    ],
+    "cua": [
+     0,
+     1060
+    ]
+   }
+  },
+  "nguthien": {
+   "nhan": "Ngự Thiện Phòng",
+   "nhom": "cung",
+   "ngoai": 0,
+   "gio": "sang",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "bep",
+    "cua"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     760
+    ],
+    "bep": [
+     0,
+     420
+    ],
+    "trai": [
+     -400,
+     700
+    ],
+    "phai": [
+     400,
+     700
+    ],
+    "cua": [
+     0,
+     1000
+    ]
+   }
+  },
+  "ngudaison": {
+   "nhan": "Cổng Ngũ Đài Sơn",
+   "nhom": "vohiep",
+   "ngoai": 1,
+   "gio": "sang",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "thap"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     300
+    ],
+    "bac": [
+     0,
+     1750
+    ],
+    "cong": [
+     0,
+     2500
+    ],
+    "trai": [
+     -330,
+     420
+    ],
+    "phai": [
+     330,
+     420
+    ]
+   }
+  },
+  "laothanh": {
+   "nhan": "Nhà lao vương phủ nhà Thanh",
+   "nhom": "vohiep",
+   "ngoai": 0,
+   "gio": "dem",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "song",
+    "ben"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     300
+    ],
+    "trong": [
+     -120,
+     980
+    ],
+    "ngoai": [
+     0,
+     520
+    ],
+    "trai": [
+     -360,
+     520
+    ],
+    "phai": [
+     360,
+     520
+    ]
+   }
+  },
+  "tieucuc": {
+   "nhan": "Sân tiêu cục",
+   "nhom": "vohiep",
+   "ngoai": 1,
+   "gio": "sang",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "thap",
+    "cong"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     560
+    ],
+    "san": [
+     0,
+     1000
+    ],
+    "xe": [
+     -620,
+     1700
+    ],
+    "cong": [
+     0,
+     2200
+    ],
+    "trai": [
+     -430,
+     760
+    ],
+    "phai": [
+     430,
+     760
+    ]
+   }
+  },
+  "sanhle": {
+   "nhan": "Sảnh lễ rửa tay gác kiếm",
+   "nhom": "vohiep",
+   "ngoai": 0,
+   "gio": "chieu",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "ban",
+    "cua"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     560
+    ],
+    "ban": [
+     0,
+     820
+    ],
+    "trai": [
+     -430,
+     620
+    ],
+    "phai": [
+     430,
+     620
+    ],
+    "cua": [
+     0,
+     1180
+    ],
+    "khach": [
+     -180,
+     900
+    ]
+   }
+  },
+  "vachda": {
+   "nhan": "Mỏm đá trên vách núi",
+   "nhom": "vohiep",
+   "ngoai": 1,
+   "gio": "sang",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "thap",
+    "hang"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     760
+    ],
+    "mom": [
+     330,
+     560
+    ],
+    "hang": [
+     -80,
+     1900
+    ],
+    "trai": [
+     -480,
+     950
+    ],
+    "phai": [
+     480,
+     950
+    ]
+   }
+  },
+  "hamsat": {
+   "nhan": "Hầm sắt dưới đáy hồ",
+   "nhom": "vohiep",
+   "ngoai": 0,
+   "gio": "dem",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "giuong",
+    "lo"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     560
+    ],
+    "giuong": [
+     -280,
+     620
+    ],
+    "goc": [
+     420,
+     700
+    ],
+    "trai": [
+     -380,
+     700
+    ],
+    "phai": [
+     380,
+     760
+    ]
+   }
+  },
+  "ngotruc": {
+   "nhan": "Ngõ trúc ven thành",
+   "nhom": "vohiep",
+   "ngoai": 1,
+   "gio": "chieu",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "thap",
+    "hien"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     700
+    ],
+    "ngo": [
+     0,
+     1100
+    ],
+    "manh": [
+     -180,
+     1600
+    ],
+    "trai": [
+     -420,
+     900
+    ],
+    "phai": [
+     420,
+     900
+    ]
+   }
+  }
+ },
+ "vai": {
+  "vuatre": {
+   "nhan": "Vua trẻ",
+   "nhom": "cungdinh",
+   "tuoi": 19,
+   "nu": 0,
+   "bo": [
+    "thuong",
+    "le",
+    "tang"
+   ]
+  },
+  "vuagia": {
+   "nhan": "Vua già",
+   "nhom": "cungdinh",
+   "tuoi": 66,
+   "nu": 0,
+   "bo": [
+    "thuong",
+    "nha",
+    "tang"
+   ]
+  },
+  "hoanghau": {
+   "nhan": "Hoàng hậu",
+   "nhom": "cungdinh",
+   "tuoi": 29,
+   "nu": 1,
+   "bo": [
+    "le",
+    "trieu",
+    "thuong"
+   ]
+  },
+  "thaihau": {
+   "nhan": "Thái hậu",
+   "nhom": "cungdinh",
+   "tuoi": 70,
+   "nu": 1,
+   "bo": [
+    "le",
+    "thuong"
+   ]
+  },
+  "phitan": {
+   "nhan": "Phi tần",
+   "nhom": "cungdinh",
+   "tuoi": 23,
+   "nu": 1,
+   "bo": [
+    "le",
+    "tamgiai",
+    "thuong"
+   ]
+  },
+  "congchua": {
+   "nhan": "Công chúa",
+   "nhom": "cungdinh",
+   "tuoi": 16,
+   "nu": 1,
+   "bo": [
+    "le",
+    "thuong"
+   ]
+  },
+  "hoangtu": {
+   "nhan": "Hoàng tử nhỏ",
+   "nhom": "cungdinh",
+   "tuoi": 7,
+   "nu": 0,
+   "bo": [
+    "thuong",
+    "le"
+   ]
+  },
+  "cungnu": {
+   "nhan": "Cung nữ",
+   "nhom": "cungdinh",
+   "tuoi": 18,
+   "nu": 1,
+   "bo": [
+    "thuong",
+    "le",
+    "tang"
+   ]
+  },
+  "badoibep": {
+   "nhan": "Bà đội bếp",
+   "nhom": "cungdinh",
+   "tuoi": 58,
+   "nu": 1,
+   "bo": [
+    "laodong",
+    "thuong"
+   ]
+  },
+  "thaigiamtre": {
+   "nhan": "Thái giám trẻ",
+   "nhom": "cungdinh",
+   "tuoi": 20,
+   "nu": 0,
+   "bo": [
+    "thuong",
+    "le"
+   ]
+  },
+  "thaigiamgia": {
+   "nhan": "Thái giám già",
+   "nhom": "cungdinh",
+   "tuoi": 68,
+   "nu": 0,
+   "bo": [
+    "thuong",
+    "le"
+   ]
+  },
+  "quanvan": {
+   "nhan": "Quan văn",
+   "nhom": "cungdinh",
+   "tuoi": 46,
+   "nu": 0,
+   "bo": [
+    "le",
+    "trieu",
+    "thuong"
+   ]
+  },
+  "quanvo": {
+   "nhan": "Quan võ",
+   "nhom": "cungdinh",
+   "tuoi": 42,
+   "nu": 0,
+   "bo": [
+    "trieu",
+    "le"
+   ]
+  },
+  "linhcamve": {
+   "nhan": "Lính cấm vệ",
+   "nhom": "cungdinh",
+   "tuoi": 25,
+   "nu": 0,
+   "bo": [
+    "thuong",
+    "doitruong"
+   ]
+  },
+  "thaiy": {
+   "nhan": "Thái y",
+   "nhom": "cungdinh",
+   "tuoi": 60,
+   "nu": 0,
+   "bo": [
+    "thuong",
+    "le"
+   ]
+  },
+  "vunu": {
+   "nhan": "Vũ nữ",
+   "nhom": "cungdinh",
+   "tuoi": 20,
+   "nu": 1,
+   "bo": [
+    "mua",
+    "hoadang",
+    "thuong"
+   ]
+  },
+  "nongdan": {
+   "nhan": "Nông dân",
+   "nhom": "danthuong",
+   "tuoi": 34,
+   "nu": 0,
+   "bo": [
+    "laodong",
+    "thuong",
+    "le"
+   ]
+  },
+  "nongphu": {
+   "nhan": "Nông phụ",
+   "nhom": "danthuong",
+   "tuoi": 30,
+   "nu": 1,
+   "bo": [
+    "laodong",
+    "thuong"
+   ]
+  },
+  "onglao": {
+   "nhan": "Ông lão",
+   "nhom": "danthuong",
+   "tuoi": 74,
+   "nu": 0,
+   "bo": [
+    "thuong",
+    "le"
+   ]
+  },
+  "balao": {
+   "nhan": "Bà lão",
+   "nhom": "danthuong",
+   "tuoi": 76,
+   "nu": 1,
+   "bo": [
+    "thuong",
+    "le"
+   ]
+  },
+  "betrai": {
+   "nhan": "Bé trai để chỏm",
+   "nhom": "danthuong",
+   "tuoi": 7,
+   "nu": 0,
+   "bo": [
+    "thuong",
+    "he",
+    "le"
+   ]
+  },
+  "begai": {
+   "nhan": "Bé gái",
+   "nhom": "danthuong",
+   "tuoi": 8,
+   "nu": 1,
+   "bo": [
+    "thuong",
+    "le"
+   ]
+  },
+  "embe": {
+   "nhan": "Em bé",
+   "nhom": "danthuong",
+   "tuoi": 1,
+   "nu": 0,
+   "bo": [
+    "thuong",
+    "ret"
+   ]
+  },
+  "codau": {
+   "nhan": "Cô dâu",
+   "nhom": "danthuong",
+   "tuoi": 18,
+   "nu": 1,
+   "bo": [
+    "le",
+    "quaithao"
+   ]
+  },
+  "chure": {
+   "nhan": "Chú rể",
+   "nhom": "danthuong",
+   "tuoi": 20,
+   "nu": 0,
+   "bo": [
+    "le",
+    "thuong"
+   ]
+  },
+  "bamoi": {
+   "nhan": "Bà mối",
+   "nhom": "danthuong",
+   "tuoi": 47,
+   "nu": 1,
+   "bo": [
+    "thuong",
+    "le"
+   ]
+  },
+  "thaydo": {
+   "nhan": "Thầy đồ",
+   "nhom": "danthuong",
+   "tuoi": 56,
+   "nu": 0,
+   "bo": [
+    "thuong",
+    "le",
+    "xua"
+   ]
+  },
+  "situ": {
+   "nhan": "Sĩ tử đi thi",
+   "nhom": "danthuong",
+   "tuoi": 22,
+   "nu": 0,
+   "bo": [
+    "thuong",
+    "mua",
+    "vinhquy"
+   ]
+  },
+  "laido": {
+   "nhan": "Lái đò",
+   "nhom": "danthuong",
+   "tuoi": 45,
+   "nu": 0,
+   "bo": [
+    "laodong",
+    "khan"
+   ]
+  },
+  "ngudan": {
+   "nhan": "Ngư dân",
+   "nhom": "danthuong",
+   "tuoi": 38,
+   "nu": 0,
+   "bo": [
+    "laodong",
+    "thuong"
+   ]
+  },
+  "hangrong": {
+   "nhan": "Cô bán hàng rong",
+   "nhom": "danthuong",
+   "tuoi": 24,
+   "nu": 1,
+   "bo": [
+    "laodong",
+    "non"
+   ]
+  },
+  "thogom": {
+   "nhan": "Thợ gốm",
+   "nhom": "danthuong",
+   "tuoi": 40,
+   "nu": 0,
+   "bo": [
+    "laodong",
+    "thuong"
+   ]
+  },
+  "thoren": {
+   "nhan": "Thợ rèn",
+   "nhom": "danthuong",
+   "tuoi": 36,
+   "nu": 0,
+   "bo": [
+    "laodong",
+    "thuong"
+   ]
+  },
+  "thodet": {
+   "nhan": "Thợ dệt",
+   "nhom": "danthuong",
+   "tuoi": 27,
+   "nu": 1,
+   "bo": [
+    "laodong",
+    "le"
+   ]
+  },
+  "thaylang": {
+   "nhan": "Thầy lang",
+   "nhom": "danthuong",
+   "tuoi": 62,
+   "nu": 0,
+   "bo": [
+    "thuong",
+    "nha"
+   ]
+  },
+  "nhasu": {
+   "nhan": "Nhà sư",
+   "nhom": "danthuong",
+   "tuoi": 52,
+   "nu": 0,
+   "bo": [
+    "thuong",
+    "le"
+   ]
+  },
+  "lytruong": {
+   "nhan": "Lý trưởng",
+   "nhom": "thanphan",
+   "tuoi": 48,
+   "nu": 0,
+   "bo": [
+    "thuong",
+    "le"
+   ]
+  },
+  "diachu": {
+   "nhan": "Địa chủ",
+   "nhom": "thanphan",
+   "tuoi": 55,
+   "nu": 0,
+   "bo": [
+    "thuong",
+    "ret"
+   ]
+  },
+  "baca": {
+   "nhan": "Bà cả",
+   "nhom": "thanphan",
+   "tuoi": 50,
+   "nu": 1,
+   "bo": [
+    "thuong",
+    "nha"
+   ]
+  },
+  "odo": {
+   "nhan": "Người ở đợ",
+   "nhom": "thanphan",
+   "tuoi": 15,
+   "nu": 1,
+   "bo": [
+    "laodong",
+    "nam"
+   ]
+  },
+  "adao": {
+   "nhan": "Ả đào",
+   "nhom": "thanphan",
+   "tuoi": 23,
+   "nu": 1,
+   "bo": [
+    "thuong",
+    "nau"
+   ]
+  },
+  "kepdan": {
+   "nhan": "Kép đàn",
+   "nhom": "thanphan",
+   "tuoi": 44,
+   "nu": 0,
+   "bo": [
+    "thuong",
+    "nau"
+   ]
+  },
+  "linhthu": {
+   "nhan": "Lính thú",
+   "nhom": "thanphan",
+   "tuoi": 24,
+   "nu": 0,
+   "bo": [
+    "thuong",
+    "huyen",
+    "xua"
+   ]
+  },
+  "tuong": {
+   "nhan": "Tướng",
+   "nhom": "thanphan",
+   "tuoi": 53,
+   "nu": 0,
+   "bo": [
+    "thuong",
+    "nha"
+   ]
+  },
+  "chayloan": {
+   "nhan": "Người chạy loạn",
+   "nhom": "thanphan",
+   "tuoi": 39,
+   "nu": 0,
+   "bo": [
+    "laodong",
+    "nu"
+   ]
+  },
+  "namvungcao": {
+   "nhan": "Đàn ông vùng cao",
+   "nhom": "thanphan",
+   "tuoi": 32,
+   "nu": 0,
+   "bo": [
+    "hmong",
+    "tay"
+   ]
+  },
+  "nuvungcao": {
+   "nhan": "Phụ nữ vùng cao",
+   "nhom": "thanphan",
+   "tuoi": 26,
+   "nu": 1,
+   "bo": [
+    "hmong",
+    "tay"
+   ]
+  },
+  "phumo": {
+   "nhan": "Phu mỏ",
+   "nhom": "thanphan",
+   "tuoi": 31,
+   "nu": 0,
+   "bo": [
+    "laodong",
+    "khan"
+   ]
+  },
+  "cungnuminh": {
+   "nhan": "Cung nữ nhà Minh",
+   "nhom": "nuockhac",
+   "tuoi": 19,
+   "nu": 1,
+   "bo": [
+    "thuong",
+    "vatcheo"
+   ]
+  },
+  "thaigiamminh": {
+   "nhan": "Thái giám nhà Minh",
+   "nhom": "nuockhac",
+   "tuoi": 44,
+   "nu": 0,
+   "bo": [
+    "thuong",
+    "luc"
+   ]
+  },
+  "quanminh": {
+   "nhan": "Quan nhà Minh",
+   "nhom": "nuockhac",
+   "tuoi": 52,
+   "nu": 0,
+   "bo": [
+    "le",
+    "thuong"
+   ]
+  },
+  "geisha": {
+   "nhan": "Geisha",
+   "nhom": "nuockhac",
+   "tuoi": 27,
+   "nu": 1,
+   "bo": [
+    "le",
+    "thuong"
+   ]
+  },
+  "maiko": {
+   "nhan": "Geisha tập sự",
+   "nhom": "nuockhac",
+   "tuoi": 16,
+   "nu": 1,
+   "bo": [
+    "le",
+    "hoc"
+   ]
+  },
+  "bachunha": {
+   "nhan": "Bà chủ nhà geisha",
+   "nhom": "nuockhac",
+   "tuoi": 57,
+   "nu": 1,
+   "bo": [
+    "thuong",
+    "haori"
+   ]
+  },
+  "vosi": {
+   "nhan": "Võ sĩ",
+   "nhom": "nuockhac",
+   "tuoi": 35,
+   "nu": 0,
+   "bo": [
+    "le",
+    "thuong"
+   ]
+  },
+  "phitanhan": {
+   "nhan": "Phi tần Triều Tiên",
+   "nhom": "nuockhac",
+   "tuoi": 24,
+   "nu": 1,
+   "bo": [
+    "le",
+    "thuong"
+   ]
+  },
+  "quanhan": {
+   "nhan": "Quan Triều Tiên",
+   "nhom": "nuockhac",
+   "tuoi": 46,
+   "nu": 0,
+   "bo": [
+    "thuong",
+    "le"
+   ]
+  },
+  "nongdanhan": {
+   "nhan": "Nông dân Triều Tiên",
+   "nhom": "nuockhac",
+   "tuoi": 37,
+   "nu": 0,
+   "bo": [
+    "laodong",
+    "nu"
+   ]
+  },
+  "nutay": {
+   "nhan": "Phụ nữ Tây Tạng",
+   "nhom": "nuockhac",
+   "tuoi": 30,
+   "nu": 1,
+   "bo": [
+    "thuong",
+    "dong"
+   ]
+  },
+  "namtay": {
+   "nhan": "Đàn ông Tây Tạng",
+   "nhom": "nuockhac",
+   "tuoi": 38,
+   "nu": 0,
+   "bo": [
+    "thuong",
+    "he"
+   ]
+  },
+  "nuan": {
+   "nhan": "Phụ nữ Ấn Độ",
+   "nhom": "nuockhac",
+   "tuoi": 25,
+   "nu": 1,
+   "bo": [
+    "thuong",
+    "cam"
+   ]
+  },
+  "naman": {
+   "nhan": "Đàn ông Ấn Độ",
+   "nhom": "nuockhac",
+   "tuoi": 41,
+   "nu": 0,
+   "bo": [
+    "thuong",
+    "jama"
+   ]
+  },
+  "thulaiai": {
+   "nhan": "Thư lại Ai Cập",
+   "nhom": "nuockhac",
+   "tuoi": 33,
+   "nu": 0,
+   "bo": [
+    "thuong",
+    "le",
+    "ngheo"
+   ]
+  },
+  "nongno": {
+   "nhan": "Nông nô châu Âu",
+   "nhom": "nuockhac",
+   "tuoi": 32,
+   "nu": 0,
+   "bo": [
+    "laodong",
+    "ret"
+   ]
+  },
+  "nutu": {
+   "nhan": "Nữ tu trung cổ",
+   "nhom": "nuockhac",
+   "tuoi": 40,
+   "nu": 1,
+   "bo": [
+    "thuong",
+    "tapsinh"
+   ]
+  },
+  "nutuong": {
+   "nhan": "Nữ tướng",
+   "nhom": "nuockhac",
+   "tuoi": 30,
+   "nu": 1,
+   "bo": [
+    "tran",
+    "le",
+    "thuong"
+   ]
+  },
+  "tuongquan": {
+   "nhan": "Tướng quân",
+   "nhom": "nuockhac",
+   "tuoi": 44,
+   "nu": 0,
+   "bo": [
+    "tran",
+    "thuong"
+   ]
+  },
+  "kybinh": {
+   "nhan": "Kỵ binh",
+   "nhom": "nuockhac",
+   "tuoi": 26,
+   "nu": 0,
+   "bo": [
+    "tran",
+    "thuong"
+   ]
+  },
+  "linhgiao": {
+   "nhan": "Lính cầm giáo",
+   "nhom": "nuockhac",
+   "tuoi": 22,
+   "nu": 0,
+   "bo": [
+    "tran",
+    "thuong"
+   ]
+  },
+  "anduongvuong": {
+   "nhan": "An Dương Vương",
+   "nhom": "vietco",
+   "tuoi": 56,
+   "nu": 0,
+   "bo": [
+    "le",
+    "tran",
+    "thuong"
+   ]
+  },
+  "mychau": {
+   "nhan": "Mỵ Châu",
+   "nhom": "vietco",
+   "tuoi": 19,
+   "nu": 1,
+   "bo": [
+    "le",
+    "thuong",
+    "tang"
+   ]
+  },
+  "trongthuy": {
+   "nhan": "Trọng Thuỷ",
+   "nhom": "vietco",
+   "tuoi": 24,
+   "nu": 0,
+   "bo": [
+    "le",
+    "thuong"
+   ]
+  },
+  "caolo": {
+   "nhan": "Cao Lỗ (tướng chế nỏ)",
+   "nhom": "vietco",
+   "tuoi": 46,
+   "nu": 0,
+   "bo": [
+    "tran",
+    "thuong"
+   ]
+  },
+  "linhaulac": {
+   "nhan": "Lính Âu Lạc",
+   "nhom": "vietco",
+   "tuoi": 24,
+   "nu": 0,
+   "bo": [
+    "tran",
+    "thuong"
+   ]
+  },
+  "thoducdong": {
+   "nhan": "Thợ đúc đồng",
+   "nhom": "vietco",
+   "tuoi": 34,
+   "nu": 0,
+   "bo": [
+    "laodong",
+    "thuong"
+   ]
+  },
+  "vuatran": {
+   "nhan": "Vua Trần",
+   "nhom": "vietco",
+   "tuoi": 38,
+   "nu": 0,
+   "bo": [
+    "le",
+    "tran",
+    "thuong"
+   ]
+  },
+  "tuongtran": {
+   "nhan": "Tướng nhà Trần",
+   "nhom": "vietco",
+   "tuoi": 48,
+   "nu": 0,
+   "bo": [
+    "tran",
+    "le",
+    "thuong"
+   ]
+  },
+  "linhtran": {
+   "nhan": "Quân sĩ nhà Trần",
+   "nhom": "vietco",
+   "tuoi": 25,
+   "nu": 0,
+   "bo": [
+    "tran",
+    "thuong"
+   ]
+  },
+  "bolaodienhong": {
+   "nhan": "Bô lão Diên Hồng",
+   "nhom": "vietco",
+   "tuoi": 72,
+   "nu": 0,
+   "bo": [
+    "le",
+    "thuong"
+   ]
+  },
+  "thuyquantran": {
+   "nhan": "Thuỷ quân Bạch Đằng",
+   "nhom": "vietco",
+   "tuoi": 28,
+   "nu": 0,
+   "bo": [
+    "tran",
+    "thuong"
+   ]
+  },
+  "linhnguyen": {
+   "nhan": "Quân Nguyên Mông",
+   "nhom": "nuockhac",
+   "tuoi": 30,
+   "nu": 0,
+   "bo": [
+    "tran",
+    "thuong"
+   ]
+  },
+  "tuongnguyen": {
+   "nhan": "Tướng Nguyên Mông",
+   "nhom": "nuockhac",
+   "tuoi": 44,
+   "nu": 0,
+   "bo": [
+    "tran",
+    "thuong"
+   ]
+  },
+  "thiendugia": {
+   "nhan": "Thiền sư Yên Tử",
+   "nhom": "vietco",
+   "tuoi": 60,
+   "nu": 0,
+   "bo": [
+    "thuong",
+    "le"
+   ]
+  },
+  "tranquoctuan": {
+   "nhan": "Trần Quốc Tuấn",
+   "nhom": "vietco",
+   "tuoi": 58,
+   "nu": 0,
+   "bo": [
+    "tran",
+    "le",
+    "thuong"
+   ]
+  },
+  "tranquangkhai": {
+   "nhan": "Trần Quang Khải",
+   "nhom": "vietco",
+   "tuoi": 44,
+   "nu": 0,
+   "bo": [
+    "tran",
+    "le",
+    "thuong"
+   ]
+  },
+  "trannhatduat": {
+   "nhan": "Trần Nhật Duật",
+   "nhom": "vietco",
+   "tuoi": 32,
+   "nu": 0,
+   "bo": [
+    "tran",
+    "le",
+    "thuong"
+   ]
+  },
+  "trankhanhdu": {
+   "nhan": "Trần Khánh Dư",
+   "nhom": "vietco",
+   "tuoi": 46,
+   "nu": 0,
+   "bo": [
+    "tran",
+    "thuy",
+    "thuong"
+   ]
+  },
+  "phamngulao": {
+   "nhan": "Phạm Ngũ Lão",
+   "nhom": "vietco",
+   "tuoi": 28,
+   "nu": 0,
+   "bo": [
+    "tran",
+    "thuong"
+   ]
+  },
+  "tranquoctoan": {
+   "nhan": "Trần Quốc Toản",
+   "nhom": "vietco",
+   "tuoi": 16,
+   "nu": 0,
+   "bo": [
+    "tran",
+    "thuong"
+   ]
+  },
+  "yetkieu": {
+   "nhan": "Yết Kiêu",
+   "nhom": "vietco",
+   "tuoi": 30,
+   "nu": 0,
+   "bo": [
+    "thuy",
+    "thuong"
+   ]
+  },
+  "datuong": {
+   "nhan": "Dã Tượng",
+   "nhom": "vietco",
+   "tuoi": 34,
+   "nu": 0,
+   "bo": [
+    "tran",
+    "thuong"
+   ]
+  },
+  "trannhantong": {
+   "nhan": "Vua Trần Nhân Tông",
+   "nhom": "vietco",
+   "tuoi": 30,
+   "nu": 0,
+   "bo": [
+    "le",
+    "tran",
+    "thuong"
+   ]
+  },
+  "thoathoan": {
+   "nhan": "Thoát Hoan",
+   "nhom": "nuockhac",
+   "tuoi": 36,
+   "nu": 0,
+   "bo": [
+    "tran",
+    "le",
+    "chay"
+   ]
+  },
+  "omanhi": {
+   "nhan": "Ô Mã Nhi",
+   "nhom": "nuockhac",
+   "tuoi": 50,
+   "nu": 0,
+   "bo": [
+    "tran",
+    "thuy"
+   ]
+  },
+  "toado": {
+   "nhan": "Toa Đô",
+   "nhom": "nuockhac",
+   "tuoi": 45,
+   "nu": 0,
+   "bo": [
+    "tran",
+    "thuong"
+   ]
+  },
+  "truongvanho": {
+   "nhan": "Trương Văn Hổ",
+   "nhom": "nuockhac",
+   "tuoi": 42,
+   "nu": 0,
+   "bo": [
+    "thuy",
+    "chay"
+   ]
+  },
+  "leloi": {
+   "nhan": "Chủ tướng Lam Sơn",
+   "nhom": "vietco",
+   "tuoi": 42,
+   "nu": 0,
+   "bo": [
+    "tran",
+    "le",
+    "thuong"
+   ]
+  },
+  "nguyentrai": {
+   "nhan": "Quân sư Lam Sơn",
+   "nhom": "vietco",
+   "tuoi": 45,
+   "nu": 0,
+   "bo": [
+    "le",
+    "thuong"
+   ]
+  },
+  "nghiaquan": {
+   "nhan": "Nghĩa quân Lam Sơn",
+   "nhom": "vietco",
+   "tuoi": 26,
+   "nu": 0,
+   "bo": [
+    "tran",
+    "thuong"
+   ]
+  },
+  "nunghiaquan": {
+   "nhan": "Nữ nghĩa quân",
+   "nhom": "vietco",
+   "tuoi": 24,
+   "nu": 1,
+   "bo": [
+    "thuong",
+    "tran"
+   ]
+  },
+  "tuongminh": {
+   "nhan": "Tướng nhà Minh",
+   "nhom": "nuockhac",
+   "tuoi": 46,
+   "nu": 0,
+   "bo": [
+    "tran",
+    "le"
+   ]
+  },
+  "linhminh": {
+   "nhan": "Lính nhà Minh",
+   "nhom": "nuockhac",
+   "tuoi": 27,
+   "nu": 0,
+   "bo": [
+    "tran",
+    "thuong"
+   ]
+  },
+  "quanvanle": {
+   "nhan": "Quan văn thời Lê",
+   "nhom": "vietco",
+   "tuoi": 52,
+   "nu": 0,
+   "bo": [
+    "le",
+    "thuong"
+   ]
+  },
+  "danphu": {
+   "nhan": "Dân phu tải lương",
+   "nhom": "vietco",
+   "tuoi": 36,
+   "nu": 0,
+   "bo": [
+    "laodong",
+    "thuong"
+   ]
+  },
+  "thachsanh": {
+   "nhan": "Chàng tiều phu",
+   "nhom": "cotich",
+   "tuoi": 22,
+   "nu": 0,
+   "bo": [
+    "thuong",
+    "le",
+    "tran"
+   ]
+  },
+  "lythong": {
+   "nhan": "Người bán rượu",
+   "nhom": "cotich",
+   "tuoi": 38,
+   "nu": 0,
+   "bo": [
+    "thuong",
+    "le"
+   ]
+  },
+  "maiantiem": {
+   "nhan": "Người trồng dưa",
+   "nhom": "cotich",
+   "tuoi": 34,
+   "nu": 0,
+   "bo": [
+    "thuong",
+    "le"
+   ]
+  },
+  "vantiem": {
+   "nhan": "Vợ người trồng dưa",
+   "nhom": "cotich",
+   "tuoi": 30,
+   "nu": 1,
+   "bo": [
+    "thuong",
+    "le"
+   ]
+  },
+  "betraidao": {
+   "nhan": "Bé tóc trái đào",
+   "nhom": "cotich",
+   "tuoi": 7,
+   "nu": 0,
+   "bo": [
+    "thuong",
+    "le"
+   ]
+  },
+  "cotam": {
+   "nhan": "Cô Tấm",
+   "nhom": "cotich",
+   "tuoi": 18,
+   "nu": 1,
+   "bo": [
+    "thuong",
+    "le"
+   ]
+  },
+  "cocam": {
+   "nhan": "Cô Cám",
+   "nhom": "cotich",
+   "tuoi": 17,
+   "nu": 1,
+   "bo": [
+    "thuong",
+    "le"
+   ]
+  },
+  "sontinh": {
+   "nhan": "Thần núi",
+   "nhom": "cotich",
+   "tuoi": 30,
+   "nu": 0,
+   "bo": [
+    "le",
+    "thuong"
+   ]
+  },
+  "thuytinh": {
+   "nhan": "Thần nước",
+   "nhom": "cotich",
+   "tuoi": 30,
+   "nu": 0,
+   "bo": [
+    "le",
+    "thuong"
+   ]
+  },
+  "tieuphugia": {
+   "nhan": "Lão tiều phu",
+   "nhom": "cotich",
+   "tuoi": 68,
+   "nu": 0,
+   "bo": [
+    "thuong"
+   ]
+  },
+  "phutram": {
+   "nhan": "Phu trạm",
+   "nhom": "thanphan",
+   "tuoi": 22,
+   "nu": 0,
+   "bo": [
+    "thuong",
+    "nha",
+    "mua"
+   ]
+  },
+  "dichthua": {
+   "nhan": "Dịch thừa coi trạm",
+   "nhom": "thanphan",
+   "tuoi": 54,
+   "nu": 0,
+   "bo": [
+    "thuong",
+    "nha"
+   ]
+  },
+  "hiepkhach": {
+   "nhan": "Hiệp khách",
+   "nhom": "nuockhac",
+   "tuoi": 28,
+   "nu": 0,
+   "bo": [
+    "thuong",
+    "duong",
+    "le"
+   ]
+  },
+  "nuhiep": {
+   "nhan": "Nữ hiệp",
+   "nhom": "nuockhac",
+   "tuoi": 22,
+   "nu": 1,
+   "bo": [
+    "thuong",
+    "lam"
+   ]
+  },
+  "daosi": {
+   "nhan": "Đạo sĩ",
+   "nhom": "nuockhac",
+   "tuoi": 46,
+   "nu": 0,
+   "bo": [
+    "thuong",
+    "le"
+   ]
+  },
+  "chuongmon": {
+   "nhan": "Chưởng môn",
+   "nhom": "nuockhac",
+   "tuoi": 64,
+   "nu": 0,
+   "bo": [
+    "le",
+    "thuong"
+   ]
+  },
+  "detu": {
+   "nhan": "Đệ tử môn phái",
+   "nhom": "nuockhac",
+   "tuoi": 17,
+   "nu": 0,
+   "bo": [
+    "thuong",
+    "lao"
+   ]
+  },
+  "nudetu": {
+   "nhan": "Nữ đệ tử",
+   "nhom": "nuockhac",
+   "tuoi": 18,
+   "nu": 1,
+   "bo": [
+    "thuong",
+    "luyen"
+   ]
+  },
+  "satthu": {
+   "nhan": "Sát thủ áo đen",
+   "nhom": "nuockhac",
+   "tuoi": 30,
+   "nu": 0,
+   "bo": [
+    "thuong",
+    "tra"
+   ]
+  },
+  "tieunhi": {
+   "nhan": "Tiểu nhị khách điếm",
+   "nhom": "nuockhac",
+   "tuoi": 21,
+   "nu": 0,
+   "bo": [
+    "thuong",
+    "lao"
+   ]
+  },
+  "caibang": {
+   "nhan": "Đệ tử cái bang",
+   "nhom": "nuockhac",
+   "tuoi": 36,
+   "nu": 0,
+   "bo": [
+    "thuong",
+    "ret"
+   ]
+  },
+  "magiao": {
+   "nhan": "Giáo chúng ma giáo",
+   "nhom": "nuockhac",
+   "tuoi": 33,
+   "nu": 0,
+   "bo": [
+    "thuong",
+    "le"
+   ]
+  },
+  "laotienboi": {
+   "nhan": "Lão tiền bối",
+   "nhom": "nuockhac",
+   "tuoi": 78,
+   "nu": 0,
+   "bo": [
+    "thuong",
+    "le"
+   ]
+  },
+  "ngokhong": {
+   "nhan": "Hầu vương",
+   "nhom": "nuockhac",
+   "tuoi": 26,
+   "nu": 0,
+   "bo": [
+    "thuong",
+    "giap",
+    "trangphu"
+   ]
+  },
+  "batgioi": {
+   "nhan": "Trư Bát Giới",
+   "nhom": "nuockhac",
+   "tuoi": 34,
+   "nu": 0,
+   "bo": [
+    "thuong",
+    "nau"
+   ]
+  },
+  "satang": {
+   "nhan": "Sa Tăng",
+   "nhom": "nuockhac",
+   "tuoi": 42,
+   "nu": 0,
+   "bo": [
+    "thuong",
+    "le"
+   ]
+  },
+  "duongtang": {
+   "nhan": "Đường Tăng",
+   "nhom": "nuockhac",
+   "tuoi": 30,
+   "nu": 0,
+   "bo": [
+    "le",
+    "thuong",
+    "dirung"
+   ]
+  },
+  "quanam": {
+   "nhan": "Bồ Tát",
+   "nhom": "nuockhac",
+   "tuoi": 30,
+   "nu": 1,
+   "bo": [
+    "le",
+    "luc"
+   ]
+  },
+  "ngochoang": {
+   "nhan": "Ngọc Hoàng",
+   "nhom": "nuockhac",
+   "tuoi": 58,
+   "nu": 0,
+   "bo": [
+    "trieu",
+    "thuong"
+   ]
+  },
+  "laoquan": {
+   "nhan": "Lão quân luyện đan",
+   "nhom": "nuockhac",
+   "tuoi": 80,
+   "nu": 0,
+   "bo": [
+    "thuong",
+    "le"
+   ]
+  },
+  "thienbinh": {
+   "nhan": "Thiên binh",
+   "nhom": "nuockhac",
+   "tuoi": 28,
+   "nu": 0,
+   "bo": [
+    "thuong",
+    "vang"
+   ]
+  },
+  "yeunu": {
+   "nhan": "Yêu nữ",
+   "nhom": "nuockhac",
+   "tuoi": 24,
+   "nu": 1,
+   "bo": [
+    "thuong",
+    "luc"
+   ]
+  },
+  "longvuong": {
+   "nhan": "Long vương",
+   "nhom": "nuockhac",
+   "tuoi": 60,
+   "nu": 0,
+   "bo": [
+    "le",
+    "thuong"
+   ]
+  },
+  "nuquylac": {
+   "nhan": "Nữ quý tộc Lạc Việt",
+   "nhom": "thanphan",
+   "tuoi": 26,
+   "nu": 1,
+   "bo": [
+    "cham",
+    "nghe",
+    "vuong",
+    "nho",
+    "nhochi"
+   ]
+  },
+  "linhlac": {
+   "nhan": "Chiến binh Lạc Việt",
+   "nhom": "thanphan",
+   "tuoi": 27,
+   "nu": 0,
+   "bo": [
+    "thuong",
+    "vai"
+   ]
+  },
+  "danlac": {
+   "nhan": "Dân Lạc Việt",
+   "nhom": "danthuong",
+   "tuoi": 32,
+   "nu": 1,
+   "bo": [
+    "thuong",
+    "nam"
+   ]
+  },
+  "linhhan": {
+   "nhan": "Lính nhà Hán",
+   "nhom": "nuockhac",
+   "tuoi": 28,
+   "nu": 0,
+   "bo": [
+    "thuong",
+    "tuong"
+   ]
+  },
+  "quanhando": {
+   "nhan": "Quan nhà Hán",
+   "nhom": "nuockhac",
+   "tuoi": 48,
+   "nu": 0,
+   "bo": [
+    "thuong",
+    "nau"
+   ]
+  },
+  "vuathanh": {
+   "nhan": "Vua nhà Thanh",
+   "nhom": "nuockhac",
+   "tuoi": 15,
+   "nu": 0,
+   "bo": [
+    "thuong",
+    "dan",
+    "long"
+   ]
+  },
+  "thaigiamthanh": {
+   "nhan": "Thái giám nhà Thanh",
+   "nhom": "nuockhac",
+   "tuoi": 15,
+   "nu": 0,
+   "bo": [
+    "thuong",
+    "cap",
+    "lao"
+   ]
+  },
+  "quanthanh": {
+   "nhan": "Quan nhà Thanh",
+   "nhom": "nuockhac",
+   "tuoi": 42,
+   "nu": 0,
+   "bo": [
+    "thuong",
+    "vang",
+    "cong"
+   ]
+  },
+  "thivethanh": {
+   "nhan": "Thị vệ Bát Kỳ",
+   "nhom": "nuockhac",
+   "tuoi": 30,
+   "nu": 0,
+   "bo": [
+    "thuong",
+    "giap"
+   ]
+  },
+  "kynu": {
+   "nhan": "Kỹ nữ Giang Nam",
+   "nhom": "nuockhac",
+   "tuoi": 26,
+   "nu": 1,
+   "bo": [
+    "thuong",
+    "mo"
+   ]
+  },
+  "latma": {
+   "nhan": "Lạt ma Tây Tạng",
+   "nhom": "nuockhac",
+   "tuoi": 44,
+   "nu": 0,
+   "bo": [
+    "thuong",
+    "tran"
+   ]
+  },
+  "quynga": {
+   "nhan": "Quý tộc Nga",
+   "nhom": "nuockhac",
+   "tuoi": 46,
+   "nu": 0,
+   "bo": [
+    "thuong",
+    "le"
+   ]
+  },
+  "nunga": {
+   "nhan": "Nữ quý tộc Nga",
+   "nhom": "nuockhac",
+   "tuoi": 29,
+   "nu": 1,
+   "bo": [
+    "thuong"
+   ]
+  },
+  "linhnga": {
+   "nhan": "Lính Nga",
+   "nhom": "nuockhac",
+   "tuoi": 32,
+   "nu": 0,
+   "bo": [
+    "thuong"
+   ]
+  },
+  "thieunienthanh": {
+   "nhan": "Thiếu niên nhà Thanh",
+   "nhom": "nuockhac",
+   "tuoi": 13,
+   "nu": 0,
+   "bo": [
+    "rach",
+    "thaigiam",
+    "thive",
+    "cong",
+    "tang",
+    "den"
+   ]
+  },
+  "phithanh": {
+   "nhan": "Phi tần nhà Thanh",
+   "nhom": "nuockhac",
+   "tuoi": 34,
+   "nu": 1,
+   "bo": [
+    "thuong",
+    "do",
+    "tham"
+   ]
+  },
+  "nico": {
+   "nhan": "Ni cô",
+   "nhom": "nuockhac",
+   "tuoi": 42,
+   "nu": 1,
+   "bo": [
+    "thuong",
+    "hanh"
+   ]
+  },
+  "magiaochu": {
+   "nhan": "Giáo chủ áo hồng",
+   "nhom": "vohiep",
+   "tuoi": 46,
+   "nu": 0,
+   "bo": [
+    "thuong",
+    "le"
+   ]
+  },
+  "xung": {
+   "nhan": "Lệnh Hồ Xung",
+   "nhom": "nuockhac",
+   "tuoi": 23,
+   "nu": 0,
+   "bo": [
+    "thuong",
+    "rach",
+    "le"
+   ]
+  },
+  "quan": {
+   "nhan": "Nhạc Bất Quần",
+   "nhom": "nuockhac",
+   "tuoi": 50,
+   "nu": 0,
+   "bo": [
+    "thuong",
+    "le"
+   ]
+  },
+  "chi": {
+   "nhan": "Lâm Bình Chi",
+   "nhom": "nuockhac",
+   "tuoi": 19,
+   "nu": 0,
+   "bo": [
+    "cam",
+    "thuong",
+    "thu"
+   ]
+  },
+  "luu": {
+   "nhan": "Lưu Chính Phong",
+   "nhom": "nuockhac",
+   "tuoi": 52,
+   "nu": 0,
+   "bo": [
+    "thuong",
+    "le"
+   ]
+  },
+  "hanh": {
+   "nhan": "Nhậm Ngã Hành",
+   "nhom": "nuockhac",
+   "tuoi": 60,
+   "nu": 0,
+   "bo": [
+    "thuong",
+    "le"
+   ]
+  },
+  "doanh": {
+   "nhan": "Nhậm Doanh Doanh",
+   "nhom": "nuockhac",
+   "tuoi": 22,
+   "nu": 1,
+   "bo": [
+    "thuong",
+    "le"
+   ]
+  },
+  "dien": {
+   "nhan": "Điền Bá Quang",
+   "nhom": "nuockhac",
+   "tuoi": 35,
+   "nu": 0,
+   "bo": [
+    "thuong",
+    "dem"
+   ]
+  },
+  "san": {
+   "nhan": "Nhạc Linh San",
+   "nhom": "nuockhac",
+   "tuoi": 18,
+   "nu": 1,
+   "bo": [
+    "thuong",
+    "cuoi"
+   ]
+  },
+  "huong": {
+   "nhan": "Hướng Vấn Thiên",
+   "nhom": "nuockhac",
+   "tuoi": 44,
+   "nu": 0,
+   "bo": [
+    "thuong",
+    "le"
+   ]
+  },
+  "nghi": {
+   "nhan": "Nghi Lâm",
+   "nhom": "nuockhac",
+   "tuoi": 17,
+   "nu": 1,
+   "bo": [
+    "thuong",
+    "le"
+   ]
+  },
+  "ta": {
+   "nhan": "Tả Lãnh Thiền",
+   "nhom": "nuockhac",
+   "tuoi": 54,
+   "nu": 0,
+   "bo": [
+    "thuong",
+    "le"
+   ]
+  },
+  "khuc": {
+   "nhan": "Khúc Dương",
+   "nhom": "nuockhac",
+   "tuoi": 66,
+   "nu": 0,
+   "bo": [
+    "thuong",
+    "le"
+   ]
+  },
+  "lam": {
+   "nhan": "Lâm Chấn Nam",
+   "nhom": "nuockhac",
+   "tuoi": 45,
+   "nu": 0,
+   "bo": [
+    "thuong",
+    "rach"
+   ]
+  },
+  "phi": {
+   "nhan": "Phí Bân",
+   "nhom": "nuockhac",
+   "tuoi": 42,
+   "nu": 0,
+   "bo": [
+    "thuong",
+    "le"
+   ]
+  },
+  "phong": {
+   "nhan": "Phong Thanh Dương",
+   "nhom": "nuockhac",
+   "tuoi": 80,
+   "nu": 0,
+   "bo": [
+    "thuong",
+    "bit"
+   ]
+  }
+ },
+ "moc": {
+  "cungnu": {
+   "nhan": "Cô gái vào cung",
+   "tuoi": [
+    6,
+    13,
+    18,
+    30,
+    50,
+    72
+   ]
+  },
+  "hoctro": {
+   "nhan": "Anh học trò",
+   "tuoi": [
+    6,
+    13,
+    18,
+    30,
+    50,
+    73
+   ]
+  },
+  "linh": {
+   "nhan": "Người lính làng chài",
+   "tuoi": [
+    7,
+    13,
+    18,
+    30,
+    50,
+    74
+   ]
+  },
+  "tram": {
+   "nhan": "Người phu trạm",
+   "tuoi": [
+    5,
+    10,
+    14,
+    22,
+    40,
+    64
+   ]
+  }
+ },
+ "the": [
+  "dung",
+  "di",
+  "diben",
+  "dicong",
+  "chay",
+  "ngoi",
+  "ngoiben",
+  "quy",
+  "quythang",
+  "lay",
+  "ngoighe",
+  "ngoigheben",
+  "coro",
+  "ngoixom",
+  "nam",
+  "ngu",
+  "omgiuong",
+  "bungmam",
+  "ganh",
+  "cuoc",
+  "cay",
+  "gat",
+  "giagao",
+  "giat",
+  "nhombep",
+  "quat",
+  "quatdung",
+  "khau",
+  "det",
+  "viet",
+  "doc",
+  "chaitoc",
+  "soiguong",
+  "an",
+  "uong",
+  "rottra",
+  "gocua",
+  "thaphuong",
+  "omvat",
+  "camvat",
+  "chonggay",
+  "bungvat",
+  "leuchong",
+  "gophach",
+  "gaydan",
+  "vietgiay",
+  "gayshami",
+  "chapbung",
+  "camhot",
+  "omtrap",
+  "muaquat",
+  "camgiao",
+  "chemat",
+  "chematngoi",
+  "nga",
+  "cheothuyen",
+  "quet",
+  "xachnuoc",
+  "chongnanh",
+  "khoanhtay",
+  "chi",
+  "vay",
+  "vai",
+  "cuichao",
+  "chapsau",
+  "thut",
+  "nhinxa",
+  "mai",
+  "rutkiemmuot",
+  "chaplaymuot",
+  "vungchuongmuot",
+  "nguoclenmuot",
+  "thodeu",
+  "phatchuong",
+  "vanconghao",
+  "xuatkiemkhi",
+  "thanthongsang",
+  "haoquangthan",
+  "phunlua",
+  "giangLongChuong",
+  "lucmach",
+  "haptinh",
+  "kiemtranthe",
+  "phongamkhi",
+  "ghimgiao",
+  "xungphong",
+  "damgiao",
+  "nganhgiao",
+  "chekhien",
+  "tuongkhien",
+  "chemxuong",
+  "giokiem",
+  "bancung",
+  "giuongno",
+  "nemlao",
+  "tungho",
+  "danhtrong",
+  "thoituva",
+  "vacco",
+  "trungdon",
+  "gucnga",
+  "quyhang",
+  "cuoingua",
+  "cuoivoi",
+  "cuoivoico",
+  "cuoinguagiao",
+  "bannothan",
+  "dangno",
+  "railongngong",
+  "ducdong",
+  "xaykhuon",
+  "dongtrong",
+  "chemcon",
+  "nguatroi",
+  "camvanthuong",
+  "damcoc",
+  "cheokhien",
+  "hohich",
+  "dongthanh",
+  "quygoi",
+  "vietchu",
+  "phonglao",
+  "trungtennga",
+  "nhayxuongnuoc",
+  "giuongkhien",
+  "phatlenh",
+  "rutguom",
+  "giuongguom",
+  "traguom",
+  "phuckich",
+  "vietbinhngo",
+  "banphao",
+  "vacgao",
+  "keoxe",
+  "vacriu",
+  "bonriu",
+  "canmieng",
+  "omdua",
+  "gieohat",
+  "chomsay",
+  "vongcay",
+  "ganhdon",
+  "chithang",
+  "danbau",
+  "xuatkiem",
+  "vungkiem",
+  "thukiem",
+  "phongchuong",
+  "vancong",
+  "ngoithien",
+  "khinhcong",
+  "phattayao",
+  "uongho",
+  "diemhuyet",
+  "chonggaycai",
+  "muagay",
+  "candauvan",
+  "nhinxatay",
+  "vacdinhba",
+  "niemchu",
+  "bitroi",
+  "bayluon",
+  "gioguom",
+  "camguomlac",
+  "camgiaolac",
+  "theuhoa",
+  "thoitieu",
+  "gaycam",
+  "ruatay"
+ ],
+ "doi": [
+  "om",
+  "dattay",
+  "doday",
+  "cong",
+  "be",
+  "chaitoc",
+  "xoadau",
+  "duavat",
+  "giangvat",
+  "loidi",
+  "tuavai",
+  "namtayom",
+  "andoidien",
+  "quytruoc",
+  "choangvai",
+  "dochuong",
+  "truyennoiluc2",
+  "daugiao",
+  "chemkhien",
+  "vatnhau",
+  "hatnga",
+  "dambi",
+  "traono",
+  "tienbiet",
+  "cuucon",
+  "hoinghi",
+  "chandanh",
+  "batsong",
+  "traoguom",
+  "bathang",
+  "bansacho",
+  "duhen",
+  "chiadua",
+  "chongnuoc",
+  "daukiem",
+  "dodon",
+  "truyennoiluc",
+  "dochen",
+  "baisu",
+  "apgiai",
+  "giaochien",
+  "vatnhaur",
+  "tualung"
+ ],
+ "bc": [
+  "thuong",
+  "vui",
+  "cuoiguong",
+  "buon",
+  "khocnen",
+  "khocoa",
+  "gian",
+  "so",
+  "soc",
+  "nguong",
+  "met",
+  "om",
+  "nghingo",
+  "lanhlung",
+  "thuong_yeu",
+  "canrang",
+  "binhthan",
+  "quyet",
+  "oan",
+  "hoihan",
+  "quyetgiu",
+  "cam_phan",
+  "khangkhai",
+  "trangnghiem",
+  "uatuc",
+  "hanhoan",
+  "ngaynghe",
+  "tinhranh",
+  "tuituy",
+  "quyet_sat",
+  "ngaonghe",
+  "noithuong",
+  "cuongong",
+  "tinhquai",
+  "thamlam",
+  "tubi",
+  "kinhhoang"
+ ],
+ "can": [
+  "luoc",
+  "khau",
+  "dua",
+  "nangbat",
+  "but",
+  "huong",
+  "namtay",
+  "siet",
+  "xoetay",
+  "traothu",
+  "rottra",
+  "tranghat",
+  "bethonam",
+  "chamma",
+  "cayno",
+  "vuotlongngong",
+  "rotdongnong",
+  "camvanthuong",
+  "damcocsong",
+  "chamsatthat",
+  "namguomthuanthien",
+  "vietbinhngo",
+  "chamtay",
+  "camriu",
+  "cammieng",
+  "gieohatdua",
+  "batcabong",
+  "namchuoi",
+  "batquyet",
+  "camchen",
+  "rutamkhi",
+  "namgay",
+  "batan",
+  "lantrang"
+ ],
+ "vatgan": {
+  "batsu": "Bát sứ men lam",
+  "luocgo": "Lược gỗ",
+  "dendaugom": "Đèn dầu",
+  "nonla": "Nón lá",
+  "trongcon": "Trống con",
+  "tienxau": "Xâu tiền đồng",
+  "vongbac": "Vòng bạc",
+  "tramcai": "Trâm cài tóc",
+  "anchuong": "Ấn đồng",
+  "thutrien": "Thư có triện",
+  "thebai": "Thẻ bài gỗ",
+  "dongho": "Diều giấy",
+  "tohe": "Tò he",
+  "saotruc": "Sáo trúc",
+  "guongdong": "Gương đồng",
+  "butnghien": "Bút lông và nghiên",
+  "hugao": "Hũ gạo",
+  "giaycoi": "Dép cói",
+  "aova": "Áo vá",
+  "chuongnho": "Chuông đồng",
+  "batsat": "Bát ăn của lính",
+  "cosoaitran": "Cờ soái chữ Trần",
+  "nothan": "Nỏ thần Liên Châu",
+  "muitendong": "Mũi tên đồng Cổ Loa",
+  "longngong": "Lông ngỗng",
+  "khuonduc": "Khuôn đúc mũi tên",
+  "hichtuongsi": "Hịch tướng sĩ",
+  "coctran": "Cọc gỗ Bạch Đằng",
+  "tambaidienhong": "Thẻ bài Diên Hồng",
+  "gayvanthuong": "Vân thương",
+  "guomthuanthien": "Gươm Thuận Thiên",
+  "binhngocuon": "Bình Ngô đại cáo",
+  "anbac": "Ấn bạc",
+  "hoaphao": "Hoả pháo",
+  "duahau": "Quả dưa hấu",
+  "riu": "Rìu tiều phu",
+  "hainguoi": "Chiếc hài",
+  "xuongca": "Xương cá bống",
+  "luclac": "Lục lạc đồng",
+  "ongtre": "Ống tre công văn",
+  "sotram": "Sổ trạm",
+  "dongda": "Đống đá ven đường",
+  "kiemtua": "Kiếm có tua đỏ",
+  "ngocboi": "Ngọc bội",
+  "bikip": "Bí kíp võ công",
+  "holoruou": "Hồ lô rượu",
+  "thietbang": "Thiết bảng",
+  "vongkimco": "Vòng kim cô",
+  "kinhthu": "Cuộn kinh",
+  "batvang": "Bát vàng khất thực",
+  "namcom": "Nắm cơm gói lá",
+  "tayao": "Ống tay áo",
+  "trongdong": "Mặt trống đồng",
+  "duitrong": "Dùi trống",
+  "daynut": "Dây thắt nút",
+  "baunuoc": "Bầu nước",
+  "banhtroi": "Bát bánh trôi",
+  "nguadong": "Ngựa đồng",
+  "chuythu": "Chủy thủ (dao găm ngắn)",
+  "baoy": "Bảo y dệt kim tuyến",
+  "kinhchuong": "Cuốn Tứ Thập Nhị Chương Kinh",
+  "xucxac": "Xúc xắc trong bát sứ",
+  "bandoda": "Bản đồ ghép từ da lót",
+  "nhacpho": "Cuộn nhạc phổ chép tay",
+  "aocasa": "Áo cà sa có chữ thêu bằng kim chỉ",
+  "kimtheu": "Cây kim thêu và bông hoa thêu dở",
+  "thuhan": "Thư chữ Hán có triện đỏ",
+  "kiempho": "Bí kíp võ công, tên sách đổi được"
+ },
+ "dohoa": [
+  "sach",
+  "truc",
+  "giapha",
+  "bando",
+  "vach",
+  "thatdung",
+  "kiep",
+  "hoi",
+  "thu",
+  "bandogiangho",
+  "phohe",
+  "bikip",
+  "chienthu",
+  "duongthinhkinh",
+  "trangkinh",
+  "labua",
+  "bandotran",
+  "sodoculoa",
+  "truyennothan",
+  "bandobachdang",
+  "hichchu",
+  "bandochilang",
+  "binhngodaicao",
+  "dodaocotich",
+  "ketruyen",
+  "bandotq"
+ ],
+ "convat": [
+  "trau",
+  "bo",
+  "ngua",
+  "voi",
+  "cho",
+  "meo",
+  "lon",
+  "cuu",
+  "de",
+  "lacda",
+  "yak",
+  "ho",
+  "ga",
+  "gacon",
+  "vit",
+  "co",
+  "chim",
+  "buom",
+  "chuonchuon",
+  "domdom",
+  "doi",
+  "chuot",
+  "khi",
+  "cachep",
+  "rua",
+  "hac",
+  "lua",
+  "voichien",
+  "nguachien",
+  "ngong",
+  "ruathan",
+  "nguatran",
+  "ruavang",
+  "quakhoang",
+  "cabong",
+  "chimvang",
+  "ung",
+  "ran",
+  "rong",
+  "hotrang"
+ ],
+ "vat": [
+  "bat",
+  "dua",
+  "chen",
+  "am",
+  "mam",
+  "quat",
+  "cuoc",
+  "liem",
+  "luabo",
+  "ma",
+  "chay",
+  "coi",
+  "chau",
+  "onglua",
+  "bepkieng",
+  "lua",
+  "vaikhau",
+  "sach",
+  "giaybut",
+  "luoc",
+  "guong",
+  "huong",
+  "khoi",
+  "mai",
+  "donganh",
+  "gio",
+  "xo",
+  "goi",
+  "dongnai",
+  "ghe",
+  "banthap",
+  "bathuong",
+  "cua",
+  "khungcui",
+  "thuyen",
+  "long",
+  "gay",
+  "thu",
+  "giuong",
+  "mamgo",
+  "hot",
+  "giao",
+  "guom",
+  "trap",
+  "gachoi",
+  "binhgom",
+  "bua",
+  "quatgiay",
+  "coitrau",
+  "dieu",
+  "nom",
+  "leuchong",
+  "roi",
+  "thoi",
+  "tichtruong",
+  "cuonso",
+  "oden",
+  "choi",
+  "phach",
+  "duiphach",
+  "danday",
+  "khen",
+  "no",
+  "xeng",
+  "soithan",
+  "shamisen",
+  "phattran",
+  "odu",
+  "luahat",
+  "binhnuoc",
+  "papyrus",
+  "hieuung",
+  "hieuung2",
+  "chum",
+  "ro",
+  "nia",
+  "cuidong",
+  "noi",
+  "chodo",
+  "gao",
+  "thot",
+  "daytoi",
+  "dayot",
+  "muoitreo",
+  "longban",
+  "baogao",
+  "mamcom",
+  "giovong",
+  "bepba",
+  "khaytra",
+  "voi_nuoc",
+  "dendau",
+  "dengan",
+  "caynen",
+  "longcung",
+  "duoc",
+  "lutram",
+  "sap",
+  "an",
+  "ruong",
+  "giuongcot",
+  "goivuong",
+  "goimay",
+  "binhphong",
+  "ke",
+  "tuthuoc",
+  "ghedau",
+  "donsu",
+  "ngai",
+  "tanvai",
+  "themrong",
+  "hoanhphi",
+  "caudoi",
+  "manh",
+  "choesanho",
+  "guongbat",
+  "longvang",
+  "coduoi",
+  "giagiao",
+  "trong",
+  "chuong",
+  "chieng",
+  "dongho_nuoc",
+  "thongca",
+  "nonbo",
+  "chausu",
+  "beda",
+  "tuongquan",
+  "tuongngua",
+  "tuongvoi",
+  "vacdong",
+  "thuvang",
+  "sungdong",
+  "trudong",
+  "chongsach",
+  "nghienbut",
+  "thuyentan",
+  "daocau",
+  "coichay",
+  "cantieuly",
+  "sieuthuoc",
+  "aotreo",
+  "giaao",
+  "suclua",
+  "hopmu",
+  "khungtheu",
+  "banla",
+  "hoptrau",
+  "ongnho",
+  "guongdat",
+  "hai",
+  "dep",
+  "dantranh",
+  "dannguyet",
+  "longchim",
+  "giokim",
+  "chaurua",
+  "cum",
+  "gong",
+  "xich",
+  "rom",
+  "thang",
+  "mo",
+  "chieurach",
+  "vongcang",
+  "coigia",
+  "coixay",
+  "caygo",
+  "buaruong",
+  "gausong",
+  "binhvoi",
+  "kieu",
+  "hacrua",
+  "mieu",
+  "chuongga",
+  "thapmo",
+  "biarua",
+  "non",
+  "quangganh",
+  "bothoc",
+  "chong",
+  "cayrom",
+  "khanh",
+  "moca",
+  "tuongphat",
+  "banthobich",
+  "leucho",
+  "xecutkit",
+  "modat",
+  "tieusanh",
+  "phuon",
+  "thanhgieng",
+  "thuyennan",
+  "thuyenbuom",
+  "cauao",
+  "saophoi",
+  "hangrao",
+  "giaydo",
+  "quannuoc",
+  "ca_phoi",
+  "luoiphoi",
+  "cuonvai",
+  "chongtre",
+  "lopcanh",
+  "giaogay",
+  "coguc",
+  "khien",
+  "ruottuong",
+  "mogo",
+  "daibac",
+  "dan",
+  "sotdat",
+  "ongcongvan",
+  "ongroi",
+  "quantai",
+  "bienten",
+  "gachvun",
+  "tuongvo",
+  "caychay",
+  "hangiao",
+  "damdong",
+  "xekeo",
+  "cotdien",
+  "voinuoc",
+  "thungton",
+  "xedap",
+  "duongray",
+  "daumay",
+  "toatau",
+  "dongho",
+  "dongholac",
+  "ghebang",
+  "valimay",
+  "denbao",
+  "thapnuoc",
+  "chenmu",
+  "tamcaosu",
+  "goong",
+  "dongthan",
+  "cuocchim",
+  "maydanh",
+  "hoso",
+  "giuongsat",
+  "manchong",
+  "ghetua",
+  "gianon",
+  "tukinh",
+  "cang",
+  "thanhgia",
+  "mucoi",
+  "may_can",
+  "giaotran",
+  "khientran",
+  "cung",
+  "bauten",
+  "cotran",
+  "trongtran",
+  "tuva",
+  "chongngua",
+  "raonhon",
+  "tandu",
+  "doiquan",
+  "hangkhien",
+  "xungtran",
+  "tran",
+  "banhvoi",
+  "cotamgiac",
+  "tranBo",
+  "muaten",
+  "khoilua",
+  "buitran",
+  "rronggiao",
+  "hanglinhtruoc",
+  "linhtruoc",
+  "nothan",
+  "muitendong",
+  "khuonduc",
+  "longngong",
+  "giengngoc",
+  "thapdong",
+  "riuxeo",
+  "luoicaydong",
+  "daudong",
+  "cocnhaSan",
+  "coctran",
+  "thuyenchientran",
+  "gayvanthuong",
+  "khiendamay",
+  "batsat",
+  "hichtuongsi",
+  "tambaidienhong",
+  "chamchuhai",
+  "ducngua",
+  "loimoc",
+  "cosoaitran",
+  "colenh",
+  "hanggiao",
+  "hangkhientran",
+  "doicung",
+  "doithuyen",
+  "tranSong",
+  "guomthuanthien",
+  "anbac",
+  "binhngocuon",
+  "bialamson",
+  "hoaphao",
+  "conghia",
+  "comminh",
+  "voiga",
+  "damoc",
+  "doinghiaquan",
+  "doiminh",
+  "riu",
+  "gocay",
+  "duahau",
+  "ganhcui",
+  "dontre",
+  "caytretramdot",
+  "hainguoi",
+  "yemdao",
+  "hudat",
+  "xuongca",
+  "thuyenmui",
+  "nuicao",
+  "nuocdang",
+  "logom",
+  "banxoay",
+  "vanphoi",
+  "dongvo",
+  "beho",
+  "lothan",
+  "dethap",
+  "gianongcu",
+  "xaquay",
+  "noiken",
+  "neken",
+  "soitreo",
+  "huthuoc",
+  "bienhieu",
+  "cangvong",
+  "xautien",
+  "aoquan",
+  "kienhang",
+  "galey",
+  "neogo",
+  "leuthi",
+  "ghecao",
+  "choicanh",
+  "bangde",
+  "banthoto",
+  "trongchau",
+  "mangngua",
+  "sapphan",
+  "thangsan",
+  "cotthoc",
+  "ongtrenuoc",
+  "giandieu",
+  "nhudong",
+  "dahoc",
+  "duocnua",
+  "dayleo",
+  "duongxi",
+  "thancay",
+  "ngoitho",
+  "goivai",
+  "chaothangco",
+  "yenngua",
+  "nhachai",
+  "giocua",
+  "voca",
+  "ghecau",
+  "buomcanh",
+  "gheden",
+  "xuongba",
+  "lunuoc",
+  "caukhi",
+  "caran",
+  "sanho",
+  "manhtau",
+  "ocu",
+  "cocmoc",
+  "nhala",
+  "longde",
+  "dinhdong",
+  "chumdong",
+  "lancanda",
+  "sutuda",
+  "dontron",
+  "coruou",
+  "longhap",
+  "tranhcuon",
+  "andon",
+  "shokudai",
+  "kakeandon",
+  "noren",
+  "hibachi",
+  "byobu",
+  "khayzen",
+  "ambinhruou",
+  "ogiay",
+  "torii",
+  "shimenawa",
+  "toro",
+  "komainu",
+  "beruatay",
+  "homcongduc",
+  "ema",
+  "guongtrang",
+  "goitay",
+  "futon",
+  "onggi",
+  "soban",
+  "deungjan",
+  "bandaji",
+  "nongjang",
+  "bephanok",
+  "ongkhoihanok",
+  "tuongdahan",
+  "guochan",
+  "denbo",
+  "ongtra",
+  "phanyak",
+  "thangka",
+  "ruongson",
+  "noidong",
+  "ganhcanh",
+  "dayco",
+  "thanggo",
+  "tuiairag",
+  "danmorin",
+  "shagai",
+  "xegomongol",
+  "kiengmong",
+  "ger",
+  "charpai",
+  "giachum",
+  "chulha",
+  "banhphan",
+  "tulsi",
+  "diya",
+  "odua",
+  "ghatthuyen",
+  "thuyensay",
+  "giahu1",
+  "giahu",
+  "shaduf",
+  "gachphoi",
+  "thunggo",
+  "bienhinh",
+  "sapgap",
+  "xeday",
+  "bantiec",
+  "ghetan",
+  "thamtreo",
+  "cohuyhieu",
+  "locuisan",
+  "ducda",
+  "cuichat",
+  "hemlatreo",
+  "dongda",
+  "matcop",
+  "sotram",
+  "luclac",
+  "vachthan",
+  "kiem",
+  "dao",
+  "giakiem",
+  "voruou",
+  "chenruou",
+  "holoruou",
+  "biada",
+  "cophuon",
+  "baohanhly",
+  "bantinh",
+  "ngocboi",
+  "bikip",
+  "amkhi",
+  "gaydanhcho",
+  "mocnhan",
+  "luhuong",
+  "danlo",
+  "giuongda",
+  "quatlong",
+  "kiemtua",
+  "daodon",
+  "roimem",
+  "truythu",
+  "phitieu",
+  "nganchim",
+  "thietphien",
+  "matnasat",
+  "truongthuong",
+  "songcon",
+  "thietbang",
+  "dinhba",
+  "baotruong",
+  "vongkimco",
+  "batvang",
+  "holotim",
+  "quatbatieu",
+  "kinhthu",
+  "tranghat",
+  "daotien",
+  "dammay",
+  "lobatquai",
+  "buachu",
+  "chuongtien",
+  "cotda",
+  "gui",
+  "trongdong",
+  "nguadong",
+  "cuoivoi",
+  "duitrong",
+  "guomlac",
+  "giaolac",
+  "ladap",
+  "baoy",
+  "dancam",
+  "ongtieu",
+  "xetieu"
+ ],
+ "may": [
+  "yen",
+  "day",
+  "lui",
+  "trai",
+  "phai",
+  "len"
+ ],
+ "di": [
+  "di",
+  "diben",
+  "bungmam",
+  "ganh",
+  "chay",
+  "dicong",
+  "xachnuoc",
+  "dattay",
+  "loidi",
+  "cong"
+ ],
+ "gio": [
+  "sang",
+  "trua",
+  "chieu",
+  "dem"
+ ],
+ "noi": [
+  "Thừa Phước",
+  "Nam Chân",
+  "Hà Nội",
+  "Huế",
+  "Đà Nẵng",
+  "Hải Vân",
+  "Hội An",
+  "Quảng Nam",
+  "Quảng Trị",
+  "Quảng Bình",
+  "Nghệ An",
+  "Thanh Hoá",
+  "Nam Định",
+  "Quảng Ngãi",
+  "Bình Định",
+  "Gia Định",
+  "Hà Tiên",
+  "Cửa Thuận An",
+  "Thăng Long",
+  "Lạng Sơn",
+  "Cao Bằng",
+  "Hoàng Sa",
+  "Trường Sa",
+  "Lý Sơn",
+  "Phan Thiết",
+  "Tân Sở",
+  "Cần Thơ",
+  "Châu Đốc",
+  "Vạn Kiếp",
+  "Bạch Đằng",
+  "Vân Đồn",
+  "Hàm Tử",
+  "Chương Dương",
+  "Tây Kết",
+  "Đông Bộ Đầu",
+  "Chi Lăng",
+  "Thiên Trường",
+  "Yên Tử",
+  "Chiêm Thành",
+  "Nghệ An cũ"
+ ]
+}

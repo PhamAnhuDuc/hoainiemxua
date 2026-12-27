@@ -1,0 +1,12 @@
+# Bản lưu tự động của luu_kho.mjs
+*.truoc
+*.truoc[0-9]
+*.bak
+
+# Rác khi chạy
+node_modules/
+build/
+out/
+*.log
+.DS_Store
+Thumbs.db

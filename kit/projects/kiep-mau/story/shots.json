@@ -1,0 +1,628 @@
+{
+ "title": "Nếu Bạn Sinh Ra Là Cô Lái Đò (mẫu)",
+ "duration": 48.826,
+ "vai": {
+  "ban": {
+   "tu": "hangrong",
+   "tuoi": 18,
+   "boMac": "laodong"
+  },
+  "me": {
+   "tu": "nongphu",
+   "tuoi": 42
+  },
+  "ong": {
+   "tu": "onglao",
+   "tuoi": 70
+  }
+ },
+ "hien": {
+  "một trăm": "100"
+ },
+ "nam": 1880,
+ "nuoc": "viet",
+ "music": [
+  {
+   "start": 0,
+   "end": 21.8,
+   "bed": "kpke",
+   "gainDb": 0
+  },
+  {
+   "start": 21.8,
+   "end": 28.85,
+   "bed": "kpbuon",
+   "gainDb": 0
+  },
+  {
+   "start": 28.85,
+   "end": 31.47,
+   "bed": "none",
+   "gainDb": 0
+  },
+  {
+   "start": 31.47,
+   "end": 39.46,
+   "bed": "kpam",
+   "gainDb": 0
+  },
+  {
+   "start": 39.46,
+   "end": 48.83,
+   "bed": "kpket",
+   "gainDb": 0
+  }
+ ],
+ "shots": [
+  {
+   "id": "s001",
+   "start": 0,
+   "end": 3.985,
+   "tpl": "canh",
+   "args": {
+    "canh": "bendo",
+    "goc": "toan",
+    "gio": "chieu",
+    "may": "day",
+    "nguoi": [
+     {
+      "vai": "ong",
+      "tu": [
+       -520,
+       430
+      ],
+      "den": [
+       -150,
+       430
+      ],
+      "kieu": "dicong"
+     },
+     {
+      "vai": {
+       "goi": "ban",
+       "tuoi": 18
+      },
+      "x": 190,
+      "z": 430,
+      "the": "dung",
+      "xoay": -0.5
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "name": "kp_buocdi",
+     "at": 0.0,
+     "gain": -16
+    },
+    {
+     "name": "kp_buocdi",
+     "at": 2.0,
+     "gain": -16
+    }
+   ],
+   "amb": "amb_kp_bensong"
+  },
+  {
+   "id": "s002",
+   "start": 3.985,
+   "end": 5.754,
+   "tpl": "canmat",
+   "args": {
+    "canh": "bendo",
+    "gio": "chieu",
+    "nguoi": [
+     {
+      "vai": "ong",
+      "bc": "lanhlung"
+     },
+     {
+      "vai": {
+       "goi": "ban",
+       "tuoi": 18
+      },
+      "bc": "nghingo"
+     }
+    ],
+    "chu": [
+     {
+      "k": "thoai",
+      "s": "Để đó.",
+      "nguoi": 0,
+      "at": "Để đó"
+     }
+    ]
+   },
+   "sfx": [],
+   "amb": "amb_kp_bensong"
+  },
+  {
+   "id": "s003",
+   "start": 5.754,
+   "end": 9.242,
+   "tpl": "dohoa",
+   "args": {
+    "kieu": "kiep",
+    "so": 1,
+    "ten": "Cô lái đò",
+    "nam": "Một bến sông, cuối thế kỷ 19",
+    "vai": {
+     "goi": "ban",
+     "tuoi": 18
+    }
+   },
+   "sfx": [
+    {
+     "name": "kp_themuc",
+     "at": 0.1,
+     "gain": -8
+    }
+   ],
+   "amb": "amb_kp_demtinh",
+   "in": {
+    "type": "dip",
+    "dur": 0.9
+   }
+  },
+  {
+   "id": "s004",
+   "start": 9.242,
+   "end": 14.662,
+   "tpl": "canh",
+   "args": {
+    "canh": "bendo",
+    "goc": "trung",
+    "gio": "sang",
+    "nho": 1,
+    "nguoi": [
+     {
+      "vai": {
+       "goi": "me",
+       "tuoi": 28
+      },
+      "x": 230,
+      "z": 430,
+      "the": "xachnuoc"
+     },
+     {
+      "vai": {
+       "tu": "begai",
+       "tuoi": 7
+      },
+      "x": -20,
+      "z": 420,
+      "the": "ngoixom",
+      "bc": "vui",
+      "xoay": 0.4
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "name": "kp_nuocdo",
+     "at": 0.3,
+     "gain": -14
+    }
+   ],
+   "amb": "amb_kp_bensong",
+   "in": {
+    "type": "fade",
+    "dur": 0.7
+   }
+  },
+  {
+   "id": "s005",
+   "start": 14.662,
+   "end": 16.702,
+   "tpl": "canh",
+   "args": {
+    "canh": "choque",
+    "goc": "toan",
+    "gio": "sang",
+    "nguoi": [
+     {
+      "vai": "ong",
+      "tu": [
+       -420,
+       430
+      ],
+      "den": [
+       120,
+       430
+      ],
+      "kieu": "dicong"
+     },
+     {
+      "dam": {
+       "vai": [
+        "nongdan",
+        "nongphu",
+        "hangrong",
+        "balao"
+       ],
+       "n": 7,
+       "x": [
+        -760,
+        760
+       ],
+       "z": [
+        640,
+        900
+       ],
+       "the": [
+        "dung",
+        "chi"
+       ],
+       "nhin": 0
+      }
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "name": "kp_buocdi",
+     "at": 0.0,
+     "gain": -16
+    }
+   ],
+   "amb": "amb_kp_choque"
+  },
+  {
+   "id": "s006",
+   "start": 16.702,
+   "end": 18.441,
+   "tpl": "canvat",
+   "args": {
+    "vat": "tienxau",
+    "tt": "cu",
+    "canh": "bendo",
+    "gio": "chieu"
+   },
+   "sfx": [
+    {
+     "name": "kp_xu",
+     "at": 0.25,
+     "gain": -13
+    }
+   ],
+   "amb": "amb_kp_bensong"
+  },
+  {
+   "id": "s007",
+   "start": 18.441,
+   "end": 21.933,
+   "tpl": "dohoa",
+   "args": {
+    "kieu": "vach",
+    "tu": 10,
+    "den": 100,
+    "chu": "lần thiếu"
+   },
+   "sfx": [
+    {
+     "name": "kp_vachthan",
+     "at": 0.35,
+     "gain": -13
+    },
+    {
+     "name": "kp_vachthan",
+     "at": 0.59,
+     "gain": -14
+    },
+    {
+     "name": "kp_vachthan",
+     "at": 0.83,
+     "gain": -15
+    },
+    {
+     "name": "kp_vachthan",
+     "at": 1.07,
+     "gain": -16
+    }
+   ],
+   "amb": "amb_kp_demtinh"
+  },
+  {
+   "id": "s008",
+   "start": 21.933,
+   "end": 23.693,
+   "tpl": "canh",
+   "args": {
+    "canh": "nhagian",
+    "goc": "trung",
+    "gio": "dem",
+    "nguoi": [
+     {
+      "vai": "me",
+      "x": 70,
+      "z": 430,
+      "the": "ngoi",
+      "bc": "met",
+      "xoay": 0.4
+     },
+     {
+      "vai": "ban",
+      "x": 330,
+      "z": 420,
+      "the": "ngoixom",
+      "bc": "buon",
+      "xoay": -0.6
+     }
+    ]
+   },
+   "sfx": [],
+   "amb": "amb_kp_muadem"
+  },
+  {
+   "id": "s009",
+   "start": 23.693,
+   "end": 25.562,
+   "tpl": "canvat",
+   "args": {
+    "vat": "hugao",
+    "tt": "cu",
+    "canh": "beprom",
+    "gio": "dem",
+    "may": {
+     "zoom": [
+      1,
+      1.2
+     ]
+    }
+   },
+   "sfx": [
+    {
+     "name": "kp_gao",
+     "at": 0.25,
+     "gain": -13
+    }
+   ],
+   "amb": "amb_kp_lua"
+  },
+  {
+   "id": "s010",
+   "start": 25.562,
+   "end": 28.982,
+   "tpl": "canh",
+   "args": {
+    "canh": "sannha",
+    "goc": "trung",
+    "gio": "sang",
+    "nguoi": [
+     {
+      "vai": {
+       "goi": "ban",
+       "tuoi": 18
+      },
+      "tu": [
+       -40,
+       430
+      ],
+      "den": [
+       -260,
+       430
+      ],
+      "kieu": "diben",
+      "khi": [
+       {
+        "at": "xâu tiền",
+        "the": "mai",
+        "bc": "soc"
+       }
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "name": "kp_buocdi",
+     "at": 0.0,
+     "gain": -15
+    },
+    {
+     "name": "kp_nin",
+     "at": 1.8,
+     "gain": -12
+    },
+    {
+     "name": "kp_buocdi",
+     "at": 2.0,
+     "gain": -15
+    }
+   ],
+   "amb": "amb_kp_langngay"
+  },
+  {
+   "id": "s011",
+   "start": 28.982,
+   "end": 31.601,
+   "tpl": "canvat",
+   "args": {
+    "vat": "tienxau",
+    "tt": "moi",
+    "canh": "sannha",
+    "gio": "sang",
+    "may": {
+     "zoom": [
+      1,
+      1.25
+     ]
+    }
+   },
+   "sfx": [
+    {
+     "name": "kp_xu",
+     "at": 0.25,
+     "gain": -13
+    }
+   ],
+   "amb": "amb_kp_langngay"
+  },
+  {
+   "id": "s012",
+   "start": 31.601,
+   "end": 35.393,
+   "tpl": "canh",
+   "args": {
+    "canh": "bendo",
+    "goc": "toan",
+    "gio": "sang",
+    "nguoi": [
+     {
+      "vai": {
+       "goi": "ban",
+       "tuoi": 18
+      },
+      "tu": [
+       -620,
+       430
+      ],
+      "den": [
+       -60,
+       430
+      ],
+      "kieu": "chay",
+      "bc": "so"
+     },
+     {
+      "vai": "ong",
+      "x": 240,
+      "z": 440,
+      "the": "ngoixom",
+      "xoay": -0.5
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "name": "kp_buocchay",
+     "at": 0.0,
+     "gain": -11
+    },
+    {
+     "name": "kp_buocchay",
+     "at": 2.0,
+     "gain": -11
+    }
+   ],
+   "amb": "amb_kp_bensong"
+  },
+  {
+   "id": "s013",
+   "start": 35.393,
+   "end": 37.403,
+   "tpl": "canh",
+   "args": {
+    "canh": "bendo",
+    "goc": "trung",
+    "gio": "sang",
+    "nguoi": [
+     {
+      "doi": "loidi",
+      "vai": {
+       "goi": "ban",
+       "tuoi": 18
+      },
+      "voi": "ong",
+      "tu": [
+       -40,
+       430
+      ],
+      "den": [
+       260,
+       430
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "name": "kp_buocdi",
+     "at": 0.0,
+     "gain": -14
+    }
+   ],
+   "amb": "amb_kp_bensong"
+  },
+  {
+   "id": "s014",
+   "start": 37.403,
+   "end": 39.586,
+   "tpl": "canmat",
+   "args": {
+    "canh": "bendo",
+    "gio": "sang",
+    "vai": {
+     "goi": "ban",
+     "tuoi": 18
+    },
+    "bc": "thuong_yeu",
+    "chu": [
+     {
+      "k": "thoai",
+      "s": "Để đó.",
+      "nguoi": 0,
+      "at": "Để đó"
+     }
+    ]
+   },
+   "sfx": [],
+   "amb": "amb_kp_bensong"
+  },
+  {
+   "id": "s015",
+   "start": 39.586,
+   "end": 44.606,
+   "tpl": "dohoa",
+   "args": {
+    "kieu": "thatdung",
+    "that": [
+     "Bến đò, chợ phiên"
+    ],
+    "dung": [
+     "Bạn và ông lão",
+     "Xâu tiền trước cửa"
+    ],
+    "at": [
+     "Bến đò",
+     "Bạn và"
+    ],
+    "nguon": "dự án mẫu, không phải tập thật"
+   },
+   "sfx": [
+    {
+     "name": "kp_traigiay",
+     "at": 0.1,
+     "gain": -13
+    }
+   ],
+   "amb": "amb_kp_demtinh",
+   "in": {
+    "type": "dip",
+    "dur": 0.9
+   }
+  },
+  {
+   "id": "s016",
+   "start": 44.606,
+   "end": 48.826,
+   "tpl": "dohoa",
+   "args": {
+    "kieu": "hoi",
+    "hoi": "Là bạn, bạn đếm hay để đó?",
+    "a": "ĐẾM",
+    "b": "ĐỂ ĐÓ",
+    "atA": "bạn đếm",
+    "atB": "để đó"
+   },
+   "sfx": [
+    {
+     "name": "kp_tre",
+     "at": 0.1,
+     "gain": -11
+    }
+   ],
+   "amb": "amb_kp_demtinh"
+  }
+ ]
+}
