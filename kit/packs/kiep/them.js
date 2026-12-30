@@ -8,7 +8,7 @@
 //   themCay('ten', (g, o) => {})   themConVat('ten', (g, o) => {})
 // Phong cach: vien nau INK '#2b1a15' day 4.2 (ham kh), net phu 2 (ham net). Tra nguon truoc khi ve, ghi vao references/tu-lieu-hinh.md.
 import { INK, curve, ell, R, poly, kh, net, toi, sang } from './but.js';
-import { themVai, VAI } from './vai.js';
+import { themVai, themDoiNguoi, VAI } from './vai.js';
 import { themMu } from './mu.js';
 import { themToc } from './toc.js';
 import { themVan } from './vai_van.js';
@@ -909,7 +909,7 @@ VAI.chuongmon.bo.le.dau = { mu: 'khandaosi', muC: '#2f3a44' };
 
 // --- VAI: giao chu ao hong (mat danh phan, long may tia nho, bui toc cao) ---
 themVai('magiaochu', { kmieng: 'mong', mui: 'nhon', nhom: 'vohiep', nhan: 'Giáo chủ áo hồng', nuoc: 'Trung Quốc, giang hồ', tuoi: 46, da: 0,
-  mat: 'gay', kmat: 'xech', kmay: 'thua', moi: '#c0304a', tocC: '#1f1a20', toc: { sau: 'buidinh', truoc: 'chainguoc' }, tuthe: 'theuhoa', bo: {
+  mat: 'thonmem', kmat: 'xech', kmay: 'thua', moi: '#c0304a', tocC: '#1f1a20', toc: { sau: 'buidinh', truoc: 'chainguoc' }, tuthe: 'theuhoa', bo: {
   thuong: { ao: { k: 'vien', tay: 'thung', mau: '#d98aa0', ve: '#b05a74', lot: '#f6e4ea', dai: 140, thung: 48, van: 'hoanho', vanC: '#f6d8e0' },
     that: that4('#b05a74', 9, 72), duoi: { k: 'quan', mau: '#c97a92' }, chan: GIAY4, dau: { mu: 'khong' } },
   le: { ao: { k: 'vien', tay: 'thung', mau: '#e09ab0', ve: '#a5322a', lot: '#f6e4ea', dai: 146, thung: 54, van: 'hoanho', vanC: '#ffe6ee' },
@@ -1057,7 +1057,7 @@ themCanh('sanhle', { nhan: 'Sảnh lễ rửa tay gác kiếm', nhom: 'vohiep', 
     dd('longcung', 0, 420, { y: 620, treo: 1, s: 1.1, khi: _MOI }),
     d('donsu', 860, 480, { s: 0.9, bong: 40 }),
     v(0, 1250, (g) => _nx(g, 7, { mau: '#6f6a5c', dau: 0 }), { khi: _MOI, bong: 60, ten: 'khachxa' }),
-    ...(m.cu ? [vd(-860, 1150, (g) => mangnhen(g, -50, -520, 2.1), {}), cv('chuot', 240, 430)] : [])],
+    ...(m.cu ? [cv('chuot', 240, 430)] : [])],
   den: [{ x: -200, y: 250, z: 1010, r: 540, loai: 'nen' }, { x: 0, y: 430, z: 420, r: 900, loai: 'long' }, { x: -420, y: 400, z: 700, r: 760, loai: 'long' },
     { x: 420, y: 400, z: 700, r: 760, loai: 'long' }, { x: 0, y: 340, z: 1280, r: 1000, rong: 230, loai: 'cua', khi: ['sang', 'trua', 'chieu'], tia: [210, 250, 460] }],
   dienanh: { bui: 0.95, no: 0.13 },
@@ -1113,7 +1113,7 @@ themCanh('vachda', { nhan: 'Mỏm đá trên vách núi', nhom: 'vohiep', ngoai:
     d('biada', -780, 2300, { s: 1.15, chu: '思', chu2: '過', bong: 100 }),
     dd('longcung', 200, 2250, { y: 420, treo: 1, s: 0.8, khi: _MOI }),
     cv('ung', -620, 1500, { y: 1500, bay: 1, khi: NGAY4, s: 1.1 }), cv('chim', 980, 1700, { y: 1180, bay: 1, khi: NGAY4 }),
-    ...(m.cu ? [v(-640, 1740, (g) => _bui(g, { w: 220, h: 130 })), vd(-80, 3250, (g) => mangnhen(g, -40, -540, 2), {})] : [])],
+    ...(m.cu ? [v(-640, 1740, (g) => _bui(g, { w: 220, h: 130 }))] : [])],
   den: _dem4([{ x: 330, y: 160, z: 1000, r: 520, loai: 'dau' }, { x: 0, y: 820, z: 2200, r: 1400, loai: 'trang', m: 0.8 }]),
   dienanh: { suong: 0.78, no: 0.16 },
   dong(g, t, m) { _bm(g, t, m.hor + 20, { n: 5, cach: 30, h: 104, a: 0.56, seed: 9 }); _bm(g, t * 1.3, m.hor + 132, { n: 3, cach: 44, h: 118, a: 0.36, seed: 17 }); _bm(g, t * 0.7, m.hor + 330, { n: 3, cach: 58, h: 150, a: 0.22, seed: 23 }); },
@@ -1144,7 +1144,7 @@ themCanh('hamsat', { nhan: 'Hầm sắt dưới đáy hồ', nhom: 'vohiep', ngo
     v(-520, 640, (g) => { net(g, [[-20, -8], [26, -30]], 5, '#8a8a92'); kh(g, poly([26, -30], [52, -44], [46, -22]), '#9a9aa2', null, 2.4); }, { ten: 'manhsat', bong: 14 }),
     d('caynen', 230, 1120, { s: 0.8, le: 2, bong: 30 }),
     v(-120, 1200, (g) => { kh(g, R(-150, -470, 300, 40, 2), '#4a4a52', null, 3.2); for (let i = 0; i < 24; i++) net(g, [[-140 + i * 12, -430], [-136 + i * 12, -360]], 3, '#b5a472', 0.8); }, { ten: 'vachdem', bong: 0 }),
-    ...(m.cu ? [vd(-540, 1150, (g) => mangnhen(g, -40, -460, 1.9), {})] : [])],
+    ],
   den: [{ x: 140, y: 470, z: 1170, r: 900, loai: 'trang', m: 0.55 }, { x: 230, y: 120, z: 1110, r: 360, loai: 'nen' }],
   dienanh: { bui: 0.8, no: 0.06, mau: 0.5 },
   goc: { toan: { x: 0, y: 210, z: -560, f: 1200, hor: 600 }, trung: { x: -140, y: 190, z: -120, f: 1300, hor: 590 }, can: { x: 220, y: 160, z: 340, f: 1420, hor: 570 },
@@ -1240,7 +1240,7 @@ themPhu('holoben', (g, v, bo, c, o) => { if (c.lung) return; const x = 34 + (v.v
 
 // 1. Lenh Ho Xung — ao vai trang nga bac mau, ho lo ruou ben hong, mat dai vuong may kiem moi mong (nguyen tac).
 themVai('xung', { kmieng: 'mong', mui: 'cao', nhom: N4, nhan: 'Lệnh Hồ Xung', nuoc: 'Trung Quốc, giang hồ', tuoi: 23, da: 1,
-  mat: 'dailoi', kmat: 'dai', kmay: 'kiem', tocC: '#2a2024', toc: { sau: 'buidinh', truoc: 'chainguoc' }, tuthe: 'uongho', bo: {
+  mat: 'vuongmem', kmat: 'dai', kmay: 'kiem', tocC: '#2a2024', toc: { sau: 'buidinh', truoc: 'chainguoc' }, tuthe: 'uongho', bo: {
   thuong: { ao: { k: 'giao', tay: 'thuong', mau: '#e8e2d0', ve: '#bdb29a', lot: '#f8f4e8', dai: 118 },
     that: that4('#8a7a5a', 8), duoi: { k: 'quan', mau: '#d8d0bc' }, chan: GIAY4, phu: [{ k: 'holoben' }], dau: { mu: 'khong' } },
   rach: { ao: { k: 'giao', tay: 'thuong', mau: '#b5ad9a', ve: '#8e8673', lot: '#e4dece', dai: 114 },
@@ -1308,7 +1308,7 @@ themVai('dien', { kmieng: 'rong', mui: 'hech', nhom: N4, nhan: 'Điền Bá Quan
 // 8. Nhac Linh San — con gai Nhac Bat Quan, nu de tu Hoa Son: ao xanh phan, dai hong, hai bui toc buoc day do.
 // Khong co mo ta ngoai hinh trong nguyen tac; bo nay la dung cho truyen.
 themVai('san', { kmieng: 'chumchim', mui: 'be', nhom: N4, nhan: 'Nhạc Linh San', nuoc: 'Trung Quốc, giang hồ', nu: 1, tuoi: 18,
-  da: '#fae2cc', mat: 'bau', kmat: 'to', kmay: 'cum', moi: '#c25a4e', tocC: '#2a2228', toc: { sau: 'haibui', truoc: 'regiua' },
+  da: '#fae2cc', mat: 'trebau', kmat: 'to', kmay: 'cum', moi: '#c25a4e', tocC: '#2a2228', toc: { sau: 'haibui', truoc: 'regiua' },
   tuthe: 'thukiem', bo: {
   thuong: { ao: { k: 'giao', tay: 'thuong', mau: '#cfe0ea', ve: '#8fb0c4', lot: '#f6efe0', dai: 94 },
     that: that4('#e08a9a', 6, 60), duoi: { k: 'vay', mau: '#eef3f6', dai: 6, xep: 9, no: 1.06 },
@@ -1382,3 +1382,773 @@ themVai('phong', { kmieng: 'mong', mui: 'khoam', nhom: N4, nhan: 'Phong Thanh D�
     that: that4('#3c5066', 7), duoi: QT4, chan: { k: 'dep' }, dau: { mu: 'khong' } },
   bit: { ao: { k: 'giao', tay: 'thung', mau: '#4e6478', ve: '#32465a', lot: '#dcd8c8', dai: 140, thung: 48 },
     that: that4('#32465a', 7), duoi: QT4, chan: { k: 'dep' }, dau: { mu: 'khanbit', muC: '#32465a' } } } });
+
+// ===== Tap 8 "Gia Nhu Toi La Kieu Phong" (Thien Long Bat Bo, Kim Dung) =====
+// Can cu ghi o references/tu-lieu-hinh.md, muc "Dan nhan vat Thien Long Bat Bo".
+//  - Ngoai hinh Kieu Phong theo nguyen tac: "than tai khoi vi, nong mi dai nhan, cao ti khoat khau,
+//    mot khuon mat chu quoc vuong" (zh.wikipedia muc 萧峰, dan nguyen van).
+//  - Hinh dau soi xanh tren nguc: nguyen van truyen "tu luong tam tue thoi... bien thay tu ky nguc
+//    khau thich trac zhe ge thanh lang chi thu" (bai 吴钩 tren rujiazg, dan nguyen van).
+//    Tuc xam dau soi cua nguoi Khiet Dan la Kim Dung dung ra, su Khiet Dan khong chep.
+//  - Toc nguoi Khiet Dan (kontou / khon pho): cao giua dinh, de hai mang toc hai ben thai duong,
+//    theo mo ta ve tuc toc cua nguoi Khiet Dan. Mau ao, dang ao: dung cho truyen.
+//  - Giap linh Bac Tong: giap vay sat phu ao do, mu tru chom nhon co tua do. Dung lai vay giap
+//    da ve o tap 2, doi mu rieng cho dung thoi Tong.
+
+// --- hinh dau soi xanh tren nguc, he ra o vat ao (dau nhan dien suot doi cua Kieu Phong) ---
+themPhu('soinguc', (g, v, bo, c, o) => { if (c.lung) return; const x = -5, y = 28, s = (o.s || 1) * 1.15, m = o.mau || '#9aa1a8';
+  g.save(); g.translate(x, y); g.scale(s, s); g.globalAlpha *= o.mo || 0.95;
+  // dau soi nhin thang: hai tai nhon, mom chu V, mat xech — dau hieu nguoi Khiet Dan
+  kh(g, poly([-15, -10], [-21, -26], [-6, -18]), _t(m, 0.18), null, 2.2);
+  kh(g, poly([15, -10], [21, -26], [6, -18]), _t(m, 0.18), null, 2.2);
+  kh(g, curve([[-16, -8], [-12, -18], [0, -21], [12, -18], [16, -8], [11, 6], [0, 16], [-11, 6]]), m, (g) => {
+    kh(g, poly([-10, -4], [-3, -2], [-9, 2]), '#2a2420', null, 0); kh(g, poly([10, -4], [3, -2], [9, 2]), '#2a2420', null, 0);
+    kh(g, curve([[-5, 4], [0, 2], [5, 4], [0, 11]]), _s(m, 0.3), null, 1.6);
+    kh(g, _e(0, 7, 2.6, 2), '#2a2420', null, 0);
+    net(g, [[-9, 10], [-2, 9]], 1.3, _t(m, 0.3), 0.8); net(g, [[9, 10], [2, 9]], 1.3, _t(m, 0.3), 0.8); }, 2.4);
+  g.restore(); });
+
+// --- chin cai tui vai khau chong nhau sau lung nguoi an may (cap bac trong Cai Bang) ---
+themPhu('tui9', (g, v, bo, c, o) => { const n = Math.max(1, Math.min(9, o.n == null ? 9 : o.n)), m = o.mau || '#8a7a5a';
+  if (!c.lung && c.xoay != null && Math.abs(c.xoay) < 0.25) return;      // nhin thang thi tui khuat sau lung
+  const X = c.lung ? 0 : (c.xoay >= 0 ? -1 : 1) * 34;
+  for (let i = 0; i < n; i++) { const r = i % 3, h = (i / 3) | 0, x = X + (r - 1) * 17, y = 16 + h * 19;
+    kh(g, R(x - 8, y - 8, 16, 17, 3), _m(m, i & 1 ? '#5f5340' : '#a59474', 0.2), (g) => {
+      net(g, [[x - 8, y - 3], [x + 8, y - 3]], 1.5, toi(m, 0.35), 0.7); }, 2); } });
+
+// --- mu tru linh Bac Tong: chom nhon, vanh rong, tua do tren dinh ---
+themMu('mutrutong', { truoc(g, v, gn, X, L) { const c = v.muC || '#5f646b', ng = gn === 'ng';
+  kh(g, curve(ng
+    ? [[-56, 24, 1], [-58, -14], [-40, -56], [-2, -80], [30, -62], [44, -26], [40, 22, 1], [10, 26, 1], [-20, 28, 1]]
+    : [[-56, 24, 1], [-59, -14], [-42, -56], [0, -82], [42, -56], [59, -14], [56, 24, 1], [30, 28, 1], [0, 18], [-30, 28, 1]]), c, (g) => {
+    for (let j = 0; j < 6; j++) net(g, [[-50 + j * 4, 20 - j * 2], [-30 + j * 10, -62]], 2, toi(c, 0.38), 0.6);
+    g.fillStyle = '#ffffff26'; g.fill(_e(-20, -50, 16, 8, -0.4)); }, 4.4);
+  // vanh mu dap ra hai ben
+  kh(g, curve(ng ? [[-62, -8], [-20, -20], [36, -14], [46, -2], [-20, -2]] : [[-66, -6], [0, -24], [66, -6], [40, 4], [0, -8], [-40, 4]]), toi(c, 0.18), null, 3.8);
+  kh(g, _e(0, -84, 7, 7), '#8f2f2a', null, 2.6);
+  for (let i = -2; i <= 2; i++) net(g, [[0, -86], [i * 9 + L * 0.3, -108 - Math.abs(i) * 3]], 3.4, i & 1 ? '#c23a2c' : '#8f2a22'); } });
+
+// --- toc nguoi Khiet Dan: cao giua dinh, de hai mang toc hai ben ---
+themToc('truoc', 'kontou', (g, v, gn) => { const c = v.tocC || '#2b2228', d = (typeof v.da === 'string' ? v.da : ['#f6ddc0', '#e9c79e', '#d7a877'][v.da | 0] || '#e9c79e');
+  // dinh dau cao troc: mang da sang hon vien toc
+  kh(g, curve(gn === 'ng' ? [[-46, -36], [-30, -58], [2, -66], [30, -56], [40, -38], [0, -44]] : [[-48, -36], [-26, -60], [0, -66], [26, -60], [48, -36], [0, -46]]), d, (g) => { g.fillStyle = '#ffffff22'; g.fill(_e(-14, -50, 14, 8, -0.3)); }, 3.4);
+  // hai mang toc ru xuong hai ben thai duong
+  const B = gn === 'ng' ? [[-46, 1]] : [[-48, -1], [48, 1]];
+  for (const [x, s] of B) kh(g, curve([[x, -38], [x + s * 10, -22], [x + s * 6, 6], [x + s * 14, 34], [x + s * 2, 30], [x - s * 6, 2], [x - s * 4, -24]]), c,
+    (g) => net(g, [[x + s * 2, -32], [x + s * 6, 0], [x + s * 6, 26]], 1.8, _s(c, 0.35), 0.6), 3.2); });
+
+// --- 1. Kieu Phong (Tieu Phong): nguoi cao lon nhat truyen, ao vai tho mau nau dat, that lung to ban,
+//     hinh dau soi he ra o vat ao. Khong deo tui vai: bang chu khong deo tui. ---
+const _K8 = { k: 'dat' }, _G8 = { k: 'giay', mau: '#4a3a30' }, _U8 = { k: 'ung', mau: '#4a3a2c' };
+const _aoK = (mau, ve, dai = 116, o = {}) => ({ k: 'giao', tay: 'thuong', mau, ve, lot: '#ddd2b8', dai, ...o });
+themVai('kieu', { kmieng: 'rong', mui: 'cao', nhom: N4, nhan: 'Kiều Phong', nuoc: 'Trung Quốc, Bắc Tống – Liêu', tuoi: 30, da: 2,
+  mat: 'vuongco', kmat: 'to', kmay: 'ram', rau: 'quaino', dang: 'dam', tocC: '#241c1a', toc: { sau: 'buidinh', truoc: 'chainguoc' }, tuthe: 'uongho', bo: {
+  thuong: { ao: _aoK('#8a6a46', '#64482e'), that: that4('#53402c', 10), duoi: { k: 'quan', mau: '#b3a482' }, chan: _G8, phu: [{ k: 'soinguc' }, { k: 'tui9' }], dau: { mu: 'khong' } },
+  rach: { ao: _aoK('#73593c', '#4f3a26', 112, { va: 1 }), that: that4('#43331f', 9), duoi: { k: 'quan', mau: '#9c8e6e' }, chan: _K8, phu: [{ k: 'soinguc' }, { k: 'tui9', n: 9, mau: '#7f7050' }], dau: { mu: 'khong' } },
+  ret: { ao: _aoK('#6d5a44', '#473a2a', 120), that: that4('#43331f', 10), duoi: { k: 'quan', mau: '#a2937a' }, chan: _U8, phu: [{ k: 'soinguc' }, { k: 'tui9' }, { k: 'khanvat', mau: '#8a7a5a' }], dau: { mu: 'khong' } },
+  lieu: { ao: { k: 'giao', tay: 'thuong', mau: '#9a6a3a', ve: '#6a4420', lot: '#e4d6b4', dai: 112, va: 0 }, that: that4('#5a3a1e', 12), duoi: { k: 'quan', mau: '#7a6a4e' }, chan: _U8, phu: [{ k: 'soinguc' }], dau: { mu: 'khong', toc: { sau: 'buidinh', truoc: 'kontou' } } } } });
+// Mot doi Kieu Phong: 6 moc tuoi, giu nguyen dang mat chu quoc va hinh dau soi.
+themDoiNguoi('kieu', { nhan: 'Kiều Phong',
+  dd: { mat: 'vuongco', kmat: 'to', kmay: 'ram', mui: 'cao', kmieng: 'rong', da: 2, tocC: '#241c1a' },
+  moc: [[1, 'betrai', 'thuong'], [6, 'betrai', 'thuong'], [13, 'detu', 'thuong'], [18, 'kieu', 'thuong'], [28, 'kieu', 'thuong'], [31, 'kieu', 'rach']] });
+
+// --- 2. Uong Kiem Thong: bang chu doi truoc, nguoi gay chac, rau thua, luon chong gay danh cho ---
+themVai('uong', { kmieng: 'nho', mui: 'khoam', nhom: N4, nhan: 'Uông Kiếm Thông', nuoc: 'Trung Quốc, Bắc Tống', tuoi: 58, da: 2,
+  mat: 'vuong', kmat: 'cup', kmay: 'thua', rau: 'de', dang: 'gay', tocC: '#6f6a64', toc: { sau: 'buidinh', truoc: 'chainguoc' }, tuthe: 'chonggaycai', bo: {
+  thuong: { ao: { k: 'giao', tay: 'thuong', mau: '#6a5a44', ve: '#453a2a', lot: '#cdc2a6', dai: 118, va: 1 }, that: that4('#43331f', 8), duoi: { k: 'quan', mau: '#9c9076' }, chan: { k: 'dep' }, phu: [{ k: 'tui9', n: 9 }], dau: { mu: 'khong' } },
+  le: { ao: { k: 'vien', tay: 'thung', mau: '#5f6a52', ve: '#efe6d2', dai: 138, thung: 42 }, that: that4('#3a4232', 9), duoi: QT4, chan: _G8, phu: [{ k: 'tui9', n: 9 }], dau: { mu: 'khong' } } } });
+
+// --- 3. Tieu Vien Son: ong gia toc bac dai, ao den, mat cung dang chu quoc nhu con ---
+themVai('vienson', { kmieng: 'rong', mui: 'cao', nhom: N4, nhan: 'Tiêu Viễn Sơn', nuoc: 'Trung Quốc, Liêu', tuoi: 62, da: 2,
+  mat: 'vuongco', kmat: 'sup', kmay: 'ram', rau: 'bachom', dang: 'dam', tocC: '#cfc9c2', toc: { sau: 'roi', truoc: 'chainguoc' }, tuthe: 'chapsau', bo: {
+  thuong: { ao: { k: 'giao', tay: 'thuong', mau: '#2c2a2e', ve: '#17161a', lot: '#6a6560', dai: 124 }, that: that4('#17141c', 10), duoi: { k: 'quan', mau: '#3a3740' }, chan: _U8, phu: [{ k: 'soinguc', mo: 0.5 }], dau: { mu: 'khong' } },
+  nhasu: { ao: { k: 'vien', tay: 'thung', mau: '#6a5a4a', ve: '#efe6d2', dai: 140, thung: 44 }, that: that4('#4a3a2c', 8), duoi: QT4, chan: { k: 'dep' }, dau: { mu: 'khong', toc: { sau: 'troc', truoc: 'khong' } } } } });
+
+// --- 4. A Chau: co gai tre nho nguoi, ao xanh nhat, khan buoc toc; co bo cai trang nam ---
+themVai('achau', { kmieng: 'nho', mui: 'nho', nhom: N4, nhan: 'A Châu', nuoc: 'Trung Quốc, Bắc Tống', nu: 1, tuoi: 19, da: 0,
+  mat: 'tron', kmat: 'to', kmay: 'thang', moi: '#bf5a52', tocC: '#2a2228', toc: { sau: 'buigay', truoc: 'regiua' }, tuthe: 'chapbung', bo: {
+  thuong: { ao: { k: 'giao', tay: 'thuong', mau: '#8fb6c4', ve: '#5f8a9a', lot: '#f2ece0', dai: 104, no: 0.95 }, that: that4('#6a8a92', 6), duoi: { k: 'vay', mau: '#7aa2b0', dai: 6 }, chan: { k: 'giay', mau: '#8a8070' }, dau: { mu: 'khanvan', muC: '#cfe0e4' } },
+  nam: { ao: { k: 'giao', tay: 'thuong', mau: '#7a7462', ve: '#55503f', lot: '#e4dece', dai: 108 }, that: that4('#4a4436', 7), duoi: { k: 'quan', mau: '#8a846e' }, chan: _G8, dau: { mu: 'khong', toc: { sau: 'buidinh', truoc: 'chainguoc' } } },
+  ret: { ao: { k: 'giao', tay: 'thuong', mau: '#6f8a96', ve: '#4a6670', lot: '#e8e2d2', dai: 108 }, that: that4('#55707a', 6), duoi: { k: 'vay', mau: '#64808a', dai: 6 }, chan: { k: 'giay', mau: '#6a6052' }, phu: [{ k: 'khanvat', mau: '#b7cdd2' }], dau: { mu: 'khanvan', muC: '#b7cdd2' } } } });
+
+// --- 5. Khang Man (Ma phu nhan): thieu phu ao tang trang, mat dep lanh ---
+themVai('khangman', { kmieng: 'mong', mui: 'nhon', nhom: N4, nhan: 'Khang Mẫn', nuoc: 'Trung Quốc, Bắc Tống', nu: 1, tuoi: 26, da: 0,
+  mat: 'xoan', kmat: 'sup', kmay: 'caocong', moi: '#b5443e', tocC: '#1f1a20', toc: { sau: 'buito', truoc: 'regiua' }, tuthe: 'chapbung', bo: {
+  tang: { ao: { k: 'giao', tay: 'thung', mau: '#efe8da', ve: '#cfc6b2', lot: '#ffffff', dai: 132, thung: 36 }, that: that4('#d6cdb8', 8), duoi: { k: 'vay', mau: '#e6dfcc', dai: 6 }, chan: { k: 'giay', mau: '#e0d8c4' }, dau: { mu: 'khanvan', muC: '#f4efe2' } },
+  thuong: { ao: { k: 'giao', tay: 'thuong', mau: '#9a6a7a', ve: '#6f4452', lot: '#f2ece0', dai: 112 }, that: that4('#6f4452', 7), duoi: { k: 'vay', mau: '#8a5f6e', dai: 6 }, chan: { k: 'giay', mau: '#7a5260' }, dau: { mu: 'khong' } } } });
+
+// --- 6. Gia Luat Hong Co, vua Lieu: nguoi vam vo, ao gam do vien long, mu da deo long chim ung ---
+themVai('hongco', { kmieng: 'day', mui: 'tet', nhom: N4, nhan: 'Gia Luật Hồng Cơ', nuoc: 'Liêu (Khiết Đan)', tuoi: 44, da: 2,
+  mat: 'hamban', kmat: 'to', kmay: 'cum', rau: 'quaino', dang: 'dam', tocC: '#2b2228', toc: { sau: 'buidinh', truoc: 'kontou' }, tuthe: 'chapsau', bo: {
+  thuong: { ao: { k: 'giao', tay: 'thuong', mau: '#9a2f28', ve: '#d9b04a', lot: '#e8d2a4', dai: 122, van: 'may', vanC: '#d9b04a' }, that: that4('#5a2a1e', 12), duoi: { k: 'quan', mau: '#6a4a32' }, chan: _U8, dau: { mu: 'khong' } },
+  san: { ao: { k: 'giao', tay: 'thuong', mau: '#7a5a34', ve: '#4f3a1e', lot: '#ddc9a4', dai: 116 }, that: that4('#4f3a1e', 11), duoi: { k: 'quan', mau: '#5f4a32' }, chan: _U8, dau: { mu: 'khong' } } } });
+
+// --- 7. Nguoi Khiet Dan: ao da cuu, toc kontou, ung giay da; bo linh thi them giap ---
+themVai('khietdan', { kmieng: 'rong', mui: 'tet', nhom: N4, nhan: 'Người Khiết Đan', nuoc: 'Liêu (Khiết Đan)', tuoi: 34, da: 3,
+  mat: 'gocao', kmat: 'to', kmay: 'cum', rau: 'ria', tocC: '#2b2228', toc: { sau: 'gon', truoc: 'kontou' }, tuthe: 'dung', bo: {
+  thuong: { ao: { k: 'giao', tay: 'thuong', mau: '#a08a62', ve: '#6f5a3a', lot: '#ded0ae', dai: 110 }, that: that4('#5f4a2e', 10), duoi: { k: 'quan', mau: '#7a6a4e' }, chan: _U8, dau: { mu: 'khong' } },
+  linh: { ao: { k: 'giao', tay: 'thuong', mau: '#6a5a44', ve: '#453a2a', lot: '#cdc2a6', dai: 104 }, that: that4('#43331f', 10), duoi: { k: 'quan', mau: '#6a5f4a' }, chan: _U8, phu: [{ k: 'giapla', mau: '#6a6258' }], dau: { mu: 'mutrutong', muC: '#6a6258' } } } });
+
+// --- 8. Linh Bac Tong: giap vay sat phu ao do, mu tru chom nhon ---
+themVai('linhtong', { kmieng: 'rong', mui: 'be', nhom: N4, nhan: 'Lính Bắc Tống', nuoc: 'Trung Quốc, Bắc Tống', tuoi: 30, da: 2,
+  mat: 'banh', kmat: 'to', kmay: 'ram', tocC: '#2b2228', toc: { sau: 'buidinh', truoc: 'chainguoc' }, tuthe: 'camgiao', bo: {
+  thuong: { ao: { k: 'giao', tay: 'thuong', mau: '#9a3a2e', ve: '#6a2318', lot: '#e0cdb0', dai: 102 }, that: that4('#4a2a1e', 9), duoi: { k: 'quan', mau: '#6a5a4a' }, chan: _U8, phu: [{ k: 'giapla', mau: '#5f646b' }], dau: { mu: 'mutrutong', muC: '#5f646b' } },
+  tuong: { ao: { k: 'giao', tay: 'thuong', mau: '#8a2a22', ve: '#d9b04a', lot: '#e0cdb0', dai: 108 }, that: that4('#4a2a1e', 11), duoi: { k: 'quan', mau: '#5f5244' }, chan: _U8, phu: [{ k: 'giapla', mau: '#6f757e' }], dau: { mu: 'mutrutong', muC: '#6f757e' } } } });
+
+// --- 9. Dua tre xom nui: ao vai nau va, chan dat ---
+themVai('trecon', { kmieng: 'rong', mui: 'hech', nhom: N4, nhan: 'Đứa trẻ xóm núi', nuoc: 'Trung Quốc, Bắc Tống', tuoi: 8, da: 3,
+  mat: 'tron', kmat: 'hat', kmay: 'ngan', tocC: '#2b2228', toc: { sau: 'khong', truoc: 'traidao' }, tuthe: 'dung', bo: {
+  thuong: { ao: { k: 'giao', tay: 'thuong', mau: '#8a7558', ve: '#5f4e38', lot: '#ddd2b8', dai: 88, va: 1 }, that: that4('#5f4e38', 6), duoi: { k: 'quan', mau: '#9c9076' }, chan: _K8, dau: { mu: 'khong' } } } });
+
+// --- CAN VAT tap 8 ---
+// Bat ruou lon bang sanh men nau xam: moi (long men con bong) - cu (sut mot mieng, ran chan chim) - vo (vo doi).
+themVatGan('batsanh', 'Bát rượu sành', 'gom', (g, o) => { const m = o.mau || '#8a7f6e', tt = o.tt || 'moi', ruou = o.ruou == null ? (tt === 'moi' ? 1 : 0) : o.ruou;
+  const than = (dx = 0, r = 0) => { g.save(); g.translate(dx, 0); g.rotate(r);
+    kh(g, curve([[-210, -120, 1], [-196, -40], [-150, 48], [-70, 96], [0, 104, 1], [70, 96], [150, 48], [196, -40], [210, -120, 1], [120, -96], [0, -88], [-120, -96]]), m, (g) => {
+      g.fillStyle = lg(g, -210, 0, 210, 0, [0, '#00000038'], [0.42, '#ffffff22'], [1, '#00000045']); g.fillRect(-212, -122, 424, 230);
+      for (let i = 0; i < 5; i++) net(g, [[-180 + i * 14, -60 + i * 10], [-120 + i * 20, 54 - i * 6]], 3, _t(m, 0.26), 0.55);
+      if (tt !== 'moi') { const r2 = rng(11); for (let i = 0; i < 16; i++) { const x = (r2() - 0.5) * 330, y = -70 + r2() * 150; net(g, [[x, y], [x + 24 - r2() * 48, y + 26]], 1.9, _t(m, 0.42), 0.6); } }
+      kh(g, _e(-96, -58, 44, 16, -0.35), '#ffffff2e', null, 0); }, 6.5);
+    // vanh mieng bat
+    kh(g, _e(0, -118, 210, 34), _s(m, 0.2), (g) => { kh(g, _e(0, -116, 186, 26), ruou ? '#5a3a24' : _t(m, 0.3), (g) => { if (ruou) { g.fillStyle = '#ffffff22'; g.fill(_e(-54, -122, 58, 10, -0.1)); } }, 4); }, 6);
+    if (tt !== 'moi') { kh(g, poly([84, -132], [124, -108], [152, -126], [120, -146]), '#e6dcc4', null, 5); net(g, [[84, -132], [120, -146]], 4, INK); }
+    g.restore(); };
+  if (tt === 'vo') { g.save(); g.translate(0, 34); g.scale(1, 0.92);
+    g.save(); g.translate(-120, 10); g.rotate(-0.5); g.scale(0.62, 0.62); than(0, 0); g.restore();
+    g.save(); g.translate(130, 22); g.rotate(0.72); g.scale(0.52, 0.52); than(0, 0); g.restore();
+    for (const [x, y, a, s] of [[-10, 60, 0.3, 0.3], [40, 74, -0.6, 0.22], [-70, 82, 1.1, 0.18]]) { g.save(); g.translate(x, y); g.rotate(a); g.scale(s, s); kh(g, poly([-120, -60], [90, -90], [140, 40], [-80, 70]), m, null, 10); g.restore(); }
+    g.restore(); } else than();
+});
+// Gay danh cho: gay truc xanh bong, dot deu, dau boc dong. Nguyen tac goi la Da Cau Bong, vat tran bang cua Cai Bang.
+const _gayCai = (g, L = 700, m = '#7f9a4a') => { kh(g, R(-26, -L / 2, 52, L, 18), m, (g) => {
+    for (let y = -L / 2 + 70; y < L / 2; y += 96) { net(g, [[-26, y], [26, y]], 7, _t(m, 0.42)); kh(g, _e(0, y, 29, 9), _t(m, 0.2), null, 3); }
+    g.fillStyle = lg(g, -26, 0, 26, 0, [0, '#00000040'], [0.35, '#ffffff33'], [1, '#00000040']); g.fillRect(-28, -L / 2, 56, L); }, 6);
+  kh(g, R(-32, -L / 2 - 26, 64, 40, 8), '#a8803a', (g) => { net(g, [[-32, -L / 2 - 8], [32, -L / 2 - 8]], 4, '#6a4a1e'); }, 5.5); };
+themVatGan('gaycai', 'Gậy đánh chó', 'tre', (g, o) => { g.save(); g.rotate(o.nghieng == null ? -0.26 : o.nghieng); _gayCai(g, 760, o.mau || '#7f9a4a'); g.restore(); });
+themVat('gaycai', (g, o) => { const s = (o.s || 1) * 0.3; g.save(); g.scale(s, s); g.translate(0, -340); g.rotate(o.nghieng == null ? 0.08 : o.nghieng); _gayCai(g, 700, o.mau || '#7f9a4a'); g.restore(); });
+// Hinh xam dau soi xanh tren da nguc (can). moi: net dam ro; cu: net nhoe; vo: da co seo cheo qua.
+themVatGan('hinhsoi', 'Hình xăm đầu sói', 'vai', (g, o) => { const tt = o.tt || 'moi', da = o.da || '#e3c49e', m = tt === 'moi' ? '#39627f' : '#55738a';
+  kh(g, R(-300, -200, 600, 400, 24), da, (g) => { const r = rng(5); for (let i = 0; i < 120; i++) { const x = (r() - 0.5) * 580, y = (r() - 0.5) * 380; net(g, [[x, y], [x + 16, y + 3]], 1.6, _t(da, 0.1), 0.5); }
+    g.fillStyle = lg(g, -300, 0, 300, 0, [0, '#00000030'], [0.45, '#ffffff22'], [1, '#00000030']); g.fillRect(-300, -200, 600, 400); }, 0);
+  g.save(); g.scale(7.6, 7.6); g.globalAlpha *= tt === 'moi' ? 1 : 0.76;
+  kh(g, curve([[-16, 6], [-13, -6], [-4, -13], [7, -12], [15, -5], [17, 4], [9, 11], [-4, 13]]), m, (g) => {
+    net(g, [[-13, -2], [-2, -4], [8, -1]], 1.6, _t(m, 0.4), 0.8); kh(g, _e(6, -2, 1.9, 1.5), '#f2efe6', null, 0.9); }, 2.2);
+  kh(g, poly([-4, -12], [-9, -22], [2, -15]), m, null, 1.9); kh(g, poly([6, -12], [9, -23], [14, -11]), m, null, 1.9);
+  net(g, [[-16, 7], [-23, 11]], 2.4, m, 0.8); g.restore();
+  if (tt === 'vo') { net(g, [[-250, 150], [-40, -40], [190, -150]], 16, _t(da, 0.3)); net(g, [[-250, 150], [-40, -40], [190, -150]], 8, _s(da, 0.25)); } });
+// Chin cai tui vai khau chong len nhau sau lung nguoi an may (can).
+themVatGan('tuivai', 'Chín túi vải', 'vai', (g, o) => { const m = o.mau || '#8a7a5a', n = o.n == null ? 9 : o.n, cu = (o.tt || 'cu') !== 'moi';
+  for (let i = 0; i < n; i++) { const r = i % 3, h = (i / 3) | 0, x = (r - 1) * 190, y = -130 + h * 150;
+    g.save(); g.translate(x, y); g.rotate((i % 2 ? 1 : -1) * 0.05);
+    kh(g, R(-88, -66, 176, 140, 14), _m(m, i & 1 ? '#5f5340' : '#a59474', 0.22), (g) => {
+      for (let j = 0; j < 5; j++) net(g, [[-88, -40 + j * 34], [88, -44 + j * 34]], 2.4, _t(m, 0.3), 0.6);
+      for (let j = -3; j < 4; j++) { net(g, [[j * 24, -70], [j * 24 + 6, -58]], 3.4, '#e4dcc4'); net(g, [[j * 24, 70], [j * 24 + 6, 58]], 3.4, '#e4dcc4'); }
+      if (cu && i % 3 === 1) { kh(g, R(-30, -10, 54, 44, 5), '#6b4f3e', null, 4); for (let j = 0; j < 5; j++) net(g, [[-30 + j * 13, -14], [-26 + j * 13, 40]], 2.6, '#efe2c4'); } }, 5.5);
+    g.restore(); } });
+// So bang Cai Bang: tap giay buoc day gai, chu Han viet doc, co dau tay.
+themVatGan('sobang', 'Sổ bang', 'giay', (g, o) => { const tt = o.tt || 'cu', m = tt === 'moi' ? '#efe4c8' : '#dfd2b0';
+  kh(g, R(-280, -200, 560, 400, 8), m, (g) => {
+    for (let i = 0; i < 9; i++) net(g, [[-250 + i * 60, -170], [-250 + i * 60, 170]], 2, '#b9ab8a', 0.5);
+    if (!o.trong) for (let c = 0; c < 8; c++) for (let r = 0; r < 9; r++) { const x = 232 - c * 60, y = -150 + r * 38; if ((c * 7 + r) % 5 === 3) continue;
+      net(g, [[x - 13, y], [x + 13, y]], 4.2, '#2b2420', 0.9); net(g, [[x, y - 11], [x, y + 11]], 4.2, '#2b2420', 0.9); }
+    if (o.dau) { g.save(); g.globalAlpha *= 0.8; kh(g, R(120, 60, 112, 112, 6), '#00000000', null, 0); g.strokeStyle = '#a5322a'; g.lineWidth = 9; g.strokeRect(124, 64, 104, 104);
+      for (let i = 0; i < 2; i++) for (let j = 0; j < 2; j++) { net(g, [[146 + i * 44, 86 + j * 44], [170 + i * 44, 86 + j * 44]], 7, '#a5322a'); net(g, [[158 + i * 44, 74 + j * 44], [158 + i * 44, 98 + j * 44]], 7, '#a5322a'); } g.restore(); } }, 6.5);
+  net(g, [[-280, -200], [-280, 200]], 10, '#8a7a5a');
+  for (let i = -2; i <= 2; i++) { net(g, [[-292, i * 70 - 14], [-268, i * 70 - 14]], 5, '#6a5a3a'); } });
+// Vach da khac chu Khiet Dan: net khac sau bang tay, reu bam, vai cho bi cao di.
+themVatGan('vachkhac', 'Vách đá khắc chữ', 'kimloai', (g, o) => { const d = '#7d756a';
+  kh(g, R(-320, -210, 640, 420, 10), d, (g) => { const r = rng(9);
+    for (let i = 0; i < 220; i++) { const x = (r() - 0.5) * 620, y = (r() - 0.5) * 400; net(g, [[x, y], [x + 10 + r() * 22, y + 4]], 2, r() < 0.5 ? _t(d, 0.2) : _s(d, 0.14), 0.5); }
+    for (const [x, y, s] of [[-250, 150, 1], [190, -160, 0.8], [240, 140, 0.6]]) { g.save(); g.translate(x, y); g.scale(s, s); kh(g, curve([[-60, 10], [-30, -24], [10, -16], [46, -30], [66, 4], [20, 24], [-20, 20]]), '#5f7a4a', null, 0); g.restore(); }
+    g.fillStyle = lg(g, 0, -210, 0, 210, [0, '#ffffff22'], [1, '#00000038']); g.fillRect(-320, -210, 640, 420); }, 6.5);
+  // chu Khiet Dan: net khac doc, khoi vuong
+  for (let c = 0; c < 3; c++) for (let r = 0; r < 3; r++) { const x = 180 - c * 170, y = -120 + r * 120; if (c === 2 && r === 2) continue;
+    g.save(); g.translate(x, y);
+    const N = [[[-40, -40], [40, -40]], [[0, -40], [0, 40]], [[-34, 0], [34, 0]], [[-30, 40], [-6, 10]], [[30, 40], [8, 12]]].slice(0, 3 + ((c + r) % 3));
+    for (const p of N) { net(g, p, 11, _t(d, 0.5), 0.9); net(g, p.map(([a, b]) => [a - 3, b - 3]), 5, _s(d, 0.3), 0.7); }
+    g.restore(); }
+  if (o.tt === 'vo') { g.save(); g.globalAlpha *= 0.9; for (const [x, y] of [[-170, -120], [10, 0]]) { kh(g, _e(x, y, 90, 70, 0.3), _s(d, 0.22), null, 0); } g.restore(); } });
+// Dau ban tay in tren nguc ao nguoi chet, vai rach theo hinh ban tay.
+themVatGan('dauchuong', 'Dấu bàn tay trên ngực áo', 'vai', (g, o) => { const m = o.mau || '#6a5f52';
+  kh(g, R(-300, -210, 600, 420, 12), m, (g) => { const r = rng(6); for (let i = 0; i < 160; i++) { const x = (r() - 0.5) * 580, y = (r() - 0.5) * 400; net(g, [[x, y], [x + 22, y + 4]], 1.8, _t(m, 0.22), 0.5); }
+    for (const [a, b, e] of [[-260, -140, -40], [-180, 120, 180]]) net(g, [[a, b], [a + 120, b + 40], [a + 220, e]], 7, _t(m, 0.3)); }, 6.5);
+  // vet lom hinh ban tay: vai bi hut vao, vien rach
+  g.save(); g.translate(10, 10);
+  kh(g, curve([[-120, 60], [-150, -20], [-110, -70], [-40, -92], [40, -86], [104, -40], [116, 30], [60, 96], [-40, 104]]), _t(m, 0.42), (g) => {
+    for (const [x, y, a] of [[-86, -70, -0.5], [-30, -104, -0.16], [30, -102, 0.12], [86, -70, 0.5], [-130, 10, -1.1]]) { g.save(); g.translate(x, y); g.rotate(a); kh(g, _e(0, 0, 26, 56), _t(m, 0.55), null, 4); g.restore(); }
+    g.fillStyle = '#00000055'; g.fill(_e(0, 0, 90, 70)); }, 6);
+  for (const [x, y, a] of [[-150, -20, 2.2], [104, -40, 0.6], [60, 96, 1.6]]) { g.save(); g.translate(x, y); g.rotate(a); for (let i = 0; i < 5; i++) net(g, [[0, i * 9 - 18], [34 + i * 6, i * 11 - 22]], 3.4, _s(m, 0.2), 0.7); g.restore(); }
+  g.restore(); });
+// Hinh xam bon chu Han tren lung nguoi (tuc xam minh doi Tong co that: Ho Dien Tan xam "xich tam sat tac").
+themVatGan('xamchu', 'Xăm bốn chữ trên lưng', 'vai', (g, o) => { const da = o.da || '#dfbf98';
+  kh(g, R(-300, -210, 600, 420, 18), da, (g) => { const r = rng(7); for (let i = 0; i < 120; i++) { const x = (r() - 0.5) * 580, y = (r() - 0.5) * 400; net(g, [[x, y], [x + 18, y + 3]], 1.6, _t(da, 0.1), 0.45); }
+    net(g, [[0, -200], [0, 200]], 16, _t(da, 0.16), 0.5);
+    g.fillStyle = lg(g, -300, 0, 300, 0, [0, '#00000030'], [0.45, '#ffffff22'], [1, '#00000030']); g.fillRect(-300, -210, 600, 420); }, 0);
+  const CH = [[[-44, -44], [44, -44]], [[0, -44], [0, 44]], [[-40, 8], [40, 8]], [[-36, 44], [-8, 12]], [[36, 44], [10, 14]], [[-44, -10], [44, -10]]];
+  for (let i = 0; i < 4; i++) { const x = 190 - i * 128; g.save(); g.translate(x, 0); g.scale(0.92, 0.92);
+    for (const p of CH.slice(0, 3 + (i % 4))) net(g, p, 9, '#2f4a5a', 0.95); g.restore(); } });
+// Moc nhan tap vo bang go, nut doc than, dam go bat ra.
+themVatGan('mocnhanvo', 'Mộc nhân nứt', 'go', (g, o) => { const m = o.mau || '#8a6a44';
+  kh(g, R(-120, -220, 240, 440, 20), m, (g) => { for (let i = -3; i < 4; i++) net(g, [[i * 30, -220], [i * 30 + 8, 220]], 3, _t(m, 0.26), 0.6);
+    g.fillStyle = lg(g, -120, 0, 120, 0, [0, '#00000038'], [0.4, '#ffffff22'], [1, '#00000040']); g.fillRect(-120, -220, 240, 440); }, 6.5);
+  for (const [y, s] of [[-90, 1], [-30, -1]]) { g.save(); g.translate(0, y); kh(g, R(s > 0 ? 100 : -260, -22, 160, 44, 12), _t(m, 0.12), null, 5.5); g.restore(); }
+  // vet nut doc than + dam go
+  net(g, [[-6, -200], [16, -40], [-10, 90], [8, 206]], 11, '#3a2a1c', 0.95);
+  net(g, [[-6, -200], [16, -40], [-10, 90], [8, 206]], 5, _s(m, 0.3), 0.7);
+  for (const [x, y, a, s] of [[-150, -140, 0.4, 1], [160, 40, -0.8, 0.8], [-180, 120, 1.2, 0.6], [120, -190, 2.1, 0.7]]) {
+    g.save(); g.translate(x, y); g.rotate(a); g.scale(s, s); kh(g, poly([-40, -12], [36, -20], [52, 10], [-30, 16]), _s(m, 0.18), null, 4.5); g.restore(); } });
+// Con soi xam: long dung, tai nhon, duoi buong.
+themConVat('soi', (g, o) => { const m = o.mau || '#8a8a84', s = (o.s || 1) * 0.92; g.save(); g.scale(s, s); g.translate(0, -120);
+  kh(g, curve([[-150, -40], [-120, -80], [-40, -92], [60, -86], [130, -60], [150, -20], [120, 20], [40, 30], [-60, 26], [-130, 10]]), m, (g) => {
+    for (let i = -4; i < 5; i++) net(g, [[i * 30, -84], [i * 30 + 10, 20]], 3, _t(m, 0.22), 0.6);
+    g.fillStyle = lg(g, 0, -92, 0, 30, [0, '#ffffff2a'], [1, '#00000038']); g.fillRect(-152, -92, 304, 124); }, 6);
+  // chan
+  for (const [x, d] of [[-104, 0], [-72, 6], [86, 0], [118, 6]]) { kh(g, R(x - 13, 16 + d, 26, 104 - d, 8), _t(m, 0.1), null, 5); kh(g, _e(x, 118 + d, 20, 11), _t(m, 0.3), null, 4.5); }
+  // duoi buong
+  kh(g, curve([[-146, -26], [-192, 10], [-206, 70], [-176, 96], [-164, 50], [-134, 6]]), _t(m, 0.08), null, 5.5);
+  // dau nghieng ve phia truoc
+  g.save(); g.translate(142, -58); g.rotate(0.12);
+  kh(g, curve([[-34, 34], [-28, -10], [6, -34], [54, -28], [84, -4], [92, 22], [48, 40], [0, 44]]), m, (g) => {
+    kh(g, _e(52, 2, 7, 6), '#f2d64a', (g) => kh(g, _e(52, 2, 2.6, 5), '#1a1410', null, 0), 2.6);
+    net(g, [[62, 24], [88, 20]], 3, _t(m, 0.4), 0.8); kh(g, _e(88, 16, 8, 6), '#2b2420', null, 2.4); }, 5.5);
+  kh(g, poly([-18, -28], [-30, -74], [16, -40]), m, null, 4.5); kh(g, poly([24, -34], [36, -78], [58, -30]), m, null, 4.5);
+  g.restore(); g.restore(); });
+
+// ===================================================================================
+// ===== Tap 7 "Gia Nhu Toi La Lenh Ho Xung" (Tieu Ngao Giang Ho, giong che) =====
+// Nguon tao hinh To Thien Thu: nguyen tac hoi 14 "Luan boi", ban chep
+// m.gulongbbs.com/jinyong/xajh/16386_3.html — "chi thay lao nam muoi tuoi, da mat vang
+// bung, mot cai mui do san vi ruou, hai mat do dan, lo tho may soi rau, vat ao mot
+// mang bong nhay, hai tay chia ra, muoi mong tay day bun den. Nguoi gay det ma lai
+// uon mot cai bung to." Lan dau lo dien: "thu sinh lac phach ao quan rach ruoi, tay
+// phai phe phay mot cay quat rach".
+import { DANG as _DANG7 } from './nguoi.js';
+
+// --- dang nguoi: gay det ma bung phuong (nguyen tac) — kho chi co 'gay' hoac 'bau', khong co ca hai
+Object.assign(_DANG7, { gaybung: { vaiR: -6, vaiTay: -2, gay: 1, bungR: 27 } });
+
+// --- phu kien: chuoi chen nho xau day deo cheo vai (cach lam "cai ao khong bao gio het chen" thay duoc ngay)
+themPhu('chuoichen', (g, v, bo, c, o) => {
+  if (c.lung) return;
+  const b = (v.vaiR || 0) * 0.3, m = o.mau || '#6a5238';
+  net(g, [[-36 - b, 2], [30 + b, 46]], 7, INK); net(g, [[-36 - b, 2], [30 + b, 46]], 4.4, m);   // day deo cheo nguc
+  for (const [x, y, r, mc] of [[-25, 16, 13, '#e9e2cf'], [-2, 31, 12, '#b9833c'], [19, 45, 12.5, '#9fb0a4']]) {
+    kh(g, curve([[x - r, y - r * 0.55, 1], [x - r * 0.8, y + r * 0.7], [x, y + r], [x + r * 0.8, y + r * 0.7], [x + r, y - r * 0.55, 1]]), mc, null, 2.8);
+    net(g, [[x - r, y - r * 0.55], [x + r, y - r * 0.55]], 2.4, toi(mc, 0.3), 0.85);
+    net(g, [[x - r * 0.5, y - r * 0.15], [x + r * 0.5, y + r * 0.2]], 2.2, toi(mc, 0.28), 0.7);
+  }
+  g.save(); g.translate(34 + b * 0.5, 64); g.rotate(0.46);                                      // quat giay rach giat that lung
+  kh(g, curve([[-4, 0, 1], [-21, -32], [-14, -39, 1], [14, -39, 1], [21, -32], [4, 0, 1]]), '#e4d7ae', (g) => {
+    for (let i = -3; i <= 3; i++) net(g, [[i * 1.6, -3], [i * 5.6, -35]], 1.7, '#a8915f', 0.78); }, 3.6);
+  net(g, [[-14, -39], [-7, -31], [0, -39], [8, -30], [14, -38]], 2.8, '#8a7444', 0.9);          // mep tren rach xo
+  net(g, [[-4, 0], [4, 0]], 6.5, '#6a5330'); g.restore();
+});
+
+
+// --- vat xuyen phim: cuon so no ruou. tt: moi | cu | vo
+themVat('sono', (g, o) => {
+  const tt = o.tt || 'cu', day = tt === 'moi' ? 5 : 17, W = 40, H = 54;
+  if (tt === 'vo') {                                                            // trang bi xe, nam roi canh
+    g.save(); g.translate(-44, 36); g.rotate(-0.36);
+    kh(g, R(-17, -23, 34, 46, 1), '#efe3c2', (g) => { for (let i = -3; i < 4; i++) net(g, [[-14, i * 9], [14, i * 9 + 0.6]], 1.2, '#b9a173', 0.55); }, 2.4);
+    net(g, [[17, -23], [12, -11], [17, 1], [12, 13], [17, 23]], 2.2, '#c2ab7c');
+    g.restore();
+  }
+  for (let i = 0; i < day; i += 4) kh(g, R(-W + 3 + i * 0.4, -H + 3, W * 2 - 6, H * 2 - 6, 1), i % 8 ? '#eadfbe' : '#ded0a8', null, 1.8);
+  kh(g, R(-W, -H, W * 2, H * 2, 3), tt === 'moi' ? '#9a7246' : '#87602f', (g) => {
+    const r = rng(7);
+    for (let i = 0; i < 120; i++) { const x = -W + r() * W * 2, y = -H + r() * H * 2; net(g, [[x, y], [x + 7 + r() * 9, y + 1]], 1.3, r() < 0.5 ? toi('#87602f', 0.24) : sang('#87602f', 0.18), 0.55); }
+    kh(g, R(-20, -H + 11, 40, 30, 2), '#e7dab4', (g) => { for (const y of [-H + 18, -H + 26, -H + 34]) net(g, [[-15, y], [15, y + 0.6]], 2.4, '#5a4026', 0.8); }, 2.4);   // nhan dan tren bia
+    if (tt !== 'moi') { g.globalAlpha *= 0.62; g.fillStyle = '#efe6d2'; g.fill(ell(W - 9, H - 8, 12, 9)); g.fill(ell(-W + 8, -H + 7, 9, 7)); g.globalAlpha /= 0.62; }      // goc son trang
+  }, 4);
+  net(g, [[-W, -H], [-W, H]], 5.5, '#5a3f28');                                   // gay khau chi
+  for (let i = 0; i < (tt === 'moi' ? 3 : 6); i++) net(g, [[-W - 3, -H + 11 + i * 17], [-W + 6, -H + 11 + i * 17]], 2.2, tt === 'vo' ? '#9a8260' : '#3f2c1c', tt === 'vo' ? 0.5 : 0.95);
+  if (tt !== 'moi') {
+    net(g, [[W, -H + 8], [W + 7, -H + 26], [W, -H + 44], [W + 7, -H + 66], [W, H]], 2.6, '#b9a173', 0.85);     // mep quan
+    net(g, [[-W + 6, H - 14], [W - 2, H - 16]], 7, '#6a5a3a', 0.9);                                            // dai vai buoc ngang
+  }
+});
+
+// --- can cuon so: trang so mo tren mat ban. o: { dong, so }
+themVatGan('sono', 'Cuốn sổ nợ rượu', 'giay', (g, o) => {
+  const tt = o.tt || 'cu', dong = Math.max(1, Math.min(9, o.dong || 9)), so = o.so || '';
+  g.save(); g.translate(0, 70); g.rotate(-0.025);
+  for (let i = 0; i < 3; i++) kh(g, R(-626 + i * 5, -346 + i * 6, 1252, 692, 7), i ? '#ded0a8' : '#c9b990', null, 3);   // chong giay ben duoi
+  kh(g, R(-620, -340, 1240, 680, 8), '#f1e7cc', (g) => {
+    const r = rng(11);
+    for (let i = 0; i < 700; i++) { const x = -620 + r() * 1240, y = -340 + r() * 680; net(g, [[x, y], [x + 9 + r() * 12, y + 1]], 1.3, r() < 0.5 ? '#dacb9f' : '#fcf6e3', 0.4); }
+    g.fillStyle = lg(g, 0, -340, 0, 340, [0, '#8a6a4026'], [0.34, '#00000000'], [1, '#6a4a2826']); g.fillRect(-620, -340, 1240, 680);
+    net(g, [[0, -330], [2, 330]], 5, '#a08a5e', 0.55);                                                                  // nep gap giua
+    for (const x of [-250, 170, 410]) net(g, [[x, -300], [x + 4, 300]], 2.8, '#b9a173', 0.7);                           // cot ke
+    net(g, [[-590, -256], [590, -252]], 2.8, '#b9a173', 0.7);
+    _chu2(g, '酒', -530, -282, { co: 46, mau: '#6a2018', a: 0.8 }); _chu2(g, '數', 290, -282, { co: 46, mau: '#6a2018', a: 0.8 });
+    for (let i = 0; i < dong; i++) {                                                                                     // ngay | mon | so luong
+      const y = -200 + i * 54, a = 0.56 + (i % 3) * 0.14;
+      net(g, [[-580, y], [-470, y + 1]], 5, '#4a3524', a);
+      for (let k = 0; k < 3 + (i % 3); k++) net(g, [[-430 + k * 34, y - 1], [-404 + k * 34, y + 2]], 4.6, '#4a3524', a * 0.92);
+      for (let k = 0; k < 2 + (i % 2); k++) net(g, [[42 + k * 40, y], [72 + k * 40, y + 1]], 4.6, '#4a3524', a * 0.86);
+      _chu2(g, ['三', '五', '十', '八', '六', '九', '四', '七', '二'][i % 9], 492, y + 13, { co: 40, mau: '#4a3524', a });
+      if (i >= dong - 3 && i % 2) net(g, [[-580, y + 9], [72, y + 12]], 2.4, '#6a4a30', 0.3);                            // muc chong len muc
+    }
+    if (so) { net(g, [[-250, 214], [560, 218]], 4, '#6a2018', 0.85); _chu2(g, so, 350, 292, { co: 82, dam: 900, mau: '#6a2018' }); }
+    if (tt === 'vo') { g.save(); g.globalAlpha *= 0.92; g.fillStyle = '#d9c9a2';                                         // nua trang bi xe mat
+      g.beginPath(); g.moveTo(150, -340); g.lineTo(196, -180); g.lineTo(140, -16); g.lineTo(206, 150); g.lineTo(162, 340); g.lineTo(620, 340); g.lineTo(620, -340); g.closePath(); g.fill(); g.restore();
+      net(g, [[150, -340], [196, -180], [140, -16], [206, 150], [162, 340]], 5.5, '#8a6a40'); }
+  }, 5);
+  g.restore();
+});
+
+// --- can bo tam chen cua To Thien Thu (nguyen tac hoi 14 goi ten du tam loai ruou - tam loai chen). o: { n }
+themVatGan('chenbo', 'Bộ tám chén', 'go', (g, o) => {
+  const n = Math.max(1, Math.min(8, o.n || 8));
+  // mot dang chen duy nhat, doi ti le + mau + chat lieu: chac tay va nhin ra ngay la MOT BO
+  const chen = (x, y, rt, rd, h, m, k) => {
+    kh(g, curve([[x - rt, y - h, 1], [x - rd - 4, y - h * 0.44], [x - rd, y, 1], [x + rd, y, 1], [x + rd + 4, y - h * 0.44], [x + rt, y - h, 1]]), m, (g) => {
+      g.save(); g.globalAlpha *= 0.4; g.fillStyle = sang(m, 0.6); g.fillRect(x - rt * 0.72, y - h * 0.9, rt * 0.3, h * 0.78); g.restore();   // vet sang doc than chen
+      if (k === 'trong') { g.save(); g.globalAlpha *= 0.3; g.fillStyle = '#ffffff'; g.fillRect(x - rt, y - h, rt * 2, h); g.restore(); }    // ngoc, da quang, phi thuy: trong
+      if (k === 'go') for (let t = 0; t < 4; t++) net(g, [[x - rt * 0.8, y - h * 0.78 + t * h * 0.2], [x + rt * 0.8, y - h * 0.74 + t * h * 0.2]], 3, toi(m, 0.3), 0.55);
+      if (k === 'ran') { g.save(); g.globalAlpha *= 0.5; for (const [a, b, c2, d2] of [[-0.5, -0.7, -0.14, -0.35], [-0.14, -0.35, -0.42, -0.1], [0.2, -0.76, 0.46, -0.4], [0.46, -0.4, 0.12, -0.14]])
+        net(g, [[x + a * rt, y + b * h], [x + c2 * rt, y + d2 * h]], 2.4, '#8a8276'); g.restore(); }                                        // su Bac Tong: men ran
+      if (k === 'van') for (let t = 0; t < 3; t++) { g.save(); g.globalAlpha *= 0.55;
+        net(g, [[x - rt * 0.76, y - h * 0.72 + t * h * 0.24], [x - rt * 0.16, y - h * 0.64 + t * h * 0.24], [x + rt * 0.4, y - h * 0.78 + t * h * 0.24], [x + rt * 0.78, y - h * 0.66 + t * h * 0.24]], 3.4, toi(m, 0.42)); g.restore(); }
+    }, 5);
+    kh(g, ell(x, y - h, rt, rt * 0.3), toi(m, 0.1), (g) => { g.save(); g.globalAlpha *= 0.5; g.fillStyle = '#4a2f1c'; g.fill(ell(x, y - h + 3, rt * 0.78, rt * 0.2)); g.restore(); }, 4.4);  // mieng chen
+    kh(g, ell(x, y, rd + 7, 11), toi(m, 0.28), null, 3.8);                                                                                  // de chen
+  };
+  // 1 ngoc  2 sung te  3 da quang  4 tuoc dong  5 dau go lon  6 chen deo  7 su Bac Tong  8 phi thuy
+  const BO = [[92, 50, 190, '#e9e4d2', 'trong'], [85, 39, 225, '#8a5a34', 'van'], [89, 46, 181, '#7fb9c4', 'trong'],
+              [92, 45, 196, '#6f7a52', ''], [114, 76, 162, '#9a7a4e', 'go'], [87, 50, 175, '#a98a5a', 'van'],
+              [85, 45, 169, '#f1ece0', 'ran'], [81, 47, 160, '#3f8a6a', 'trong']];
+  for (let i = 0; i < n; i++) {
+    const hang = i < 4 ? Math.min(n, 4) : n - 4, x = -(hang - 1) * 318 / 2 + (i % 4) * 318, Y = i < 4 ? -22 : 376;
+    // khung can vat chi rong chung ±640: xep rong hon la hai chen ngoai cung bi mep khung cat mat
+    const [rt, rd, h, m, k] = BO[i];
+    chen(x, Y, rt, rd, h, m, k);
+    if (i === 1) { net(g, [[x - rt * 0.8, Y - h * 1.02], [x - rt * 0.2, Y - h * 1.16]], 7, '#a06a3e');                 // sung te: mieng vat cheo
+      net(g, [[x + rt * 0.2, Y - h * 1.16], [x + rt * 0.8, Y - h * 1.02]], 7, '#a06a3e'); }
+    if (i === 3) for (const a of [-27, 27]) { net(g, [[x + a, Y - h], [x + a, Y - h - 42]], 9.5, '#5a6442');            // tuoc dong: hai cot tren mieng
+      kh(g, ell(x + a, Y - h - 49, 16, 10), '#8a9468', null, 4.3); }
+    if (i === 4) kh(g, R(x - rt - 10, Y - h - 17, (rt + 10) * 2, 18, 3), '#b08f5e', null, 4.2);                        // dau go: vanh go day tren mieng
+  }
+});
+
+
+// --- do deo: thanh kiem trong bao giat ben hong trai. Lam do deo chu khong lam tu the,
+// de tu the nao cung thay la nguoi nay thuc su biet kiem. o: { mau (bao), nut (day tua) }
+themPhu('kiemben', (g, v, bo, c, o) => {
+  if (c.lung) return;
+  const x = -41 - (v.vaiR || 0) * 0.3, y = 44, m = o.mau || '#4a5a52', L = 104;
+  g.save(); g.translate(x, y); g.rotate(-0.21);   // dai va dung hon: tu the dung thi ong tay che mat khuc giua
+  kh(g, R(-7, -10, 14, L, 6), m, (g) => {                                      // bao kiem
+    for (const t of [0.26, 0.56, 0.84]) net(g, [[-7, -10 + L * t], [7, -10 + L * t]], 3.2, toi(m, 0.34), 0.85);
+    g.save(); g.globalAlpha *= 0.45; g.fillStyle = sang(m, 0.5); g.fillRect(-4.5, -8, 2.6, L - 5); g.restore();
+  }, 3);
+  kh(g, R(-11, -15, 22, 7, 2), '#b9963c', null, 2.6);                          // dot chan kiem
+  kh(g, R(-3.6, -31, 7.2, 17, 2), '#6a5a44', (g) => { net(g, [[-3.6, -25], [3.6, -25]], 2, '#4a3c2c', 0.8);
+    net(g, [[-3.6, -20], [3.6, -20]], 2, '#4a3c2c', 0.8); }, 2.6);             // chuoi kiem quan day
+  kh(g, ell(0, -33, 5, 4), '#b9963c', null, 2.4);                              // dau chuoi
+  net(g, [[2, -18], [8, -8], [5, 2]], 2.2, o.nut || '#c4705e', 0.9);           // day tua buong xuong
+  g.restore();
+});
+
+// --- VAI: To Thien Thu (bam nguyen tac hoi 14) ---
+themVai('to', { kmieng: 'day', mui: 'tet', nhom: N4, nhan: 'Tổ Thiên Thu', nuoc: 'Trung Quốc, Nhật Nguyệt Thần Giáo',
+  tuoi: 50, da: '#c6a665', mat: 'phinhruou', kmat: 'cup', kmay: 'thua', rau: 'thua', rauC: '#6a5a4a',
+  dau: ['muiruou'], dang: 'gaybung', tocC: '#4e433c', toc: { sau: 'buito', truoc: 'relech' },
+  tuthe: ['camvat', { vat: 'quatgiay', x: 54, y: 16, r: -0.42, s: 1.75 }], bo: {
+  thuong: { ao: { k: 'giao', tay: 'thuong', mau: '#8f8264', ve: '#6a5f46', lot: '#d9cfae', dai: 104 },
+    that: that4('#5f4f32', 9), duoi: { k: 'quan', mau: '#9a8f72' }, chan: { k: 'dat' },
+    phu: [{ k: 'chuoichen' }], dau: { mu: 'khong' } },
+  dem: { ao: { k: 'giao', tay: 'thuong', mau: '#5f5844', ve: '#43402f', lot: '#b0a888', dai: 104 },
+    that: that4('#43381f', 9), duoi: { k: 'quan', mau: '#6a6450' }, chan: { k: 'dat' },
+    phu: [{ k: 'chuoichen' }], dau: { mu: 'khong' } } } });
+
+// --- VAI: chu quan ruou duoi chan Hoa Son (kenh dung, nguyen tac khong co) ---
+themVai('chuquan', { kmieng: 'mong', mui: 'nho', nhom: N4, nhan: 'Chủ quán rượu', nuoc: 'Trung Quốc, giang hồ',
+  tuoi: 58, da: 3, mat: 'giaban', kmat: 'sup', kmay: 'ngan', rau: 'camchi', rauC: '#cfc8bf',
+  dang: 'cong', tocC: '#b9b2a8', toc: { sau: 'buigay', truoc: 'troc' },
+  tuthe: ['camvat', { vat: 'sono', x: 44, y: 30, r: -0.18, s: 1.5, vatO: { tt: 'cu' } }], bo: {
+  thuong: { ao: { k: 'giao', tay: 'thuong', mau: '#8e887a', ve: '#6a6558', lot: '#e4dece', dai: 92 },
+    that: that4('#5f5a4e', 7), duoi: { k: 'quan', mau: '#a8a294' }, chan: { k: 'giay', mau: '#4a4238' },
+    phu: [{ k: 'tapde', mau: '#d6ccb0' }], dau: { mu: 'khong' } } } });
+
+// --- BOI CANH tap 8: Bac Tong - Lieu, the ky XI ---
+// Nha go son do, mai ngoi ong, cua vong nguyet: kien truc trang vien Trung Hoa noi chung.
+// Bo cuc cu the cua tung noi la dung cho truyen (nguyen tac khong ta chi tiet).
+const _GO8 = '#6b4a30', _SON8 = '#8a3028', _VANG8 = '#d9a63a';
+// cua vong nguyet tren vach
+const _vongNguyet = (g, x, y, r, trong = '#6a7a6a') => { g.save(); g.beginPath(); g.arc(x, y, r, 0, _T); g.fillStyle = trong; g.fill();
+  g.save(); g.clip(); g.fillStyle = _t(trong, 0.3); g.fillRect(x - r, y + r * 0.3, r * 2, r); g.restore();
+  g.lineWidth = 16; g.strokeStyle = '#a8a096'; g.stroke(); g.lineWidth = 5; g.strokeStyle = INK; g.stroke(); g.restore(); };
+// ban dai bay bat lon (nhieu cai mot day)
+const _banDai = (g, K, w = 520, mau = '#7a4a30') => { _banVuong(g, K, { w, h: 96, d: 190, mau }); };
+// vach dat tron rom: nha ngheo Hoa Bac
+const _vachDat = (ve, c = '#a08c6a') => (g, w, h) => { kh(g, R(-w / 2, -h, w, h), c, (g) => { const r = rng(23);
+  for (let i = 0; i < 160; i++) { const x = -w / 2 + r() * w, y = -r() * h; g.globalAlpha = 0.5; net(g, [[x, y], [x + 10 + r() * 22, y + (r() - 0.5) * 8]], 2, r() < 0.5 ? '#c2ab84' : '#86734f', 0.5); }
+  g.globalAlpha = 1; for (let i = 0; i < 7; i++) { const x = -w / 2 + r() * w, y = -r() * h * 0.8; net(g, [[x, y], [x + (r() - 0.5) * 50, y + 40 + r() * 70]], 3, '#6f5e40', 0.6); }
+  g.fillStyle = lg(g, 0, -h, 0, 0, [0, '#00000000'], [1, '#2a1c1033']); g.fillRect(-w / 2, -h, w, h);
+  _go(g, -w / 2, -h + 8, w, 22, '#6f5a3c', 3, 3.2); ve?.(g, w, h); }, 4.2); };
+
+themCanh('sanhtuhien', { nhan: 'Sảnh lớn Tụ Hiền Trang', nhom: 'vohiep', gio: 'chieu', hat: 186,
+  phong: { w: 2100, d: 1500, h: 700, san: _sgach(['#a8a096', '#9a9288', '#b2aa9e'], { a: 130 }), tran: _tg('#53301f', { b: 76, n: 9 }),
+    tuong: _g4(
+      _vachTQ((g, w, h) => { kh(g, R(-300, -h + 66, 600, 118, 3), '#2f2422', (g) => { g.strokeStyle = _VANG8; g.lineWidth = 4; g.strokeRect(-286, -h + 80, 572, 90); _chuHan(g, '聚賢莊', 0, -h + 146, '#e9c66a', 76); }, 4);
+        for (const s of [-1, 1]) kh(g, curve([[s * 540 - 52, -h + 200, 1], [s * 540 + 44, -h + 220], [s * 540 + 38, -120, 1], [s * 540 - 48, -140, 1]]), '#7a2a24', (g) => _chuHan(g, s < 0 ? '四海之內' : '皆為兄弟', s * 540 - 6, -h * 0.5, '#f0d98a', 52, 1), 3.6);
+        _vongNguyet(g, 0, -250, 170); }, '#7a4a38'),
+      _vachTQ((g, w, h) => { for (const x of [-w / 4, w / 4]) _songCua(g, x, -210, 300, 250, { ngoai: (g) => { g.fillStyle = '#c9a868'; g.fillRect(x - 160, -460, 320, 270); } }); }, '#7a4a38'),
+      _vachTQ((g, w, h) => { kh(g, R(-340, -470, 680, 470), '#2a1c1a', null, 4); for (const s of [-1, 1]) kh(g, R(s * 170 - 150, -462, 300, 462, 2), _SON8, (g) => { for (let j = 0; j < 5; j++) for (let i = 0; i < 4; i++) kh(g, _e(s * 170 - 108 + i * 70, -418 + j * 94, 8), _VANG8, null, 2); }, 3.6); _go(g, -360, -498, 720, 32, '#5f2a22', 3, 3.6); }, '#7a4a38'),
+      _vachTQ((g, w, h) => { for (const s of [-1, 1]) vat(g, 'tranhcuon', s * w / 4, -h + 210, { w: 140, h: 360, ve: s < 0 ? 'truc' : null }); _songCua(g, 0, -220, 260, 240, { n: 4 }); }, '#7a4a38')) },
+  vat: (m) => [
+    // hai cot go son do giua sanh
+    ...[-1, 1].map((s) => v(s * 560, 760, (g) => { _cot(g, 0, 700, 86, _SON8, { vong: [120, 420] }); }, { ten: 'cot' + s, bong: 120 })),
+    v(0, 1020, (g, q, K) => _banDai(g, K, 620, '#7a4a30'), { ten: 'bandai', bong: 230 }),
+    v(-640, 1150, (g, q, K) => _banDai(g, K, 420, '#6f4228'), { ten: 'bantrai', bong: 180 }),
+    v(650, 1180, (g, q, K) => _banDai(g, K, 420, '#6f4228'), { ten: 'banphai', bong: 180 }),
+    ...[-200, 0, 200].map((x, i) => d('bathuong', x, 1000, { y: 96, s: 0.95, bong: 0, ten: 'bat' + i })),
+    d('voruou', -820, 900, { s: 1, bong: 72 }), d('voruou', 840, 960, { s: 0.95, bong: 68 }), d('voruou', 120, 1320, { s: 0.9, bong: 66 }),
+    d('chenruou', -560, 1130, { y: 96, s: 0.9, bong: 0 }), d('chenruou', 600, 1160, { y: 96, s: 0.9, bong: 0 }),
+    d('mamcom', -640, 1120, { y: 96, s: 0.95, bong: 0 }), d('mamcom', 650, 1150, { y: 96, s: 0.95, bong: 0 }),
+    ...[-1, 1].flatMap((s) => [d('ghedau', s * 380, 700, { s: 0.95, bong: 50 }), d('ghedau', s * 760, 1000, { s: 0.95, bong: 50 }), d('ghedau', s * 300, 1330, { s: 0.9, bong: 48 })]),
+    d('giakiem', -900, 480, { s: 1.1, bong: 100 }), d('giagiao', 900, 500, { s: 1.05, bong: 100 }),
+    d('binhphong', -960, 360, { w: 260, h: 300, mau: '#6b2f24', bong: 60 }),
+    d('luhuong', 0, 620, { s: 1, bong: 48 }), d('donsu', 880, 1340, { s: 0.95, bong: 44 }),
+    dd('longcung', -420, 640, { y: 620, treo: 1, s: 1, khi: _MOI }), dd('longcung', 420, 640, { y: 620, treo: 1, s: 1, le: 2, khi: _MOI }),
+    dd('longcung', 0, 380, { y: 640, treo: 1, s: 1.1, khi: _MOI }),
+    v(0, 1420, (g) => _nx(g, 9, { mau: '#6f6a5c', dau: 0 }), { khi: _MOI, bong: 60, ten: 'quanhung1' }),
+    v(-520, 1460, (g) => _nx(g, 6, { mau: '#6a6252', dau: 0 }), { khi: _MOI, bong: 60, ten: 'quanhung2' }),
+    v(560, 1470, (g) => _nx(g, 6, { mau: '#746c5c', dau: 0 }), { khi: _MOI, bong: 60, ten: 'quanhung3' })],
+  den: [{ x: 0, y: 420, z: 400, r: 900, loai: 'long' }, { x: -420, y: 400, z: 640, r: 780, loai: 'long' }, { x: 420, y: 400, z: 640, r: 780, loai: 'long' },
+    { x: 0, y: 300, z: 1500, r: 1000, rong: 250, loai: 'cua', khi: ['sang', 'trua', 'chieu'], tia: [210, 250, 460] }],
+  dienanh: { bui: 0.95, no: 0.13 },
+  goc: { toan: { x: 0, y: 235, z: -860, f: 1200, hor: 630 }, trung: { x: -140, y: 205, z: -180, f: 1320, hor: 610 }, can: { x: 280, y: 170, z: 520, f: 1430, hor: 580 },
+    ban: { x: 0, y: 300, z: 560, f: 1160, hor: 500 }, cua: { x: 100, y: 205, z: -300, f: 1240, hor: 600, huong: 1 },
+    san: { x: -420, y: 330, z: 300, f: 1120, hor: 520 }, cot: { x: 560, y: 190, z: 180, f: 1380, hor: 600 } },
+  dung: { giua: [0, 620], ban: [0, 860], trai: [-480, 700], phai: [480, 700], cua: [0, 1340], san: [-200, 1100], cot: [520, 640] } });
+
+themCanh('nhacaibang', { nhan: 'Nhà ở của bang chủ Cái Bang', nhom: 'vohiep', gio: 'chieu', hat: 182,
+  phong: { w: 1200, d: 980, h: 520, san: _sgo2('#7a5f44', { n: 7 }), tran: _tg('#5a4030', { b: 56, n: 6 }),
+    tuong: _g4(
+      _vachTQ((g, w, h) => { // ban do song nui treo vach + gia binh khi
+        kh(g, R(-170, -h + 120, 340, 210, 3), '#e2d6b4', (g) => { const r = rng(13);
+          for (let i = 0; i < 7; i++) { const x = -150 + i * 46; net(g, [[x, -h + 300], [x + 14, -h + 250 - r() * 40], [x + 32, -h + 300]], 2.4, '#7a6a4a', 0.7); }
+          net(g, [[-160, -h + 212], [-60, -h + 232], [40, -h + 206], [160, -h + 226]], 3, '#4f6a8a', 0.6);
+          for (const [x, y] of [[-96, -h + 196], [26, -h + 252], [118, -h + 182]]) kh(g, _e(x, y, 7), '#a5322a', null, 2.2);
+          _chuHan(g, '丐幫', 0, -h + 158, '#6a5a3a', 26); }, 4);
+        _go(g, -178, -h + 112, 356, 14, '#5f4432', 3, 3);
+        for (const s of [-1, 1]) net(g, [[s * 330, -h + 150], [s * 310, -90]], 9, '#5f4432', 0.7); }, '#6b4a38'),
+      _vachTQ((g, w, h) => { _songCua(g, 0, -170, 240, 200, { n: 3 }); }, '#6b4a38'),
+      _vachTQ(null, '#6b4a38'),
+      _vachTQ((g, w, h) => { kh(g, R(-150, -400, 300, 400), '#2a1c1a', null, 4); }, '#6b4a38')) },
+  vat: (m) => [
+    v(-330, 640, (g, q, K) => _hop(g, K, 480, 90, 300, { mau: '#6b4a30', tren: '#8a6440' }), { ten: 'phan', bong: 200 }),
+    d('goivuong', -452, 586, { y: 90, s: 0.72, bong: 0 }), d('chieurach', -300, 648, { y: 92, s: 0.52, bong: 0 }),
+    v(-250, 666, (g) => { kh(g, curve([[-120, -14], [-60, -30], [40, -24], [116, -10], [110, 12], [-110, 16]]), '#7a5a46', (g) => { for (let i = -3; i < 4; i++) net(g, [[i * 34, -26], [i * 34 - 6, 12]], 2.4, '#5f4234', 0.6); }, 4); }, { ten: 'chan', bong: 0 }),
+    d('trap', -520, 760, { s: 0.95, bong: 60 }), d('trap', 480, 700, { s: 0.8, bong: 56 }),
+    d('dendau', 320, 560, { s: 0.9, bong: 40 }), d('chum', 470, 420, { s: 0.85, mau: '#6e4630', bong: 50 }),
+    d('gaydanhcho', 540, 480, { s: 0.95, nghieng: 0.22, bong: 40 }),
+    d('chongsach', 300, 760, { s: 0.9, bong: 44 }), d('cuonso', 180, 800, { y: 0, s: 0.85, bong: 30 }),
+    d('choi', -560, 420, { s: 0.9, bong: 36 }), d('aotreo', 150, 300, { s: 0.95, bong: 0, mau: '#7a6a4e' }),
+    d('ro', 420, 860, { s: 0.85, bong: 42 }), d('gui', -520, 900, { s: 0.8, bong: 44 }),
+    d('bat', 160, 690, { s: 0.85, bong: 30 }), d('ghedau', 60, 620, { s: 0.9, bong: 48 }),
+    d('voruou', -120, 860, { s: 0.85, bong: 56 }),
+    ...(m.cu ? [cv('chuot', 300, 480)] : [])],
+  den: [{ x: 320, y: 250, z: 560, r: 420, loai: 'nen' }, { x: 0, y: 260, z: 980, r: 760, rong: 220, loai: 'cua', khi: ['sang', 'trua', 'chieu'], tia: [190, 230, 420] }],
+  goc: { toan: { x: 0, y: 215, z: -560, f: 1200, hor: 600 }, trung: { x: -110, y: 195, z: -60, f: 1320, hor: 590 }, can: { x: 200, y: 165, z: 420, f: 1440, hor: 570 },
+    giuong: { x: -330, y: 230, z: 240, f: 1180, hor: 520 }, trap: { x: -430, y: 150, z: 460, f: 1460, hor: 560 }, cua: { x: 80, y: 200, z: -200, f: 1260, hor: 600, huong: 1 } },
+  dung: { giua: [0, 520], giuong: [-330, 480], trap: [-500, 620], cua: [0, 860], trai: [-380, 560], phai: [360, 560] } });
+
+themCanh('nhatieuphu', { nhan: 'Nhà tiều phu chân núi Thiếu Thất', nhom: 'vohiep', gio: 'sang', hat: 178,
+  phong: { w: 1150, d: 950, h: 470, san: _sd('#7a6a52', { day: 0.4 }), tran: _tg('#4f4234', { b: 46, n: 5, tranh: 1 }),
+    tuong: _g4(
+      _vachDat((g, w, h) => { for (const [x, y] of [[-300, -h + 160], [280, -h + 180]]) kh(g, R(x - 64, y, 128, 84, 4), '#6a5a40', (g) => net(g, [[x, y], [x, y + 84]], 3, '#4f4230', 0.7), 4);
+        for (let i = -2; i <= 2; i++) net(g, [[i * 220, -h + 20], [i * 220 + 6, -20]], 16, '#7a6248', 0.5); }),
+      _vachDat((g, w, h) => { _songCua(g, 0, -150, 200, 170, { n: 2 }); }),
+      _vachDat(),
+      _vachDat((g, w, h) => { kh(g, R(-130, -350, 260, 350), '#2a1c1a', null, 4); })) },
+  vat: (m) => [
+    v(360, 520, (g) => { const r = rng(5); for (let j = 4; j >= 0; j--) for (let i = 0; i < 4 - (j & 1); i++) { const x = -96 + i * 56 + (j & 1) * 28, y = -j * 40;
+      kh(g, R(x - 26, y - 38, 52, 38, 6), _m('#6f5236', '#8a6a44', r() * 0.6), null, 3.6);
+      kh(g, _e(x + 26, y - 19, 11, 19), '#b59a6a', (g) => { g.strokeStyle = '#8a7048'; g.lineWidth = 1.6; for (let k2 = 1; k2 < 4; k2++) { g.beginPath(); g.ellipse(x + 26, y - 19, 11 - k2 * 3, 19 - k2 * 5, 0, 0, _T); g.stroke(); } }, 3.2); } }, { ten: 'dongcui', bong: 150 }),
+    d('coigia', -420, 760, { s: 1, bong: 90 }), d('khungcui', -330, 420, { s: 0.95, bong: 110 }),
+    d('bepba', 330, 760, { s: 1, bong: 70 }), d('noidong', 330, 740, { y: 60, s: 0.8, bong: 0 }),
+    d('ganhcui', -150, 860, { s: 0.9, bong: 60 }), d('ro', 480, 860, { s: 0.85, bong: 44 }),
+    d('gui', -520, 880, { s: 0.85, bong: 46 }), d('chum', 500, 560, { s: 0.8, mau: '#7a5238', bong: 48 }),
+    d('sap', -180, 640, { w: 360, h: 70, d: 240, mau: '#6b4a34', bong: 150 }), d('chieurach', -180, 640, { y: 72, s: 0.95, bong: 0 }),
+    d('bat', -60, 680, { s: 0.8, bong: 26 }), d('dendau', 120, 560, { s: 0.85, bong: 36 }),
+    d('riu', 520, 420, { s: 0.9, bong: 36 }), d('thunggo', 180, 840, { s: 0.85, bong: 44 }),
+    d('aotreo', -40, 280, { s: 0.9, bong: 0, mau: '#8a7558' }),
+    cv('ga', 420, 900, { s: 0.8, khi: NGAY4 }), ],
+  den: [{ x: 330, y: 230, z: 740, r: 420, loai: 'lua' }, { x: 0, y: 240, z: 950, r: 760, rong: 200, loai: 'cua', khi: ['sang', 'trua', 'chieu'], tia: [180, 220, 400] }],
+  goc: { toan: { x: 0, y: 205, z: -540, f: 1200, hor: 590 }, trung: { x: -100, y: 190, z: -40, f: 1320, hor: 585 }, can: { x: 190, y: 160, z: 400, f: 1440, hor: 565 },
+    cua: { x: 70, y: 195, z: -180, f: 1260, hor: 595, huong: 1 } },
+  dung: { giua: [0, 500], trai: [-350, 540], phai: [340, 540], cua: [0, 840], bep: [330, 660] } });
+
+themCanh('gackinh', { nhan: 'Gác chứa kinh Thiếu Lâm', nhom: 'vohiep', gio: 'sang', hat: 184,
+  phong: { w: 1500, d: 1250, h: 640, san: _sgach(['#9a9288', '#8d8578', '#a39b90'], { a: 120 }), tran: _tg('#4f3626', { b: 64, n: 8 }),
+    tuong: _g4(
+      _vachTQ((g, w, h) => { kh(g, R(-230, -h + 80, 460, 104, 3), '#2f2422', (g) => { g.strokeStyle = _VANG8; g.lineWidth = 4; g.strokeRect(-218, -h + 92, 436, 80); _chuHan(g, '藏經閣', 0, -h + 154, '#e9c66a', 66); }, 4); }, '#6b4a38'),
+      _vachTQ((g, w, h) => { for (const x of [-w / 4, w / 4]) _songCua(g, x, -230, 280, 260, { ngoai: (g) => { g.fillStyle = '#d6bf8a'; g.fillRect(x - 150, -480, 300, 260); } }); }, '#6b4a38'),
+      _vachTQ(null, '#6b4a38'),
+      _vachTQ((g, w, h) => { kh(g, R(-170, -430, 340, 430), '#2a1c1a', null, 4); }, '#6b4a38')) },
+  vat: (m) => [
+    // ba day gia go chat kinh sach
+    ...[[-520, 520], [520, 560], [-480, 980]].map(([x, z], i) => v(x, z, (g, q, K) => { kh(g, R(-170, -560, 340, 560, 4), '#6b4a30', (g) => {
+      for (let j = 0; j < 5; j++) { _go(g, -168, -112 * j - 22, 336, 16, '#a07a4c', 3, 2.8);
+        for (let k2 = 0; k2 < 6; k2++) { const bx = -150 + k2 * 52, by = -112 * j - 36; kh(g, R(bx, by - 64, 44, 64, 3), _m('#e2cfa2', '#c2a46e', ((j + k2 + i) % 4) * 0.34), (g) => { net(g, [[bx + 7, by - 58], [bx + 7, by - 8]], 2.4, '#8a7046', 0.8); kh(g, R(bx + 13, by - 52, 20, 22, 2), '#a5322a', null, 1.8); }, 2.8); } }
+      net(g, [[-170, -560], [-170, 0]], 10, '#5f4228', 0.7); net(g, [[170, -560], [170, 0]], 10, '#5f4228', 0.7); }, 5); }, { ten: 'gia' + i, bong: 170 })),
+    d('kinhthu', 180, 820, { s: 1, bong: 40 }), d('chongsach', 280, 900, { s: 0.95, bong: 44 }),
+    v(0, 1000, (g, q, K) => _banVuong(g, K, { w: 300, h: 92, d: 200, mau: '#7a5238' }), { ten: 'banviet', bong: 180 }),
+    d('nghienbut', 0, 980, { y: 92, s: 0.85, bong: 0 }), d('caynen', 110, 980, { y: 92, s: 0.85, bong: 0 }),
+    d('choi', 620, 760, { s: 0.95, bong: 40 }), d('luhuong', -140, 640, { s: 0.9, bong: 44 }),
+    d('tuongphat', 0, 480, { s: 1.05, bong: 90 }), d('donsu', 600, 1080, { s: 0.9, bong: 44 }),
+    d('thunggo', -620, 1150, { s: 0.85, bong: 46 }), d('ghedau', 150, 700, { s: 0.9, bong: 48 }),
+    d('dengan', -300, 560, { s: 0.9, bong: 0 }), d('thangsan', 680, 420, { s: 0.95, bong: 60 }),
+    ],
+  den: [{ x: 0, y: 300, z: 1250, r: 900, rong: 230, loai: 'cua', khi: ['sang', 'trua', 'chieu'], tia: [200, 240, 440] },
+    { x: -380, y: 380, z: 300, r: 620, loai: 'cua', khi: ['sang', 'trua'], rong: 180, tia: [180, 220, 400] }, { x: 0, y: 250, z: 980, r: 380, loai: 'nen' }],
+  dienanh: { bui: 1.25, no: 0.16 },
+  goc: { toan: { x: 0, y: 230, z: -700, f: 1200, hor: 620 }, trung: { x: -120, y: 200, z: -120, f: 1320, hor: 605 }, can: { x: 220, y: 168, z: 460, f: 1440, hor: 575 },
+    gia: { x: -520, y: 220, z: 160, f: 1200, hor: 560 } },
+  dung: { giua: [0, 700], trai: [-420, 760], phai: [420, 760], cua: [0, 1120], gia: [-300, 600] } });
+
+themCanh('nhatranh', { nhan: 'Túp nhà tranh ngoài quan ải', nhom: 'vohiep', gio: 'chieu', hat: 176,
+  phong: { w: 1000, d: 850, h: 430, san: _sd('#8a7a60', { day: 0.35 }), tran: _tg('#5a4e3a', { b: 42, n: 4, tranh: 1 }),
+    tuong: _g4(
+      (g, w, h) => { _tda(g, w, h, '#9a9184'); kh(g, R(-180, -h + 120, 360, 150, 4), '#6a5a40', null, 4); },
+      (g, w, h) => { _tda(g, w, h, '#9a9184'); _songCua(g, 0, -140, 180, 150, { n: 2 }); },
+      (g, w, h) => _tda(g, w, h, '#9a9184'),
+      (g, w, h) => { _tda(g, w, h, '#9a9184'); kh(g, R(-120, -320, 240, 320), '#2a1c1a', null, 4); }) },
+  vat: (m) => [
+    v(-250, 560, (g, q, K) => _banVuong(g, K, { w: 300, h: 84, d: 180, mau: '#7a5a3a' }), { ten: 'banan', bong: 160 }),
+    d('bathuong', -250, 540, { y: 84, s: 0.95, bong: 0, ten: 'batsut' }),
+    d('bepba', 300, 640, { s: 0.95, bong: 70 }), d('noidong', 300, 620, { y: 58, s: 0.8, bong: 0 }),
+    d('sap', -200, 760, { w: 320, h: 64, d: 220, mau: '#6b4a34', bong: 150 }), d('rom', -200, 760, { y: 66, s: 1, bong: 0 }),
+    d('cayrom', 430, 760, { s: 0.95, bong: 60 }), d('cuoc', 450, 420, { s: 0.9, bong: 36 }),
+    d('gui', -420, 700, { s: 0.85, bong: 44 }), d('ro', 420, 540, { s: 0.8, bong: 40 }),
+    d('chum', -430, 440, { s: 0.8, mau: '#6e4630', bong: 46 }), d('dendau', -120, 540, { s: 0.85, bong: 34 }),
+    d('aotreo', 60, 260, { s: 0.9, bong: 0, mau: '#8fa0a8' }), d('ghedau', -60, 620, { s: 0.85, bong: 46 }),
+    d('thunggo', 160, 720, { s: 0.8, bong: 42 }), cv('cuu', 400, 820, { s: 0.85, khi: NGAY4 })],
+  den: [{ x: 300, y: 215, z: 620, r: 400, loai: 'lua' }, { x: 0, y: 225, z: 850, r: 700, rong: 190, loai: 'cua', khi: ['sang', 'trua', 'chieu'], tia: [170, 210, 380] }],
+  goc: { toan: { x: 0, y: 200, z: -480, f: 1200, hor: 585 }, trung: { x: -90, y: 185, z: -20, f: 1320, hor: 580 }, can: { x: 180, y: 158, z: 380, f: 1440, hor: 560 },
+    bep: { x: 300, y: 175, z: 300, f: 1380, hor: 570 } },
+  dung: { giua: [0, 480], ban: [-250, 420], bep: [300, 520], cua: [0, 760], trai: [-300, 520], phai: [300, 560] } });
+
+themCanh('nguclieu', { nhan: 'Nhà ngục nước Liêu', nhom: 'vohiep', gio: 'dem', hat: 180,
+  phong: { w: 1250, d: 1000, h: 520, san: _sgach(['#8a857c', '#948f86', '#7d7870'], { a: 150 }), tran: _tg('#3f382e', { b: 52, n: 6 }),
+    tuong: _g4(
+      (g, w, h) => { _tda(g, w, h, '#857f76'); for (const s of [-1, 1]) kh(g, R(s * 380 - 26, -h + 130, 52, 52, 4), '#2a2420', (g) => { for (let i = -1; i < 2; i++) net(g, [[s * 380 + i * 18, -h + 130], [s * 380 + i * 18, -h + 182]], 5, '#5a5048'); }, 3.4);
+        for (let i = -3; i <= 3; i++) kh(g, R(i * 96 - 19, -430, 38, 430, 4), '#5a4430', (g) => net(g, [[i * 96, -420], [i * 96 + 4, -24]], 3.2, '#35251a', 0.6), 4.2);
+        _go(g, -w / 2, -444, w, 28, '#5a4430', 3, 3.4); _go(g, -w / 2, -170, w, 20, '#5a4430', 3, 3.2); },
+      (g, w, h) => { _tda(g, w, h, '#857f76'); for (const x of [-w / 4, w / 4]) kh(g, R(x - 40, -380, 80, 80, 4), '#2a2420', (g) => { for (let i = -1; i < 2; i++) net(g, [[x + i * 26, -380], [x + i * 26, -300]], 5, '#5a5048'); }, 3.4); },
+      (g, w, h) => _tda(g, w, h, '#857f76'),
+      (g, w, h) => { _tda(g, w, h, '#857f76'); kh(g, R(-110, -330, 220, 330), '#1a1410', null, 4);
+        kh(g, R(-60, -380, 120, 70, 4), '#4f3a26', (g) => net(g, [[-60, -345], [60, -345]], 4, '#2f2016'), 3.6); }) },
+  vat: (m) => [
+    d('rom', -330, 700, { s: 1.1, bong: 120 }), d('chieurach', -330, 700, { y: 10, s: 1, bong: 0 }),
+    v(380, 640, (g, q, K) => { kh(g, R(-120, -70, 240, 70, 6), '#5f564c', null, 5); }, { ten: 'bucda', bong: 130 }),
+    d('xich', -140, 560, { s: 1, bong: 0 }), d('gong', 420, 500, { s: 0.95, bong: 50 }),
+    d('bat', -200, 780, { s: 0.85, bong: 30 }), d('lunuoc', 520, 760, { s: 0.85, bong: 46 }),
+    d('dendau', 180, 460, { s: 0.85, bong: 0 }), d('duoc', -560, 380, { s: 0.95, bong: 0, khi: DEM4 }),
+    d('thunggo', 540, 900, { s: 0.8, bong: 44 }), d('dahoc', -600, 860, { s: 0.9, bong: 70 }),
+    d('cotda', 600, 300, { s: 0.95, bong: 60 }), d('ro', -480, 900, { s: 0.75, bong: 40 }),
+    d('choi', 580, 560, { s: 0.85, bong: 36 }), d('cuonvai', -420, 820, { s: 0.8, bong: 34 }),
+    ...(m.cu ? [cv('chuot', 240, 620)] : [])],
+  den: [{ x: -560, y: 250, z: 380, r: 520, loai: 'lua' }, { x: 180, y: 230, z: 460, r: 340, loai: 'nen' },
+    { x: 0, y: 330, z: -40, r: 620, rong: 200, loai: 'trang', m: 0.7 }],
+  dienanh: { bui: 1.1, no: 0.1 },
+  goc: { toan: { x: 0, y: 215, z: -560, f: 1200, hor: 600 }, trung: { x: -110, y: 195, z: -60, f: 1320, hor: 590 }, can: { x: 200, y: 165, z: 420, f: 1440, hor: 570 } },
+  dung: { giua: [0, 560], rom: [-330, 600], trai: [-350, 620], phai: [350, 620], cua: [0, 880] } });
+
+themCanh('leulieu', { nhan: 'Lều lớn của vua Liêu', nhom: 'vohiep', gio: 'chieu', hat: 183,
+  phong: { w: 1500, d: 1250, h: 600, san: _sg('#7a6a4e', { n: 6 }), tran: _tg('#5f4a32', { b: 60, n: 10, tron: 1 }),
+    tuong: _g4(
+      (g, w, h) => { kh(g, R(-w / 2, -h, w, h), '#d9cdb0', (g) => { const r = rng(17);
+        for (let i = 0; i < 90; i++) { const x = -w / 2 + r() * w, y = -r() * h; net(g, [[x, y], [x + 40 + r() * 50, y + 4]], 2.4, '#bdb094', 0.5); }
+        for (let i = -6; i <= 6; i++) net(g, [[i * 110, -h], [i * 100, 0]], 8, '#a89a7c', 0.6);
+        _go(g, -w / 2, -h * 0.62, w, 20, '#7a5a3a', 3, 3.2); }, 4.4);
+        // co phuon hai ben
+        for (const s of [-1, 1]) { net(g, [[s * 520, -h + 40], [s * 520, -120]], 10, '#5f4a2e'); kh(g, R(s * 520 - 8, -h + 60, 110 * s > 0 ? 110 : -110, 230, 3), '#9a2f28', (g) => _chuHan(g, '遼', s * 520 + s * 52, -h + 170, _VANG8, 54), 3.4); } },
+      (g, w, h) => { kh(g, R(-w / 2, -h, w, h), '#d9cdb0', (g) => { for (let i = -6; i <= 6; i++) net(g, [[i * 110, -h], [i * 100, 0]], 8, '#a89a7c', 0.6); }, 4.4); vat(g, 'thamtreo', 0, -h * 0.55, { w: 420, h: 300 }); },
+      (g, w, h) => kh(g, R(-w / 2, -h, w, h), '#d9cdb0', (g) => { for (let i = -6; i <= 6; i++) net(g, [[i * 110, -h], [i * 100, 0]], 8, '#a89a7c', 0.6); }, 4.4),
+      (g, w, h) => { kh(g, R(-w / 2, -h, w, h), '#d9cdb0', null, 4.4); kh(g, R(-200, -460, 400, 460), '#2a2018', (g) => { g.fillStyle = '#c9a868'; g.fillRect(-180, -440, 360, 420); }, 4); }) },
+  vat: (m) => [
+    v(0, 900, (g, q, K) => { kh(g, _e(0, 0, 210, 74), '#5f564c', (g) => { kh(g, _e(0, -6, 150, 50), '#2a2018', null, 4); }, 5.5);
+      for (let i = 0; i < 9; i++) { const x = (i - 4) * 22; kh(g, R(x - 9, -14 - (i % 3) * 5, 18, 16 + (i % 3) * 5, 4), '#4a3a2c', null, 2.6); }
+      g.save(); g.globalAlpha = 0.92; for (let i = 0; i < 6; i++) { const x = (i - 2.5) * 26; kh(g, curve([[x - 11, -14], [x - 4, -40 - (i % 3) * 14], [x + 6, -26], [x + 11, -12]]), i % 2 ? '#e0742a' : '#f0a93a', null, 0); } g.restore(); }, { ten: 'lolua', bong: 160 }),
+    v(0, 1080, (g) => { const r = rng(7); kh(g, poly([-620, -150], [620, -150], [760, 110], [-760, 110]), '#7f3b2c', (g) => {
+      kh(g, poly([-540, -126], [540, -126], [660, 86], [-660, 86]), '#9a5038', null, 3);
+      for (let i = -5; i <= 5; i++) kh(g, poly([i * 104 - 22, -96], [i * 104 + 22, -96], [i * 112 + 27, 56], [i * 112 - 27, 56]), i % 2 ? '#a8763a' : '#8a4a33', null, 2);
+      for (let i = 0; i < 30; i++) { const x = (r() - 0.5) * 1100, y = -120 + r() * 200; kh(g, _e(x, y, 9, 5), '#f0e2c0', null, 1.8); } }, 4); }, { ten: 'thamsan', bong: 0, lay: 0.1 }),
+    d('yenngua', 560, 820, { s: 0.95, bong: 60 }),
+    d('cung', 620, 560, { s: 0.95, bong: 44 }), d('bauten', 660, 640, { s: 0.9, bong: 40 }),
+    v(-480, 760, (g, q, K) => _banVuong(g, K, { w: 280, h: 62, d: 190, mau: '#6b4a30' }), { ten: 'banthap', bong: 150 }),
+    d('ambinhruou', -480, 740, { y: 62, s: 0.85, bong: 0 }), d('chenruou', -400, 740, { y: 62, s: 0.85, bong: 0 }),
+    d('tuiairag', 420, 1020, { s: 0.9, bong: 50 }), d('dammoc', -640, 520, { s: 0.9, bong: 50 }),
+    d('giuongda', 0, 540, { s: 1, bong: 0 }), d('dendau', 300, 620, { s: 0.85, bong: 36 }),
+    d('chum', -620, 980, { s: 0.85, mau: '#6e4630', bong: 48 }), d('ro', 520, 1140, { s: 0.8, bong: 42 }),
+    d('donsu', -300, 1180, { s: 0.9, bong: 44 }), d('thunggo', 220, 1120, { s: 0.8, bong: 42 })],
+  den: [{ x: 0, y: 240, z: 900, r: 820, loai: 'lua' }, { x: 0, y: 300, z: 1250, r: 820, rong: 240, loai: 'cua', khi: ['sang', 'trua', 'chieu'], tia: [200, 240, 430] }],
+  goc: { toan: { x: 0, y: 230, z: -700, f: 1200, hor: 620 }, trung: { x: -120, y: 200, z: -120, f: 1320, hor: 605 }, can: { x: 220, y: 168, z: 460, f: 1440, hor: 575 },
+    cua: { x: 90, y: 205, z: -260, f: 1260, hor: 605, huong: 1 } },
+  dung: { giua: [0, 640], lua: [0, 760], trai: [-420, 720], phai: [420, 720], cua: [0, 1120] } });
+
+// --- BOI CANH NGOAI TROI tap 8 ---
+themCanh('rungmo', { nhan: 'Rừng mơ ngoài quan ải', nhom: 'vohiep', ngoai: 1, gio: 'sang', hat: 150, xaSan: 3600, gan: 950, xaMu: 2700, troi: { nui: [150, 100, 54], nhon: 1 },
+  san: _sd('#7a6e52', { day: 0.45, co: 1 }),
+  trenSan(q, { p, m }) { _dm(q, p, [[-180, 2300, 120], [-40, 1500, 150], [-120, 820, 170], [20, 220, 200], [120, -280, 240]], '#a08c66');
+    const r = rng(31); for (let i = 0; i < 240; i++) { const [x, y, s] = p((r() - 0.5) * 3200, -200 + r() * 1900); q.globalAlpha = 0.8;
+      q.fillStyle = ['#e8c6d2', '#f2dfe6', '#d8aebe', '#c9b48a'][i % 4]; q.save(); q.translate(x, y); q.rotate(r() * 3); q.fill(_e(0, 0, 9 * s, 4 * s)); q.restore(); } q.globalAlpha = 1;
+    for (let i = 0; i < 22; i++) { const [x, y, s] = p((r() - 0.5) * 2600, r() * 1500); _cb(q, x, y, s, r, '#7a8a4a'); } },
+  vat: (m) => [
+    v(0, 3300, (g) => { for (let i = 0; i < 26; i++) { g.save(); g.translate(-3800 + i * 300, 0); _cay(g, 'dao', { cao: 1300, seed: i }); g.restore(); } }, { ten: 'rungxa', lay: 0.25 }),
+    ...[[-1050, 1850, 3], [980, 1950, 5], [-420, 1500, 7], [560, 1420, 9], [-1250, 1150, 11], [1180, 1080, 13]].map(([x, z, sd]) =>
+      _tr(x, z, 'dao', { cao: 880 + (sd % 3) * 110, seed: sd, b: 1.1 })),
+    _tr(-700, 760, 'dao', { cao: 720, seed: 17, b: 1.2 }), _tr(760, 700, 'dao', { cao: 680, seed: 19, b: 1.2 }),
+    v(330, 520, (g) => { g.save(); g.rotate(1.3); _cay(g, 'dao', { cao: 620, seed: 23 }); g.restore(); }, { ten: 'caynga', bong: 150 }),
+    d('dahoc', -560, 1200, { s: 1.4, bong: 130 }), d('dahoc', 620, 1450, { s: 1.1, seed: 4, bong: 110 }), d('dahoc', 160, 880, { s: 0.85, seed: 7, bong: 86 }),
+    d('biada', -820, 1650, { s: 1.1, chu: '雁', bong: 90 }), d('modat', 420, 1750, { s: 1, bong: 90 }),
+    d('cocmoc', 540, 1150, { s: 0.9, bong: 40 }),
+    v(-380, 1320, (g) => _bui(g, { w: 280, h: 160, seed: 4 }), { lay: 0.3 }), v(640, 1700, (g) => _bui(g, { w: 320, h: 180, seed: 8 }), { lay: 0.3 }),
+    d('cuichat', 820, 1250, { s: 0.9, bong: 60 }), d('hangrao', -1150, 820, { w: 420, h: 150, bong: 0 }),
+    _cvat && cv('chim', -300, 1600, { y: 940, bay: 1, khi: NGAY4 }), cv('buom', 240, 640, { y: 140, bay: 1, khi: NGAY4 }), cv('domdom', -200, 760, { y: 200, bay: 1, khi: DEM4 })],
+  dienanh: { bui: 1.1, no: 0.15 },
+  goc: { toan: { x: 0, y: 260, z: -900, f: 1080, hor: 600 }, trung: { x: -130, y: 215, z: -200, f: 1280, hor: 585 }, can: { x: 240, y: 170, z: 420, f: 1440, hor: 565 } },
+  dung: { giua: [0, 820], trai: [-480, 900], phai: [480, 900], xa: [0, 1500], duong: [40, 620] } });
+
+themCanh('deonui', { nhan: 'Đường đèo vách núi', nhom: 'vohiep', ngoai: 1, gio: 'chieu', hat: 158, xaSan: 4200, gan: 1000, xaMu: 3000, troi: { nui: [200, 140, 80], nhon: 1, tuyetNui: 1 },
+  san: _sd('#8a8276', { day: 0.5 }),
+  trenSan(q, { p, m }) { _dm(q, p, [[-420, 2600, 150], [-120, 1700, 190], [80, 900, 230], [-60, 180, 280], [-260, -420, 330]], '#b6a284');
+    const r = rng(37); for (let i = 0; i < 90; i++) { const [x, y, s] = p((r() - 0.5) * 3000, -300 + r() * 2200); q.globalAlpha = 0.6;
+      q.fillStyle = r() < 0.5 ? '#9a9286' : '#6f6a60'; q.fill(_e(x, y, (7 + r() * 13) * s, (3 + r() * 5) * s)); } q.globalAlpha = 1;
+    for (let i = 0; i < 16; i++) { const [x, y, s] = p((r() - 0.5) * 2400, r() * 1600); _cb(q, x, y, s * 0.8, r, '#6f8a46'); } },
+  vat: (m) => [
+    v(-1500, 2400, (g) => { const r = rng(9); kh(g, poly([-1400, 0], [-1100, -2200], [-500, -2600], [200, -2100], [500, 0]), '#7d766a', (g) => {
+      for (let i = 0; i < 120; i++) { const x = -1350 + r() * 1800, y = -2500 * r(); g.fillStyle = _m('#7d766a', r() < 0.5 ? '#5f5a50' : '#9a9286', r() * 0.9);
+        g.fill(poly([x, y], [x + 60 + r() * 120, y - 20 - r() * 60], [x + 90 + r() * 140, y + 50 + r() * 70], [x + 20, y + 40 + r() * 50])); }
+      for (let i = 0; i < 9; i++) net(g, [[-1300 + i * 170, -2400 + i * 60], [-1150 + i * 180, -200 + i * 20]], 6, '#5a554c', 0.5);
+      for (let i = 0; i < 7; i++) { const x = -1200 + r() * 1500, y = -2200 * r(); _cb(g, x, y, 0.9, r, '#6f8a46'); } }, 5.5); }, { ten: 'vachtrai', bong: 0, lay: 0.6 }),
+    v(1550, 2300, (g) => { const r = rng(11); kh(g, poly([-500, 0], [-200, -2000], [500, -2500], [1200, -1900], [1400, 0]), '#8a8276', (g) => {
+      for (let i = 0; i < 120; i++) { const x = -450 + r() * 1800, y = -2400 * r(); g.fillStyle = _m('#8a8276', r() < 0.5 ? '#6a645a' : '#a9a194', r() * 0.9);
+        g.fill(poly([x, y], [x + 60 + r() * 120, y - 20 - r() * 60], [x + 90 + r() * 140, y + 50 + r() * 70], [x + 20, y + 40 + r() * 50])); }
+      for (let i = 0; i < 9; i++) net(g, [[-400 + i * 180, -2300 + i * 50], [-250 + i * 190, -200 + i * 20]], 6, '#655f55', 0.5);
+      for (let i = 0; i < 7; i++) { const x = -300 + r() * 1500, y = -2100 * r(); _cb(g, x, y, 0.9, r, '#6f8a46'); } }, 5.5); }, { ten: 'vachphai', bong: 0, lay: 0.6 }),
+    d('dahoc', -820, 1450, { s: 1.6, bong: 150 }), d('dahoc', 880, 1250, { s: 1.3, seed: 4, bong: 130 }), d('dahoc', -420, 820, { s: 1, seed: 7, bong: 95 }),
+    d('cotda', 760, 1750, { s: 1.1, bong: 80 }), d('biada', -680, 1850, { s: 1.05, chu: '關', bong: 86 }),
+    _tr(-1180, 1650, 'thong', { cao: 900, seed: 3 }), _tr(1240, 1500, 'thong', { cao: 820, seed: 5 }), _tr(-1320, 1050, 'thong', { cao: 700, seed: 7 }),
+    v(-540, 1150, (g) => _bui(g, { w: 300, h: 170, seed: 6 }), { lay: 0.3 }), v(620, 1550, (g) => _bui(g, { w: 260, h: 150, seed: 9 }), { lay: 0.3 }),
+    d('duongxi', 480, 980, { s: 1, bong: 60 }), d('cocmoc', 320, 1680, { s: 0.9, bong: 44 }), d('ganhcui', -150, 760, { s: 0.85, bong: 56 }),
+    cv('chim', 200, 2100, { y: 1100, bay: 1, khi: NGAY4 })],
+  dienanh: { bui: 1.2, no: 0.17 },
+  goc: { toan: { x: 0, y: 300, z: -1000, f: 1020, hor: 610 }, trung: { x: -140, y: 225, z: -260, f: 1260, hor: 590 }, can: { x: 250, y: 172, z: 400, f: 1440, hor: 568 },
+    duong: { x: -60, y: 400, z: 320, f: 1100, hor: 520 } },
+  dung: { giua: [0, 840], trai: [-520, 920], phai: [520, 920], duong: [-60, 620], xa: [0, 1600] } });
+
+themCanh('doihoi', { nhan: 'Đồi họp anh hùng', nhom: 'vohiep', ngoai: 1, gio: 'chieu', hat: 170, xaSan: 4000, gan: 1050, xaMu: 2900, troi: { nui: [120, 80, 46] },
+  san: _sc('#8a9a58', { day: 0.5 }),
+  trenSan(q, { p, m }) { _dm(q, p, [[-260, 2400, 160], [-60, 1600, 200], [60, 900, 240], [-40, 240, 290]], '#b09a70');
+    const r = rng(41); for (let i = 0; i < 40; i++) { const [x, y, s] = p((r() - 0.5) * 3000, r() * 1900); _cb(q, x, y, s, r, r() < 0.5 ? '#7f9a4a' : '#9aa85a'); } },
+  vat: (m) => [
+    v(0, 3400, (g) => { for (const [x, w, h, c] of [[-1500, 2600, 760, '#7f8a66'], [900, 2400, 640, '#8a9470'], [-200, 2000, 520, '#94a078']]) { g.save(); g.translate(x, 0); _nui(g, w, h, c, 7); g.restore(); } }, { ten: 'doixa', lay: 0.2 }),
+    ...[[-1250, 2100, 3], [1150, 2000, 5], [-780, 1600, 7], [820, 1500, 9]].map(([x, z, sd]) => _tr(x, z, 'thong', { cao: 820, seed: sd })),
+    _tr(-420, 1050, 'tung', { cao: 620, seed: 13 }), _tr(520, 980, 'tung', { cao: 580, seed: 15 }),
+    d('dahoc', -640, 1250, { s: 1.3, bong: 120 }), d('dahoc', 700, 1380, { s: 1.1, seed: 4, bong: 110 }),
+    d('leucho', -980, 1150, { s: 1.1, bong: 120 }), d('leucho', 1020, 1220, { s: 1, seed: 3, bong: 110 }),
+    d('cophuon', -300, 900, { s: 1.1, chu: '丐', bong: 50 }), d('cophuon', 340, 940, { s: 1.05, chu: '義', bong: 50 }),
+    d('trongtran', 560, 780, { s: 0.95, bong: 70 }), d('voruou', -180, 760, { s: 0.9, bong: 60 }),
+    d('giagiao', -520, 700, { s: 1, bong: 90 }), d('chong', 240, 820, { w: 300, h: 60, bong: 110 }),
+    v(-620, 1700, (g) => _nx(g, 10, { mau: '#6f6a5c', dau: 0 }), { bong: 60, ten: 'dam1' }),
+    v(640, 1760, (g) => _nx(g, 10, { mau: '#746c5c', dau: 0 }), { bong: 60, ten: 'dam2' }),
+    v(0, 1980, (g) => _nx(g, 14, { mau: '#6a6252', dau: 0 }), { bong: 60, ten: 'dam3' }),
+    cv('chim', -200, 2200, { y: 1000, bay: 1, khi: NGAY4 })],
+  dienanh: { bui: 1, no: 0.16 },
+  goc: { toan: { x: 0, y: 320, z: -1100, f: 1020, hor: 620 }, trung: { x: -130, y: 230, z: -240, f: 1260, hor: 592 }, can: { x: 240, y: 172, z: 420, f: 1440, hor: 568 } },
+  dung: { giua: [0, 860], trai: [-500, 940], phai: [500, 940], dam: [0, 1500], buc: [240, 760] } });
+
+themCanh('phocho', { nhan: 'Phố chợ thị trấn Bắc Tống', nhom: 'vohiep', ngoai: 1, gio: 'sang', hat: 176, xaSan: 3400, gan: 900, xaMu: 2500, troi: { nui: [26, 18, 0.08], lom: 0.3 },
+  san: _sgach(['#a09888', '#948c7e', '#aaa294'], { a: 140 }),
+  trenSan(q, { p, m }) { const r = rng(43); for (let i = 0; i < 120; i++) { const [x, y, s] = p((r() - 0.5) * 2600, -200 + r() * 1800);
+      q.globalAlpha = 0.5; q.fillStyle = r() < 0.5 ? '#8a8274' : '#b2a898'; q.fill(_e(x, y, (9 + r() * 15) * s, (4 + r() * 5) * s)); } q.globalAlpha = 1; },
+  vat: (m) => [
+    // hai day nha pho hai ben
+    ...[-1, 1].flatMap((s) => [1700, 1150, 700].map((z, i) => v(s * (1050 + i * 90), z, (g) => {
+      kh(g, R(-360, -520, 720, 520), '#9a8a70', (g) => { _tg2(g, 720, 520, '#9a8a70', { b: 80 });
+        kh(g, R(-150, -330, 300, 330), '#5f4430', (g) => { for (let k2 = 0; k2 < 5; k2++) net(g, [[-140 + k2 * 70, -325], [-140 + k2 * 70, -10]], 7, '#3f2c1e', 0.7); }, 3.6);
+        kh(g, R(-330, -470, 170, 90, 3), '#7a2f26', (g) => _chuHan(g, ['酒', '茶', '米'][i], -245, -404, '#e9c66a', 54), 3.4); }, 4.4);
+      g.translate(0, -520); _mai2(g, 800, 90, { loai: 'ong', mau: '#6b5a48' }); }, { ten: 'nha' + s + i, bong: 320 }))),
+    d('bienhieu', -620, 820, { s: 1, chu: '肉', bong: 0 }), d('bienhieu', 660, 880, { s: 1, chu: '布', bong: 0 }),
+    d('leucho', -420, 1020, { s: 1.15, bong: 130 }), d('leucho', 480, 1080, { s: 1.1, seed: 3, bong: 120 }),
+    d('banthap', -300, 880, { s: 0.95, bong: 60 }), d('thungton', 560, 960, { s: 0.85, bong: 50 }),
+    d('ganhcanh', -180, 820, { s: 0.95, bong: 70 }), d('quangganh', 240, 860, { s: 0.95, bong: 70 }),
+    d('kienhang', -560, 660, { s: 0.9, bong: 60 }), d('ro', 420, 700, { s: 0.85, bong: 46 }),
+    d('gui', -300, 640, { s: 0.85, bong: 46 }), d('chum', 600, 1150, { s: 0.9, mau: '#6e4630', bong: 56 }),
+    d('xecutkit', 760, 1320, { s: 0.95, bong: 90 }), d('coruou', -760, 1240, { s: 1, bong: 60 }),
+    d('nia', 120, 620, { dung: 'gao', s: 1.2, bong: 36 }), d('dontre', -680, 980, { s: 0.9, bong: 50 }),
+    v(0, 1900, (g) => _nx(g, 12, { mau: '#6f6a5c', dau: 0 }), { bong: 60, ten: 'damcho' }),
+    v(-520, 1500, (g) => _nx(g, 7, { mau: '#746c5c', dau: 0 }), { bong: 60, ten: 'damcho2' }),
+    cv('cho', 520, 980, { nam: 1, bong: 44, s: 0.85 }), cv('ga', -360, 760, { an: 1, bong: 22 })],
+  dienanh: { bui: 1.05, no: 0.14 },
+  goc: { toan: { x: 0, y: 300, z: -900, f: 1060, hor: 612 }, trung: { x: -120, y: 220, z: -180, f: 1280, hor: 590 }, can: { x: 230, y: 170, z: 430, f: 1440, hor: 566 },
+    quan: { x: -520, y: 215, z: 520, f: 1300, hor: 580 } },
+  dung: { giua: [0, 820], trai: [-480, 880], phai: [480, 880], quan: [-420, 760], dam: [0, 1400] } });
+
+themCanh('thaonguyen', { nhan: 'Thảo nguyên nước Liêu', nhom: 'vohiep', ngoai: 1, gio: 'sang', hat: 148, xaSan: 5200, gan: 1100, xaMu: 3600, troi: { nui: [70, 44, 24], lom: 0.5 },
+  san: _sc('#9aa858', { day: 0.55 }),
+  trenSan(q, { p, m }) { const r = rng(47); for (let i = 0; i < 300; i++) { const [x, y, s] = p((r() - 0.5) * 4200, -300 + r() * 2600);
+      q.globalAlpha = 0.75; q.strokeStyle = ['#8fa553', '#c9c070', '#6f8a44', '#a8a04a'][i % 4]; q.lineWidth = 2.4 * s;
+      q.beginPath(); q.moveTo(x, y); q.lineTo(x + (r() - 0.5) * 16 * s, y - (14 + r() * 20) * s); q.stroke(); } q.globalAlpha = 1;
+    for (let i = 0; i < 24; i++) { const [x, y, s] = p((r() - 0.5) * 3400, r() * 2000); _cb(q, x, y, s, r, '#8a9a4a'); } },
+  vat: (m) => [
+    v(0, 4600, (g) => { for (const [x, w, h, c] of [[-1900, 3000, 420, '#8a9478'], [1500, 2600, 360, '#949c80']]) { g.save(); g.translate(x, 0); _nui(g, w, h, c, 5); g.restore(); } }, { ten: 'doixa', lay: 0.15 }),
+    d('ger', -1150, 2000, { s: 1.3, bong: 200 }), d('ger', 1080, 1850, { s: 1.15, seed: 3, bong: 180 }), d('ger', -380, 2450, { s: 1, seed: 5, bong: 160 }),
+    d('hangrao', 900, 1250, { w: 460, h: 150, bong: 0 }), d('xegomongol', -820, 1180, { s: 1, bong: 110 }),
+    d('danmorin', 520, 860, { s: 0.9, bong: 50 }), d('tuiairag', -260, 800, { s: 0.9, bong: 50 }),
+    d('yenngua', 300, 920, { s: 0.9, bong: 56 }), d('dahoc', -600, 1350, { s: 1.1, bong: 100 }),
+    d('cayrom', 760, 1550, { s: 1, bong: 90 }), d('cophuon', -140, 1050, { s: 1.05, chu: '遼', bong: 50 }),
+    _khoi(-1150, 2000, 420, { cao: 360, rong: 90, a: 0.26 }),
+    cv('ngua', -480, 1500, { s: 1.1, bong: 70 }), cv('ngua', 560, 1680, { s: 1, le: 2, bong: 70 }),
+    cv('cuu', -220, 1180, { s: 0.9, bong: 50 }), cv('cuu', 180, 1280, { s: 0.85, le: 1, bong: 48 }),
+    cv('chim', 0, 2600, { y: 1200, bay: 1, khi: NGAY4 })],
+  dienanh: { bui: 0.9, no: 0.18 },
+  goc: { toan: { x: 0, y: 340, z: -1200, f: 980, hor: 640 }, trung: { x: -140, y: 235, z: -300, f: 1250, hor: 600 }, can: { x: 250, y: 172, z: 420, f: 1440, hor: 570 },
+    thap: { x: 0, y: 95, z: 180, f: 1320, hor: 660 } },
+  dung: { giua: [0, 900], trai: [-520, 980], phai: [520, 980], leu: [-1150, 1800], xa: [0, 1800] } });
+
+themCanh('hodem', { nhan: 'Mặt hồ ban đêm', nhom: 'vohiep', ngoai: 1, gio: 'dem', hat: 140, xaSan: 4600, gan: 1000, xaMu: 3200, troi: { nui: [110, 70, 40], nhon: 1 },
+  san: _sd('#6a6250', { day: 0.4, co: 1 }),
+  trenSan(q, { p, m }) { const r = rng(53); // mep nuoc o xa
+    const yb = p(0, 1500)[1]; q.fillStyle = _M.gio === 'dem' ? '#2b3a58' : '#5f8fa0'; q.fillRect(-2600, yb - 1400, 5200, 1400 + 10);
+    q.save(); q.globalAlpha = 0.5; for (let i = 0; i < 40; i++) { const yy = yb - r() * 1200; q.fillStyle = _M.gio === 'dem' ? '#8fa6d8' : '#cfe2ea';
+      q.fillRect(-1200 + r() * 2400, yy, 60 + r() * 220, 3); } q.restore();
+    _dm(q, p, [[-260, 1480, 140], [-60, 1000, 180], [60, 400, 220], [-40, -200, 270]], '#9a8a6a');
+    for (let i = 0; i < 18; i++) { const [x, y, s] = p((r() - 0.5) * 2200, r() * 1100); _cb(q, x, y, s, r, '#5f7a40'); } },
+  vat: (m) => [
+    v(0, 3600, (g) => { for (const [x, w, h, c] of [[-1400, 2600, 700, '#3c4458'], [1200, 2400, 600, '#454d60']]) { g.save(); g.translate(x, 0); _nui(g, w, h, c, 9); g.restore(); } }, { ten: 'nuixa', lay: 0.2 }),
+    _tr(-980, 1250, 'lieu', { cao: 820, seed: 3 }), _tr(1020, 1180, 'lieu', { cao: 760, seed: 5 }), _tr(-520, 900, 'lieu', { cao: 640, seed: 7 }),
+    d('thuyennan', 420, 1420, { s: 1.1, bong: 110 }), d('cauao', -300, 1380, { s: 1.05, bong: 0 }),
+    d('dahoc', -700, 1050, { s: 1.2, bong: 110 }), d('dahoc', 760, 1120, { s: 1, seed: 4, bong: 95 }),
+    d('duoc', -420, 700, { s: 1, bong: 0 }), d('dengan', 480, 760, { s: 0.95, bong: 0 }),
+    d('cocmoc', 300, 980, { s: 0.9, bong: 44 }),
+    v(-620, 1150, (g) => _bui(g, { w: 300, h: 170, seed: 6 }), { lay: 0.3 }), v(660, 1320, (g) => _bui(g, { w: 260, h: 150, seed: 9 }), { lay: 0.3 }),
+    d('lucuisan', 180, 1180, { s: 0.9, bong: 56 }), d('hangrao', -1100, 820, { w: 400, h: 140, bong: 0 }),
+    cv('domdom', 0, 820, { y: 150, w: 1600, n: 18, khi: DEM4 }), cv('chim', 200, 1900, { y: 900, bay: 1, khi: NGAY4 })],
+  den: [{ x: -420, y: 230, z: 700, r: 460, loai: 'lua' }, { x: 480, y: 220, z: 760, r: 320, loai: 'nen' }],
+  dienanh: { bui: 1.3, no: 0.12 },
+  goc: { toan: { x: 0, y: 300, z: -1000, f: 1040, hor: 615 }, trung: { x: -130, y: 222, z: -220, f: 1270, hor: 592 }, can: { x: 240, y: 170, z: 430, f: 1440, hor: 566 } },
+  dung: { giua: [0, 840], trai: [-500, 900], phai: [500, 900], bo: [0, 1250], xa: [0, 1450] } });
+
+// --- VAI: Ninh Trung Tac (vo Nhac Bat Quan, phai Hoa Son).
+// Nguon chi cho biet "pho cu my mao" va ngoai hieu "Hoa Son Ngoc Nu"; khong mot chu nao ve
+// mat, toc hay ao quan. Toan bo hinh thuc duoi day la dung, co y dat canh Nhac Bat Quan:
+// chong ao luc tham co ve lua va cay quat; vo ao vai moc, khong trang suc, kiem giat ben hong.
+themVai('tac', { kmieng: 'vua', mui: 'nho', nhom: N4, nhan: 'Ninh Trung Tắc', nuoc: 'Trung Quốc, giang hồ',
+  nu: 1, tuoi: 45, da: '#f2ddc6', mat: 'bauhien', kmat: 'dai', kmay: 'thang', moi: '#b4635c',
+  tocC: '#33292f', toc: { sau: 'buito', truoc: 'regiua' }, tuthe: 'thukiem', bo: {
+  thuong: { ao: { k: 'giao', tay: 'thuong', mau: '#eae4d4', ve: '#8fb0a2', lot: '#f8f4e8', dai: 98 },
+    that: that4('#6f8f80', 7, 64), duoi: { k: 'vay', mau: '#dfe6e0', dai: 6, xep: 8 },
+    chan: { k: 'giay', mau: '#7a7266' }, phu: [{ k: 'kiemben' }], dau: { mu: 'khong', tram: 'go' } },
+  luyen: { ao: { k: 'giao', tay: 'thuong', mau: '#cfd6cc', ve: '#6f8f80', lot: '#eef1ea', dai: 92 },
+    that: that4('#53685e', 8, 60), duoi: { k: 'quan', mau: '#bcc4bb' },
+    chan: { k: 'giay', mau: '#5f5a50' }, phu: [{ k: 'kiemben' }], dau: { mu: 'khong' } },
+  le: { ao: { k: 'vien', tay: 'thung', mau: '#f3eee2', ve: '#6f8f80', lot: '#f8f4e8', dai: 104, thung: 40, van: 'may', vanC: '#cfd8d2' },
+    that: that4('#6f8f80', 8, 64), duoi: { k: 'vay', mau: '#eef3ee', dai: 7, xep: 10 },
+    chan: { k: 'giay', mau: '#6a6358' }, dau: { mu: 'khong', tram: 'hoa' } } } });

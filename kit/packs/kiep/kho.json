@@ -4779,6 +4779,465 @@
      900
     ]
    }
+  },
+  "sanhtuhien": {
+   "nhan": "Sảnh lớn Tụ Hiền Trang",
+   "nhom": "vohiep",
+   "ngoai": 0,
+   "gio": "chieu",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "ban",
+    "cua",
+    "san",
+    "cot"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     620
+    ],
+    "ban": [
+     0,
+     860
+    ],
+    "trai": [
+     -480,
+     700
+    ],
+    "phai": [
+     480,
+     700
+    ],
+    "cua": [
+     0,
+     1340
+    ],
+    "san": [
+     -200,
+     1100
+    ],
+    "cot": [
+     520,
+     640
+    ]
+   }
+  },
+  "nhacaibang": {
+   "nhan": "Nhà ở của bang chủ Cái Bang",
+   "nhom": "vohiep",
+   "ngoai": 0,
+   "gio": "chieu",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "giuong",
+    "trap",
+    "cua"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     520
+    ],
+    "giuong": [
+     -330,
+     480
+    ],
+    "trap": [
+     -500,
+     620
+    ],
+    "cua": [
+     0,
+     860
+    ],
+    "trai": [
+     -380,
+     560
+    ],
+    "phai": [
+     360,
+     560
+    ]
+   }
+  },
+  "nhatieuphu": {
+   "nhan": "Nhà tiều phu chân núi Thiếu Thất",
+   "nhom": "vohiep",
+   "ngoai": 0,
+   "gio": "sang",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "cua"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     500
+    ],
+    "trai": [
+     -350,
+     540
+    ],
+    "phai": [
+     340,
+     540
+    ],
+    "cua": [
+     0,
+     840
+    ],
+    "bep": [
+     330,
+     660
+    ]
+   }
+  },
+  "gackinh": {
+   "nhan": "Gác chứa kinh Thiếu Lâm",
+   "nhom": "vohiep",
+   "ngoai": 0,
+   "gio": "sang",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "gia"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     700
+    ],
+    "trai": [
+     -420,
+     760
+    ],
+    "phai": [
+     420,
+     760
+    ],
+    "cua": [
+     0,
+     1120
+    ],
+    "gia": [
+     -300,
+     600
+    ]
+   }
+  },
+  "nhatranh": {
+   "nhan": "Túp nhà tranh ngoài quan ải",
+   "nhom": "vohiep",
+   "ngoai": 0,
+   "gio": "chieu",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "bep"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     480
+    ],
+    "ban": [
+     -250,
+     420
+    ],
+    "bep": [
+     300,
+     520
+    ],
+    "cua": [
+     0,
+     760
+    ],
+    "trai": [
+     -300,
+     520
+    ],
+    "phai": [
+     300,
+     560
+    ]
+   }
+  },
+  "nguclieu": {
+   "nhan": "Nhà ngục nước Liêu",
+   "nhom": "vohiep",
+   "ngoai": 0,
+   "gio": "dem",
+   "goc": [
+    "toan",
+    "trung",
+    "can"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     560
+    ],
+    "rom": [
+     -330,
+     600
+    ],
+    "trai": [
+     -350,
+     620
+    ],
+    "phai": [
+     350,
+     620
+    ],
+    "cua": [
+     0,
+     880
+    ]
+   }
+  },
+  "leulieu": {
+   "nhan": "Lều lớn của vua Liêu",
+   "nhom": "vohiep",
+   "ngoai": 0,
+   "gio": "chieu",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "cua"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     640
+    ],
+    "lua": [
+     0,
+     760
+    ],
+    "trai": [
+     -420,
+     720
+    ],
+    "phai": [
+     420,
+     720
+    ],
+    "cua": [
+     0,
+     1120
+    ]
+   }
+  },
+  "rungmo": {
+   "nhan": "Rừng mơ ngoài quan ải",
+   "nhom": "vohiep",
+   "ngoai": 1,
+   "gio": "sang",
+   "goc": [
+    "toan",
+    "trung",
+    "can"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     820
+    ],
+    "trai": [
+     -480,
+     900
+    ],
+    "phai": [
+     480,
+     900
+    ],
+    "xa": [
+     0,
+     1500
+    ],
+    "duong": [
+     40,
+     620
+    ]
+   }
+  },
+  "deonui": {
+   "nhan": "Đường đèo vách núi",
+   "nhom": "vohiep",
+   "ngoai": 1,
+   "gio": "chieu",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "duong"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     840
+    ],
+    "trai": [
+     -520,
+     920
+    ],
+    "phai": [
+     520,
+     920
+    ],
+    "duong": [
+     -60,
+     620
+    ],
+    "xa": [
+     0,
+     1600
+    ]
+   }
+  },
+  "doihoi": {
+   "nhan": "Đồi họp anh hùng",
+   "nhom": "vohiep",
+   "ngoai": 1,
+   "gio": "chieu",
+   "goc": [
+    "toan",
+    "trung",
+    "can"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     860
+    ],
+    "trai": [
+     -500,
+     940
+    ],
+    "phai": [
+     500,
+     940
+    ],
+    "dam": [
+     0,
+     1500
+    ],
+    "buc": [
+     240,
+     760
+    ]
+   }
+  },
+  "phocho": {
+   "nhan": "Phố chợ thị trấn Bắc Tống",
+   "nhom": "vohiep",
+   "ngoai": 1,
+   "gio": "sang",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "quan"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     820
+    ],
+    "trai": [
+     -480,
+     880
+    ],
+    "phai": [
+     480,
+     880
+    ],
+    "quan": [
+     -420,
+     760
+    ],
+    "dam": [
+     0,
+     1400
+    ]
+   }
+  },
+  "thaonguyen": {
+   "nhan": "Thảo nguyên nước Liêu",
+   "nhom": "vohiep",
+   "ngoai": 1,
+   "gio": "sang",
+   "goc": [
+    "toan",
+    "trung",
+    "can",
+    "thap"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     900
+    ],
+    "trai": [
+     -520,
+     980
+    ],
+    "phai": [
+     520,
+     980
+    ],
+    "leu": [
+     -1150,
+     1800
+    ],
+    "xa": [
+     0,
+     1800
+    ]
+   }
+  },
+  "hodem": {
+   "nhan": "Mặt hồ ban đêm",
+   "nhom": "vohiep",
+   "ngoai": 1,
+   "gio": "dem",
+   "goc": [
+    "toan",
+    "trung",
+    "can"
+   ],
+   "cho": {
+    "giua": [
+     0,
+     840
+    ],
+    "trai": [
+     -500,
+     900
+    ],
+    "phai": [
+     500,
+     900
+    ],
+    "bo": [
+     0,
+     1250
+    ],
+    "xa": [
+     0,
+     1450
+    ]
+   }
   }
  },
  "vai": {
@@ -6521,6 +6980,128 @@
     "thuong",
     "bit"
    ]
+  },
+  "kieu": {
+   "nhan": "Kiều Phong",
+   "nhom": "nuockhac",
+   "tuoi": 30,
+   "nu": 0,
+   "bo": [
+    "thuong",
+    "rach",
+    "ret",
+    "lieu"
+   ]
+  },
+  "uong": {
+   "nhan": "Uông Kiếm Thông",
+   "nhom": "nuockhac",
+   "tuoi": 58,
+   "nu": 0,
+   "bo": [
+    "thuong",
+    "le"
+   ]
+  },
+  "vienson": {
+   "nhan": "Tiêu Viễn Sơn",
+   "nhom": "nuockhac",
+   "tuoi": 62,
+   "nu": 0,
+   "bo": [
+    "thuong",
+    "nhasu"
+   ]
+  },
+  "achau": {
+   "nhan": "A Châu",
+   "nhom": "nuockhac",
+   "tuoi": 19,
+   "nu": 1,
+   "bo": [
+    "thuong",
+    "nam",
+    "ret"
+   ]
+  },
+  "khangman": {
+   "nhan": "Khang Mẫn",
+   "nhom": "nuockhac",
+   "tuoi": 26,
+   "nu": 1,
+   "bo": [
+    "tang",
+    "thuong"
+   ]
+  },
+  "hongco": {
+   "nhan": "Gia Luật Hồng Cơ",
+   "nhom": "nuockhac",
+   "tuoi": 44,
+   "nu": 0,
+   "bo": [
+    "thuong",
+    "san"
+   ]
+  },
+  "khietdan": {
+   "nhan": "Người Khiết Đan",
+   "nhom": "nuockhac",
+   "tuoi": 34,
+   "nu": 0,
+   "bo": [
+    "thuong",
+    "linh"
+   ]
+  },
+  "linhtong": {
+   "nhan": "Lính Bắc Tống",
+   "nhom": "nuockhac",
+   "tuoi": 30,
+   "nu": 0,
+   "bo": [
+    "thuong",
+    "tuong"
+   ]
+  },
+  "trecon": {
+   "nhan": "Đứa trẻ xóm núi",
+   "nhom": "nuockhac",
+   "tuoi": 8,
+   "nu": 0,
+   "bo": [
+    "thuong"
+   ]
+  },
+  "to": {
+   "nhan": "Tổ Thiên Thu",
+   "nhom": "nuockhac",
+   "tuoi": 50,
+   "nu": 0,
+   "bo": [
+    "thuong",
+    "dem"
+   ]
+  },
+  "chuquan": {
+   "nhan": "Chủ quán rượu",
+   "nhom": "nuockhac",
+   "tuoi": 58,
+   "nu": 0,
+   "bo": [
+    "thuong"
+   ]
+  },
+  "tac": {
+   "nhan": "Ninh Trung Tắc",
+   "nhom": "nuockhac",
+   "tuoi": 45,
+   "nu": 1,
+   "bo": [
+    "thuong",
+    "luyen",
+    "le"
+   ]
   }
  },
  "moc": {
@@ -6566,6 +7147,17 @@
     22,
     40,
     64
+   ]
+  },
+  "kieu": {
+   "nhan": "Kiều Phong",
+   "tuoi": [
+    1,
+    6,
+    13,
+    18,
+    28,
+    31
    ]
   }
  },
@@ -6928,7 +7520,18 @@
   "aocasa": "Áo cà sa có chữ thêu bằng kim chỉ",
   "kimtheu": "Cây kim thêu và bông hoa thêu dở",
   "thuhan": "Thư chữ Hán có triện đỏ",
-  "kiempho": "Bí kíp võ công, tên sách đổi được"
+  "kiempho": "Bí kíp võ công, tên sách đổi được",
+  "batsanh": "Bát rượu sành",
+  "gaycai": "Gậy đánh chó",
+  "hinhsoi": "Hình xăm đầu sói",
+  "tuivai": "Chín túi vải",
+  "sobang": "Sổ bang",
+  "vachkhac": "Vách đá khắc chữ",
+  "dauchuong": "Dấu bàn tay trên ngực áo",
+  "xamchu": "Xăm bốn chữ trên lưng",
+  "mocnhanvo": "Mộc nhân nứt",
+  "sono": "Cuốn sổ nợ rượu",
+  "chenbo": "Bộ tám chén"
  },
  "dohoa": [
   "sach",
@@ -6998,7 +7601,8 @@
   "ung",
   "ran",
   "rong",
-  "hotrang"
+  "hotrang",
+  "soi"
  ],
  "vat": [
   "bat",
@@ -7520,7 +8124,9 @@
   "baoy",
   "dancam",
   "ongtieu",
-  "xetieu"
+  "xetieu",
+  "gaycai",
+  "sono"
  ],
  "may": [
   "yen",

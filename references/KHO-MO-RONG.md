@@ -117,3 +117,34 @@ File này do `tools/luu_kho.mjs` tự ghi, không sửa tay. Dùng tên ở đâ
 | vai | `lam` | Lâm Chấn Nam: tổng tiêu đầu, áo tiêu sư nâu, khăn đỏ quàng vai, đeo đao | khai trong packs/kiep/them.js, chọn bộ bằng "bo" | Trung Quốc, giang hồ, truyện Tiếu Ngạo Giang Hồ | Nguyên tác: tổng tiêu đầu Phúc Oai Tiêu Cục; ngoại hình cụ thể dựng cho truyện | Màu áo, khăn và kiểu râu | 06-tieu-ngao-giang-ho | 2026-12-27 | [ảnh](kho-hinh/mo-rong-06-tieu-ngao-giang-ho-2.jpg) |
 | vai | `phi` | Phí Bân: cao thủ Tung Sơn, vạm vỡ, áo xám tro, cầm Ngũ Nhạc Lệnh Kỳ | khai trong packs/kiep/them.js, chọn bộ bằng "bo" | Trung Quốc, giang hồ, truyện Tiếu Ngạo Giang Hồ | Chỉ có vai trò cầm Ngũ Nhạc Lệnh Kỳ ép Lưu Chính Phong; ngoại hình dựng cho truyện | Trang phục, dáng người và kiểu râu | 06-tieu-ngao-giang-ho | 2026-12-27 | [ảnh](kho-hinh/mo-rong-06-tieu-ngao-giang-ho-2.jpg) |
 | vai | `phong` | Phong Thanh Dương: gầy cao, áo bào xanh lam xám, râu trắng dài, mặt vàng; bộ "bit" là lúc bịt vải chỉ hở mắt | khai trong packs/kiep/them.js, chọn bộ bằng "bo" | Trung Quốc, giang hồ, truyện Tiếu Ngạo Giang Hồ | Nguyên tác: lần đầu bịt vải xanh chỉ hở mắt, người gầy cao áo bào xanh; bỏ che mặt là lão râu trắng, "mặt như giấy vàng" | Sắc độ áo | 06-tieu-ngao-giang-ho | 2026-12-27 | [ảnh](kho-hinh/mo-rong-06-tieu-ngao-giang-ho-2.jpg) |
+| vat | `sono` | Cuốn sổ nợ rượu của chủ quán — vật xuyên phim tập 7. Sổ khâu chỉ gáy, bìa giấy bồi nâu, nhãn dán trên bìa | tt: moi | cu | vo | Trung Quốc, giang hồ, truyện Tiếu Ngạo Giang Hồ | Nguyên tác không nhắc; dựng cho truyện | Màu sắc và trạng thái | 07-gia-nhu-toi-la-lenh-ho-xung | 2026-12-30 | — |
+| canvat | `sono` | Cận trang sổ nợ mở trên mặt bàn gỗ: cột ngày, cột món, cột số tiền chữ Hán; vết rượu loang; số nợ đỏ ở chân trang | tt: moi | cu | vo, dong 1–9, so (chuỗi số) | Trung Quốc, giang hồ, truyện Tiếu Ngạo Giang Hồ | Nguyên tác không nhắc; dựng cho truyện | Màu sắc và trạng thái | 07-gia-nhu-toi-la-lenh-ho-xung | 2026-12-30 | — |
+| canvat | `chenbo` | Cận bộ tám chén của Tổ Thiên Thu bày hai hàng bốn trên mặt bàn: ngọc, sừng tê, dạ quang, tước đồng, đấu gỗ, chén dẻo, sứ Bắc Tống, phỉ thuý | n: 1–8 (vẽ bấy nhiêu chén) | Trung Quốc, giang hồ, truyện Tiếu Ngạo Giang Hồ | Hồi 14 “Luận bôi” kể đủ tám loại chén cho tám loại rượu; hình dáng từng chén là dựng | Màu sắc và trạng thái | 07-gia-nhu-toi-la-lenh-ho-xung | 2026-12-30 | — |
+| vai | `to` | Tổ Thiên Thu: năm mươi tuổi, da mặt vàng bủng, mũi đỏ sần vì rượu, mắt đờ đẫn, râu lơ thơ, người gầy mà bụng phưỡn, quạt rách giắt lưng | khai trong packs/kiep/them.js, chọn bộ bằng "bo" | Trung Quốc, giang hồ, truyện Tiếu Ngạo Giang Hồ | Hồi 14 tả nguyên văn: 焦黄面皮，一个酒糟鼻，双眼无神，疏疏落落的几根胡子…身材瘦削，却挺着个大肚子 | Màu sắc và trạng thái | 07-gia-nhu-toi-la-lenh-ho-xung | 2026-12-30 | — |
+| vai | `chuquan` | Chủ quán rượu: ông già hói trán, tóc bạc, lưng còng, áo vải xám ngắn, tạp dề sáng màu, cầm cuốn sổ nợ | khai trong packs/kiep/them.js, chọn bộ bằng "bo" | Trung Quốc, giang hồ, truyện Tiếu Ngạo Giang Hồ | Nguyên tác không có nhân vật này; dựng cho truyện | Màu sắc và trạng thái | 07-gia-nhu-toi-la-lenh-ho-xung | 2026-12-30 | — |
+| phu | `chuoichen` | Đồ đeo: dây vải vắt chéo ngực buộc ba chén con, kèm quạt giấy rách giắt thắt lưng phải. Làm đồ đeo nên tư thế nào cũng thấy | mau (màu dây) | Trung Quốc, giang hồ, truyện Tiếu Ngạo Giang Hồ | Hồi 14: lão mang đủ bộ chén trong người, tay phải phe phẩy quạt rách; kiểu dây đeo là dựng | Màu sắc và trạng thái | 07-gia-nhu-toi-la-lenh-ho-xung | 2026-12-30 | — |
+| vai | `tac` | Ninh Trung Tắc, vợ Nhạc Bất Quần: áo vải mộc trắng ngà, ve và thắt lưng xanh ngọc, váy xám nhạt, trâm gỗ, kiếm giắt hông trái. Mặt bầu hàm đầy, mày thẳng | khai trong packs/kiep/them.js, chọn bộ bằng "bo": thuong | luyen | le | Trung Quốc, giang hồ, truyện Tiếu Ngạo Giang Hồ | Nguồn chỉ cho biết bà “khá xinh đẹp”, ngoại hiệu “Hoa Sơn Ngọc Nữ”, kiếm pháp Ngọc Nữ thập tam kiếm; KHÔNG một chữ nào tả mặt, tóc hay áo quần | Màu sắc | 07-gia-nhu-toi-la-lenh-ho-xung | 2026-12-30 | — |
+| phu | `kiemben` | Đồ đeo: kiếm trong bao giắt hông trái, chuôi quấn dây, đốc đồng, dây tua buông. Làm đồ đeo nên tư thế nào cũng thấy | mau (bao kiếm), nut (dây tua) | Trung Quốc, giang hồ, truyện Tiếu Ngạo Giang Hồ | Ninh Trung Tắc là kiếm khách thật; hình dáng thanh kiếm là dựng | Màu sắc | 07-gia-nhu-toi-la-lenh-ho-xung | 2026-12-30 | — |
+
+## Dáng mặt thêm ở tập 07 (trong `packs/kiep/mat.js`, bảng `DANGMAT`)
+
+Sáu dáng **hàm đầy, không vát chữ V**. Bề rộng cằm = 0,42 × `d`; độ sa cằm = `e` − 42.
+Các dáng cũ `nhon` (cằm 4,6), `tamgiac` (6,3), `gay`/`hop` (8,0), `gocao` (8,4), `dailoi` (8,8) vát nhọn —
+tránh dùng cho vai cần trông hiền hoặc hiện đại.
+
+| dáng | cằm | sa | dùng cho |
+|---|---|---|---|
+| `bauhien` | 16,4 | 3 | tròn hiền, cằm rộng đáy bằng |
+| `vuongmem` | 18,1 | 3 | hàm vuông góc bo: cứng cáp mà không hốc hác (Lệnh Hồ Xung) |
+| `phinhruou` | 17,2 | 4 | má phính, hai cằm, mặt thấp rộng: người nát rượu (Tổ Thiên Thu) |
+| `giaban` | 15,5 | 4 | lão: má hơi hóp mà hàm vẫn bản (chủ quán) |
+| `trebau` | 16,0 | 1 | trẻ: mặt ngắn, cằm rộng (Nhạc Linh San) |
+| `thonmem` | 13,9 | 4 | thon mà cằm vẫn tròn, thay cho `gay` (Đông Phương Bất Bại) |
+
+Cơ sở: cằm nhọn là mặc định của lối vẽ hoạt hình và đọc ra "gian, sắc, nguy hiểm"; hàm tròn đọc ra
+"hiền", hàm vuông đọc ra "cứng cáp". Nguồn: hyphemotion.com/shape-language-in-character-design,
+nickgowman.com/how-to-draw-cartoon-faces, mdpi.com/2071-1050/14/20/13468.
+
+Cũng thêm vào `mat.js`: râu `thua` (lơ thơ mấy sợi) và dấu mặt `muiruou` (mũi đỏ sần vì rượu);
+vào `nguoi.js` qua `them.js`: dáng người `gaybung` (gầy mà bụng phưỡn).
+

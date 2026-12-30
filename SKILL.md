@@ -44,7 +44,7 @@ Nói chuyện bằng **tiếng Việt**, ngắn gọn, không dùng thuật ng�
 ## Bước 1: Nhận đầu vào (hỏi một lần)
 - **Kịch bản:** `03-HINH-<slug>.json`, `02-VOICE-<slug>.txt` (hoặc bản TRON), `04`, `05`. Chỉ có kịch bản chữ thì tự viết `03-HINH` theo `mau-canh.md`.
 - **Voice:** thư mục voice (mỗi đoạn 1 file, tên theo số) hoặc 1 file gộp.
-- **Tốc độ đọc — KHÔNG hỏi, KHÔNG làm chậm.** Chủ kênh đã chốt: giọng đọc phải **nhanh, gọn**; kiểu đọc chậm rãi làm người xem bỏ đi. Tự sinh giọng bằng VieNeu-TTS thì hậu kỳ bằng `ffmpeg -af atempo=1.08` (giọng mặc định **Đức Trí**), cho ra khoảng **195 chữ mỗi phút**. Đừng dùng `atempo` dưới 1.0 dù nhịp ghi trong kịch bản có nói gì đi nữa — tập 04 đọc ở `0.88` và chủ kênh bắt làm lại cả tập. Giữ **file gốc chưa đổi tốc độ** ở `voice/goc/` để đổi nhịp sau mà không phải đọc lại.
+- **Tốc độ đọc — KHÔNG hỏi, KHÔNG làm chậm.** Chủ kênh đã chốt: giọng đọc phải **nhanh, gọn**; kiểu đọc chậm rãi làm người xem bỏ đi. Tự sinh giọng bằng VieNeu-TTS thì hậu kỳ bằng `ffmpeg -af atempo=1.08`. **Giọng chính của kênh là `Thanh Bình`** (nam, chất Bắc, phong cách kể chuyện) — dùng giọng này, không hỏi lại, trừ khi chủ kênh nêu tên giọng khác. Thanh Bình đọc nhanh hơn Đức Trí khoảng 40%, ra khoảng **270 chữ mỗi phút** sau khi tăng tốc; Đức Trí ra khoảng 195 chữ mỗi phút. Nhớ số này khi ước thời lượng: 5.500 chữ với Thanh Bình là khoảng 20 phút. Đừng dùng `atempo` dưới 1.0 dù nhịp ghi trong kịch bản có nói gì đi nữa — tập 04 đọc ở `0.88` và chủ kênh bắt làm lại cả tập. Giữ **file gốc chưa đổi tốc độ** ở `voice/goc/` để đổi nhịp sau mà không phải đọc lại.
 - **Nơi dựng bản cuối (luôn hỏi):** **máy của bạn** (khuyên dùng, bấm đúp 1 file `.bat`) hoặc **cloud**. Xem `references/dung-bang-card.md`.
 - **Phụ đề:** bật (mặc định) hoặc tắt. **Độ phân giải:** 1080p (mặc định) hoặc 720p.
 
@@ -175,7 +175,7 @@ Mỗi hình vẽ thêm cho một tập phải vào kho của skill để các t�
 8. **Bối cảnh mới:** thêm tên vào `"nen"` của `packs/kiep/am.json` (cả studio và `kit/`) để có nền âm. Vật cao hơn người: khai `VAT.<tên>.hop = [trái, trên, phải, dưới]`, không thì bị cắt đỉnh. Cảnh cố ý đặt ở nước khác trong tập sử Việt: thêm `"nuocKhac": 1`.
 9. **Xem nhanh hình đang vẽ:** `node tools/xem.mjs <danh sách.json> <ảnh.jpg> [số cột]`. **Chưa có voice vẫn xem được cả tập:** tạo voice giả đúng độ dài từng đoạn trong một dự án nháp rồi chạy `--sheet` và `kiem.mjs`.
 
-**Cập nhật plugin H2:** cài đè sẽ mất phần mở rộng. Trước khi cài, sao lưu `kit/packs/kiep/{them.js,am.json,mau.js,kiem.mjs}`, `kit/tools/xem.mjs`, `kit/tools/luu_kho.mjs`, `references/KHO-MO-RONG.md`, `references/kho-mo-rong.json`, các ảnh `references/kho-hinh/mo-rong-*.jpg` và mục này; cài xong chép lại.
+**Cập nhật plugin H2:** cài đè sẽ mất phần mở rộng. Trước khi cài, sao lưu `kit/packs/kiep/{them.js,mat.js,am.json,mau.js,kiem.mjs}`, `kit/tools/xem.mjs`, `kit/tools/luu_kho.mjs`, `references/KHO-MO-RONG.md`, `references/kho-mo-rong.json`, các ảnh `references/kho-hinh/mo-rong-*.jpg` và mục này; cài xong chép lại.
 
 ## Sửa theo góp ý
 - **"sửa cảnh s045: …"**: tìm cảnh thứ 45 trong `canh` của 03-HINH (hoặc tra cột Cảnh trong bản `.md`), sửa, chạy lại `len_canh.py`, xem `--sheet --ids s045`, rồi xuất lại. Thêm / bớt cảnh thì mã cảnh sau đó dịch đi: báo người dùng mã mới.

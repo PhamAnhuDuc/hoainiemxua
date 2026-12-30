@@ -26,6 +26,17 @@ export const DANGMAT = {
   dailoi: { a: 41, b: 38, c: 32, d: 21, e: 58, f: 31, tr: -50, hop: 1 },// mat dai gay
   tronco: { a: 46, b: 48, c: 44, d: 26, e: 45, f: 30, tr: -43, nong: 1 },// mat tron, tran hep
   vuongco: { a: 45, b: 47, c: 46, d: 36, e: 46, f: 37, tr: -43, ham: 2 },// vuong chu dien, tran thap
+  // --- 6 dang mat ham day, KHONG vat chu V (them o tap 7). Be rong cam = 0,42*d; do sa cam = e-42.
+  // Co so: cam nhon la mac dinh cua loi ve hoat hinh va doc ra "gian, sac, nguy hiem"; ham tron doc ra
+  // "hien", ham vuong doc ra "cung cap"; dang tron can mot day bang hoac mot goc ham de khoi yeu ot.
+  // Nguon: hyphemotion.com/shape-language-in-character-design, nickgowman.com/how-to-draw-cartoon-faces,
+  // mdpi.com/2071-1050/14/20/13468 (do dac mat hoat hinh). Tri so cu the la dung.
+  bauhien:   { a: 46, b: 50, c: 48, d: 39, e: 45, f: 33, tr: -44, nong: 1 }, // tron hien, cam rong day bang
+  vuongmem:  { a: 46, b: 49, c: 50, d: 43, e: 45, f: 36, tr: -45, ham: 2 },  // ham vuong goc bo, cung ma khong hoc
+  phinhruou: { a: 44, b: 54, c: 53, d: 41, e: 46, f: 31, tr: -43, nong: 1 }, // ma phinh, hai cam, mat thap rong
+  giaban:    { a: 45, b: 46, c: 44, d: 37, e: 46, f: 33, tr: -44, hop: 1 },  // lao: ma hoi hop ma ham van ban
+  trebau:    { a: 46, b: 49, c: 47, d: 38, e: 43, f: 32, tr: -46, nong: 1 }, // tre con: mat ngan, cam rong
+  thonmem:   { a: 44, b: 45, c: 40, d: 33, e: 46, f: 31, tr: -45 },          // thon ma cam van tron, thay cho 'gay'
 };
 export const dm = (v) => DANGMAT[v && v.mat] || DANGMAT.tron;
 export const km = (v) => KIEUMAT[v && v.kmat] || KIEUMAT.to;
@@ -133,6 +144,13 @@ function rau(g, v, X, my, m) {
     bachom: () => { ria(14, 9); chum(-6, 6, cam - 7 + h * 0.5, 28, 0); for (const s of [-1, 1]) net(g, [[mx + s * 13, my + 6], [mx + s * 15 + L * 0.5, my + 18]], 2.6, c); },
     bachomdai: () => { ria(16, 10); for (const s of [-1, 1]) chum(s * 5, s * 15, my + 8, 40, s * 9); chum(-6, 6, cam - 6 + h * 0.5, 58, 0); },
     camchi: () => chum(-4, 4, cam - 6 + h * 0.5, 16, 0),
+    thua: () => {                                                            // rau lo tho may soi: nguoi be tha
+      for (const s2 of [-1, 1]) for (const [a, b2, d2, e2] of [[6, -4, 7, 6], [12, -3, 14, 4]])
+        net(g, [[mx + s2 * a, my + b2], [mx + s2 * d2 + L * 0.3, my + e2]], 2.6, c, 0.88);  // dung hai soi moi ben: "so so lac lac"
+      for (const [x, d2] of [[-5, 14], [2, 19], [8, 12]])
+        net(g, [[mx + x, cam - 10 + h * 0.5], [mx + x * 1.6 + L * 0.4, cam - 10 + h * 0.5 + d2]], 2.3, c, 0.85);
+    },
+
     quaiham: () => { const q = dm(v); kh(g, curve([[-q.b - 2, -2, 1], [-q.c - 3, 26], [-q.d - 4, 44], [mx * 0.4, q.e + 6], [q.d + 4, 44], [q.c + 3, 26], [q.b + 2, -2, 1], [q.c - 6, 22], [mx + 14, my - 6], [mx, my - 8], [mx - 14, my - 6], [-q.c + 6, 22]]), c, (g) => { for (let i = -4; i < 5; i++) net(g, [[i * 9, 18], [i * 10, 34]], 1.4, mix(c, '#fff', 0.3), 0.4); }, 3); ria(14, -2); },
     quainon: () => { const q = dm(v); kh(g, curve([[-q.b - 1, 4, 1], [-q.c - 2, 28], [-q.d - 3, 45], [mx * 0.4, q.e + 7], [q.d + 3, 45], [q.c + 2, 28], [q.b + 1, 4, 1], [q.c - 8, 24], [mx + 12, my - 7], [mx, my - 9], [mx - 12, my - 7], [-q.c + 8, 24]]), c, (g) => { for (let i = -7; i <= 7; i++) net(g, [[i * 6, 24], [i * 6.4, 54]], 1.2, '#7a6a6c', 0.5); g.globalCompositeOperation = 'source-over'; g.fillStyle = layDa(v); g.beginPath(); g.ellipse(mx, my + 1 + h * 0.4, 9.5, 5.5 + h * 0.5, 0, 0, TAU); g.fill(); }, 3); } }[v.rau] || (() => {}))();
 }
@@ -141,6 +159,11 @@ function dauVet(g, v, X, gn) {
   for (const d0 of v.dau || []) { const d = typeof d0 === 'string' ? { k: d0 } : d0; const x = (d.x ?? 14) + X * 1.1, y = d.y ?? 20; if (gn === 'ng' && x < -6) continue;
     if (d.k === 'nhem') { g.save(); g.globalAlpha *= 0.34; g.fillStyle = '#1c1a1e'; for (const [a, b, w, h, r] of [[-26, 22, 13, 6, -0.5], [28, 12, 9, 5, 0.4], [-14, -24, 15, 5, 0.1], [10, 36, 11, 4, 0]]) g.fill(ell(a + X, b, w, h, r)); g.restore(); } else if (d.k === 'notruoi') { g.fillStyle = '#3a1d18'; g.fill(ell(x, y, 2.1)); } else if (d.k === 'seo') { net(g, [[x - 5, y - 8], [x, y], [x + 3, y + 8]], 2.6, '#b0594c', 0.85); for (const q of [-4, 1, 5]) net(g, [[x - 4 + q * 0.4, y + q + 1], [x + 3.4 + q * 0.4, y + q - 1.6]], 1.3, '#b0594c', 0.7); }
     else if (d.k === 'seochem') { g.save(); g.lineCap = 'round'; net(g, [[x - 16, y - 16], [x + 10, y + 16]], 3.4, mix(layDa(v), '#8a3a2a', 0.65)); net(g, [[x - 13, y - 12], [x - 9, y - 8]], 1.6, mix(layDa(v), '#8a3a2a', 0.45)); net(g, [[x + 2, y + 6], [x + 6, y + 10]], 1.6, mix(layDa(v), '#8a3a2a', 0.45)); g.restore(); }
+    else if (d.k === 'muiruou') { const xm = X * 1.4; g.save(); g.globalAlpha *= 0.46; g.fillStyle = '#b25a4a';
+      g.fill(ell(xm + 0.4, 16.4, 6.4, 5.4)); g.fillStyle = '#c9705c'; g.fill(ell(xm + 0.4, 14.6, 4.2, 3.2)); g.restore();
+      g.save(); g.globalAlpha *= 0.4; g.fillStyle = '#8e4036';
+      for (const [a, b] of [[-2.8, 14.2], [1.9, 17.6], [-0.5, 19.6], [3.4, 13.8], [-3.4, 18]]) g.fill(ell(xm + a, b, 1.05, 0.95)); g.restore();
+      g.save(); g.globalAlpha *= 0.3; g.fillStyle = '#b25a4a'; for (const s2 of [-1, 1]) g.fill(ell(xm + s2 * 11, 13.5, 5, 3.2)); g.restore(); }
     else if (d.k === 'xamtran') { g.save(); g.globalAlpha *= 0.72; const c2 = '#2f4a5a'; for (let i = -1; i < 2; i++) net(g, [[X + i * 13 - 5, -28], [X + i * 13, -36], [X + i * 13 + 5, -28]], 2.6, c2); net(g, [[X - 20, -22], [X + 20, -22]], 2.4, c2); g.restore(); }
     else if (d.k === 'xamcam') { g.save(); g.globalAlpha *= 0.7; const c2 = '#2f4a5a'; for (let i = -1; i < 2; i++) net(g, [[X + i * 9, 36], [X + i * 9, 44]], 2.4, c2); g.restore(); }
     else if (d.k === 'tannhang') { const r = rng(5); g.fillStyle = mix(layDa(v), '#7a3a22', 0.55); for (const s of [-1, 1]) for (let i = 0; i < 7; i++) g.fill(ell(s * 24 + X + (r() - 0.5) * 20, 15 + r() * 9, 1.2)); } else if (d.k === 'bot') { g.save(); g.globalAlpha *= 0.4; g.fillStyle = '#8c2f3a'; g.fill(curve([[x - 8, y], [x - 3, y - 7], [x + 6, y - 4], [x + 8, y + 4], [x, y + 7]])); g.restore(); } }
